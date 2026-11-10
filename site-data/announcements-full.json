@@ -1,13 +1,218 @@
 {
   "$schema": "./announcements.schema.json",
   "schemaVersion": 2,
-  "updatedAt": "2026-11-01",
+  "updatedAt": "2026-11-11",
   "announcements": [
+    {
+      "id": "forgeplay-fopla-development-20261111",
+      "type": "project",
+      "publishedAt": "2026-11-11",
+      "featured": true,
+      "titles": {
+        "ko": "ForgePlay 자체 그래픽스 번역 레이어, 포플라(Fopla)의 개발 소식을 전합니다.",
+        "en": "An update on Fopla, ForgePlay’s own graphics translation layer",
+        "de": "Neuigkeiten zur Entwicklung von Fopla, ForgePlays eigener Grafik-Übersetzungsschicht",
+        "es": "Novedades sobre Fopla, la capa de traducción gráfica propia de ForgePlay",
+        "fr": "Des nouvelles de Fopla, la couche de traduction graphique développée pour ForgePlay",
+        "ja": "ForgePlay独自のグラフィックス変換レイヤー、Foplaの開発状況をお伝えします。",
+        "zh-Hans": "分享 ForgePlay 自研图形转换层 Fopla 的开发近况",
+        "zh-Hant": "分享 ForgePlay 自研圖形轉譯層 Fopla 的開發近況"
+      },
+      "summaries": {
+        "ko": "독자적으로 설계하고 직접 구현한 포플라의 최적화 소식을 전합니다. 캐시 처리와 코드 병목을 다듬으며 테스트 화면은 2.5 → 5 → 15 FPS 수준까지 개선됐습니다. 선보이기까지는 시간이 조금 더 필요합니다.",
+        "en": "Fopla’s original design and implementation are now being refined in real game runs. Work on caching and code bottlenecks has taken the test scene from 2.5 to 5 to 15 FPS. There is still more work to do before it is ready.",
+        "de": "Foplas selbst entworfene und programmierte Umsetzung wird nun mit echten Spielen optimiert. Arbeiten an Caches und Code-Engpässen haben die Testszene von 2,5 über 5 auf 15 FPS gebracht. Bis zur Veröffentlichung ist noch etwas Zeit nötig.",
+        "es": "El diseño y código propios de Fopla se están afinando con juegos reales. Las mejoras de caché y de los cuellos de botella han llevado la escena de prueba de 2,5 a 5 y después a 15 FPS. Aún hará falta algo más de tiempo.",
+        "fr": "La conception et le code propres à Fopla sont désormais affinés avec de vrais jeux. Le travail sur le cache et les goulots d’étranglement a fait passer la scène de test de 2,5 à 5, puis à 15 FPS. Il reste encore du travail avant sa sortie.",
+        "ja": "独自に設計・実装したFoplaの最適化を進めています。キャッシュ処理やコードのボトルネックを改善し、テスト画面は約2.5→5→15 FPSまで向上しました。お届けするまでには、もう少し時間が必要です。",
+        "zh-Hans": "独立设计、亲自编写的 Fopla 正在进行实际游戏优化。随着缓存处理和代码瓶颈逐步改善，测试画面已从约 2.5 FPS 提升至 5 FPS，再到 15 FPS。正式与大家见面还需要一些时间。",
+        "zh-Hant": "獨立設計、親自編寫的 Fopla 正在進行實際遊戲最佳化。隨著快取處理和程式碼瓶頸逐步改善，測試畫面已從約 2.5 FPS 提升至 5 FPS，再到 15 FPS。正式與大家見面還需要一些時間。"
+      },
+      "paragraphs": {
+        "ko": [
+          "포플라 소식을 기다리고 계실 분들께 현재 상황을 말씀드리려 합니다.",
+          "포플라는 제가 가진 DirectX·Metal과 Windows·Apple 환경에 대한 지식을 바탕으로, **번역 레이어의 구조부터 직접 설계하고 코드를 작성해 만들고 있습니다.** 그래픽 명령을 받아들이는 부분부터 셰이더 변환, 메모리와 작업 순서를 관리하는 부분까지, Apple Silicon과 Metal의 특성을 살릴 수 있도록 하나씩 구현해 왔습니다.",
+          "현재 설계와 코드 작성, ABI를 통한 Wine 연결까지는 마쳤습니다. 이제 실제 게임을 돌려 보면서 다듬고 있는데, 이 과정에서 생각보다 손볼 곳이 계속 나오고 있습니다.",
+          "단위 테스트에서 괜찮았던 부분도 실제 게임에 넣고 보면 이야기가 달라졌습니다. 특히 저장해 둔 처리 결과를 다시 사용하는 ‘캐시 히트’ 쪽에 신경을 쓰다 보니, 저장된 결과가 없어 새로 처리해야 하는 ‘캐시 미스’ 상황의 비용을 충분히 챙기지 못한 부분이 있었습니다. 실제 게임이 늘 캐시가 잘 맞아떨어지는 조건으로만 돌아가지는 않으니까요.",
+          "최적화를 위해 손본 코드가 다른 처리에 예상하지 못한 영향을 주는 경우도 있었습니다. 한 부분을 고치고 나면 다른 곳에서 병목이 드러나기도 하고요. 큰 설계를 코드로 옮기는 작업은 마쳤지만, 그 코드들이 실제 게임 안에서 함께 돌아갈 때 생기는 문제들을 계속 마주하고 있습니다.",
+          "그래서 지금은 캐시가 있을 때와 없을 때를 모두 살펴보고, 한쪽의 개선이 다른 곳에 부담을 주지는 않는지 확인하면서 **전체 실행 흐름을 다시 최적화하고 있습니다.** 그래픽 자원 정보를 준비할 때 필요 이상으로 많은 항목을 매번 처리하던 부분처럼, 실제 실행을 따라가야 보이는 문제도 하나씩 찾아 고치고 있습니다.",
+          "그렇게 처음 약 **2.5 FPS**였던 테스트 화면이 **5 FPS**를 거쳐, 현재는 **15 FPS** 수준까지 올라왔습니다.",
+          "아직 만족할 만한 속도는 아닙니다. 그래도 병목을 찾아 수정한 결과가 실제 화면의 변화로 이어지고 있습니다. 이제 남은 부분들도 같은 방식으로 짚어 가며, 편하게 게임을 즐길 수 있는 수준까지 끌어올리려 합니다.",
+          "여러분께 선보이기까지는 시간이 조금 더 필요할 것 같습니다. 직접 설계하고 만든 만큼 부족한 부분도 끝까지 들여다보면서 다듬겠습니다. 그동안 어떻게 진행되고 있는지도 종종 소식 전하겠습니다.",
+          "기다려 주시고 응원해 주셔서 감사합니다."
+        ],
+        "en": [
+          "For everyone waiting to hear more about Fopla, I’d like to share where things stand.",
+          "Drawing on my knowledge of DirectX, Metal, Windows and Apple’s platforms, **I have been designing Fopla’s translation layer myself and writing the code to bring it to life.** From handling graphics commands and translating shaders to managing memory and the order of work, I have built each part with the characteristics of Apple Silicon and Metal in mind.",
+          "The design, coding and connection to Wine through the ABI are now in place. I’m refining it by running actual games, and that process keeps revealing more things to work on than I expected.",
+          "Things that looked fine in unit tests have turned out differently in real games. In particular, I focused on cache hits—reusing results that had already been saved—and did not give enough attention to the cost of cache misses, when there is no saved result and the work has to be done afresh. Real games don’t always run under conditions where everything is conveniently in the cache.",
+          "Some changes made for optimization have also had unexpected effects on other processing. Fixing one part can reveal a bottleneck somewhere else. The overall design has been turned into code, but I’m still working through the problems that appear when all of that code runs together in an actual game.",
+          "So I’m now looking at both cache hits and misses, checking whether an improvement in one place adds a burden elsewhere, and **revisiting optimization across the entire execution flow.** I’m also finding and fixing issues that only become apparent when tracing a real run, such as graphics resource preparation repeatedly processing far more entries than it needed to.",
+          "Through this work, the test scene has gone from roughly **2.5 FPS**, through **5 FPS**, to around **15 FPS** now.",
+          "That still isn’t a speed I’m satisfied with. But finding and fixing these bottlenecks is making a visible difference on screen. I’ll keep working through the remaining issues in the same way, aiming to reach a level where games can be enjoyed comfortably.",
+          "It looks like I’ll need a little more time before I can share Fopla with you. Having designed and built it myself, I intend to keep looking closely at the parts that fall short and refine them. I’ll share more updates along the way.",
+          "Thank you for your patience and encouragement."
+        ],
+        "de": [
+          "Allen, die auf Neuigkeiten zu Fopla warten, möchte ich einen Einblick in den aktuellen Stand geben.",
+          "Auf Grundlage meiner Kenntnisse über DirectX, Metal, Windows und Apples Plattformen **entwerfe ich Foplas Übersetzungsschicht selbst und schreibe den dazugehörigen Code.** Von der Verarbeitung der Grafikbefehle über die Shader-Übersetzung bis zur Speicherverwaltung und der Reihenfolge der Arbeiten habe ich die einzelnen Teile so umgesetzt, dass sie die Eigenschaften von Apple Silicon und Metal nutzen können.",
+          "Der Entwurf, die Programmierung und die Anbindung an Wine über die ABI sind inzwischen abgeschlossen. Jetzt überarbeite ich das Ganze anhand echter Spiele, und dabei kommen immer wieder mehr Baustellen zum Vorschein als erwartet.",
+          "Was in Unit-Tests gut aussah, verhält sich in echten Spielen mitunter anders. Besonders auf Cache-Treffer, also die Wiederverwendung bereits gespeicherter Ergebnisse, hatte ich mich konzentriert. Die Kosten eines Cache-Misses, bei dem kein gespeichertes Ergebnis vorliegt und die Arbeit neu erledigt werden muss, habe ich dabei nicht ausreichend berücksichtigt. Echte Spiele laufen eben nicht immer unter Bedingungen, bei denen alles schon passend im Cache liegt.",
+          "Manche Optimierungen hatten außerdem unerwartete Auswirkungen auf andere Abläufe. Nach der Korrektur an einer Stelle zeigt sich manchmal an anderer Stelle ein Engpass. Der übergeordnete Entwurf ist in Code umgesetzt, doch wenn dieser Code in einem echten Spiel zusammenarbeitet, treten weiterhin Probleme auf, um die ich mich kümmern muss.",
+          "Deshalb betrachte ich jetzt sowohl Cache-Treffer als auch Cache-Misses und prüfe, ob eine Verbesserung an einer Stelle anderswo zusätzlichen Aufwand verursacht. Dabei **optimiere ich den gesamten Ausführungsablauf noch einmal.** Schritt für Schritt behebe ich auch Probleme, die erst bei der Untersuchung eines echten Durchlaufs sichtbar werden, etwa dass bei der Vorbereitung von Grafikressourcen jedes Mal weit mehr Einträge verarbeitet wurden als nötig.",
+          "So hat sich die Testszene von anfangs etwa **2,5 FPS** über **5 FPS** auf inzwischen rund **15 FPS** verbessert.",
+          "Mit dieser Geschwindigkeit bin ich noch nicht zufrieden. Aber das Aufspüren und Beheben der Engpässe führt zu sichtbaren Veränderungen auf dem Bildschirm. Die verbleibenden Stellen möchte ich genauso angehen, bis sich Spiele angenehm spielen lassen.",
+          "Bis ich euch Fopla vorstellen kann, werde ich wohl noch etwas Zeit brauchen. Da ich es selbst entworfen und umgesetzt habe, werde ich auch die Schwachstellen weiter genau untersuchen und überarbeiten. Über die Fortschritte berichte ich zwischendurch wieder.",
+          "Vielen Dank für eure Geduld und Unterstützung."
+        ],
+        "es": [
+          "Quiero contar cómo van las cosas a quienes están esperando noticias de Fopla.",
+          "A partir de mis conocimientos de DirectX, Metal, Windows y las plataformas de Apple, **estoy diseñando personalmente la estructura de la capa de traducción de Fopla y escribiendo su código.** Desde recibir las instrucciones gráficas y traducir los shaders hasta gestionar la memoria y el orden de las tareas, he ido implementando cada parte para aprovechar las características de Apple Silicon y Metal.",
+          "El diseño, la escritura del código y la conexión con Wine mediante la ABI ya están terminados. Ahora lo estoy afinando con juegos reales, y ese proceso sigue sacando a la luz más cosas que revisar de las que esperaba.",
+          "Algunas partes que funcionaban bien en las pruebas unitarias se han comportado de otra manera en juegos reales. Me había centrado especialmente en los aciertos de caché, que permiten reutilizar resultados guardados, y no había atendido lo suficiente al coste de los fallos de caché, cuando no hay un resultado almacenado y hay que hacer el trabajo de nuevo. Los juegos reales no siempre se ejecutan con todo convenientemente disponible en la caché.",
+          "También ha habido cambios de optimización que han afectado de forma inesperada a otros procesos. A veces, corregir una parte deja al descubierto un cuello de botella en otra. El diseño general ya está plasmado en código, pero sigo encontrando problemas cuando todas esas piezas trabajan juntas dentro de un juego real.",
+          "Por eso ahora reviso tanto los aciertos como los fallos de caché y compruebo que una mejora en un punto no añada carga en otro, mientras **vuelvo a optimizar el flujo completo de ejecución.** También voy corrigiendo problemas que solo se ven al seguir una ejecución real, como la preparación de recursos gráficos que procesaba una y otra vez muchas más entradas de las necesarias.",
+          "Con este trabajo, la escena de prueba ha pasado de unos **2,5 FPS** iniciales a **5 FPS** y, ahora, a unos **15 FPS**.",
+          "Todavía no es una velocidad que me deje satisfecho. Pero localizar y corregir estos cuellos de botella sí está produciendo cambios visibles en pantalla. Seguiré revisando lo que queda de la misma forma, para llegar a un nivel que permita disfrutar de los juegos con comodidad.",
+          "Parece que necesitaré algo más de tiempo antes de poder presentaros Fopla. Como lo he diseñado y construido personalmente, seguiré examinando y afinando también las partes que aún se quedan cortas. Iré compartiendo cómo avanza el trabajo.",
+          "Gracias por vuestra paciencia y vuestro apoyo."
+        ],
+        "fr": [
+          "Pour celles et ceux qui attendent des nouvelles de Fopla, je voudrais faire le point sur son développement.",
+          "En m’appuyant sur mes connaissances de DirectX, de Metal, de Windows et des plateformes Apple, **je conçois moi-même l’architecture de la couche de traduction de Fopla et j’en écris le code.** De la réception des commandes graphiques à la traduction des shaders, en passant par la gestion de la mémoire et de l’ordre des opérations, j’ai construit chaque partie en tenant compte des particularités d’Apple Silicon et de Metal.",
+          "La conception, l’écriture du code et la connexion à Wine par l’ABI sont désormais terminées. Je peaufine maintenant l’ensemble en lançant de vrais jeux, et ce travail fait apparaître davantage de points à revoir que je ne l’avais imaginé.",
+          "Certaines parties qui se comportaient bien dans les tests unitaires donnent des résultats différents avec de vrais jeux. Je m’étais notamment concentré sur les succès de cache, qui permettent de réutiliser des résultats enregistrés, sans assez prendre en compte le coût des défauts de cache, lorsqu’aucun résultat n’est disponible et qu’il faut refaire le travail. Un vrai jeu ne tourne pas toujours dans des conditions où tout se trouve déjà dans le cache.",
+          "Certaines modifications destinées à optimiser le code ont aussi eu des effets inattendus sur d’autres traitements. Corriger un point peut parfois révéler un goulot d’étranglement ailleurs. L’architecture générale a bien été traduite en code, mais je continue de rencontrer des problèmes lorsque tous ces éléments fonctionnent ensemble dans un vrai jeu.",
+          "Je regarde donc maintenant aussi bien les succès que les défauts de cache, en vérifiant qu’une amélioration à un endroit ne crée pas de charge supplémentaire ailleurs, et **je reprends l’optimisation de l’ensemble du déroulement de l’exécution.** Je corrige également, un à un, les problèmes qui n’apparaissent qu’en suivant une exécution réelle, comme la préparation des ressources graphiques qui traitait à chaque fois bien plus d’entrées que nécessaire.",
+          "Ce travail a fait passer la scène de test d’environ **2,5 FPS** au départ à **5 FPS**, puis à quelque **15 FPS** aujourd’hui.",
+          "Ce n’est pas encore une vitesse qui me satisfait. Mais les corrections de ces goulots d’étranglement se traduisent bien par des changements visibles à l’écran. Je vais poursuivre de la même manière sur les points restants, pour atteindre un niveau permettant de jouer confortablement.",
+          "Il me faudra donc probablement encore un peu de temps avant de pouvoir vous présenter Fopla. Puisque je l’ai conçu et construit moi-même, je compte continuer à examiner de près ses faiblesses et à les corriger. Je vous donnerai des nouvelles de son avancée au fil du travail.",
+          "Merci pour votre patience et vos encouragements."
+        ],
+        "ja": [
+          "Foplaの続報をお待ちの皆さんに、今の状況をお伝えしたいと思います。",
+          "Foplaは、私が持つDirectX・Metal、Windows・Apple環境についての知識をもとに、**変換レイヤーの構造から自分で設計し、コードを書いて作っています。** グラフィックス命令の受け取りからシェーダー変換、メモリや処理順序の管理まで、Apple SiliconとMetalの特性を生かせるよう、一つずつ実装してきました。",
+          "設計とコードの作成、ABIを通じたWineとの接続までは終わっています。今は実際のゲームを動かしながら調整しているのですが、その過程で予想以上に手を入れる箇所が見つかっています。",
+          "単体テストでは問題なかった部分も、実際のゲームで動かすと事情が変わりました。特に、保存済みの処理結果を再利用する「キャッシュヒット」に気を取られ、結果が保存されておらず新たに処理する必要がある「キャッシュミス」の負担を、十分に見られていない部分がありました。実際のゲームは、いつも都合よくキャッシュが使える条件だけで動くわけではありませんからね。",
+          "最適化のために手を入れたコードが、ほかの処理に思わぬ影響を与えることもありました。一か所を直すと、別の場所でボトルネックが見えてくることもあります。大きな設計をコードにする作業は終わりましたが、それらが実際のゲームの中で一緒に動くことで起きる問題には、引き続き向き合っています。",
+          "そこで今は、キャッシュがある場合もない場合も確認し、一方の改善が別の場所の負担になっていないかを見ながら、**実行の流れ全体をもう一度最適化しています。** グラフィックスリソースの情報を準備する際に、必要以上に多くの項目を毎回処理していた箇所など、実際の動作を追わないと見えない問題も、一つずつ見つけて直しています。",
+          "そうした作業で、当初は約**2.5 FPS**だったテスト画面が、**5 FPS**を経て、現在は**15 FPS**程度まで上がりました。",
+          "まだ満足できる速さではありません。それでも、ボトルネックを見つけて直した結果が、実際の画面の変化につながっています。残っている部分も同じように確認しながら、気持ちよくゲームを楽しめる水準まで引き上げたいと思います。",
+          "皆さんにお届けするまでには、もう少し時間が必要になりそうです。自分で設計し、作っているものだからこそ、不十分な部分も最後までよく見て、手を入れていきます。途中の進み具合も、またお伝えします。",
+          "お待ちいただき、応援してくださってありがとうございます。"
+        ],
+        "zh-Hans": [
+          "想向一直等待 Fopla 消息的各位，说说目前的进展。",
+          "Fopla 是我基于自己对 DirectX、Metal，以及 Windows、Apple 环境的了解，**从转换层的结构开始，亲自设计并编写代码开发的项目。** 从接收图形指令、转换着色器，到管理内存和任务执行顺序，我都在逐步实现，希望能发挥 Apple Silicon 和 Metal 的特点。",
+          "目前，设计、代码编写，以及通过 ABI 与 Wine 连接的工作已经完成。现在正在运行实际游戏，边测试边调整，而这个过程中不断发现需要修改的地方，比预想的还要多。",
+          "有些部分在单元测试里表现不错，放进实际游戏后却是另一回事。尤其是之前较多关注了可以复用已有结果的“缓存命中”，对没有可用结果、需要重新处理的“缓存未命中”所带来的开销，考虑得还不够充分。毕竟，实际游戏不可能总在缓存恰好都能用上的条件下运行。",
+          "一些为优化而修改的代码，也对其他处理产生了意料之外的影响。有时修好一个地方，又会在另一处发现瓶颈。整体设计已经落实成了代码，但当这些代码在实际游戏中一起运行时，仍有不少问题需要面对。",
+          "所以现在，我会同时检查缓存命中和未命中的情况，确认一处的改善是否给别处增加了负担，并**重新优化整个执行流程。** 也在逐一找出并修正那些只有跟踪实际运行才看得到的问题，例如准备图形资源信息时，每次都处理了远超实际所需数量的条目。",
+          "经过这些调整，测试画面从最初约 **2.5 FPS**，经过 **5 FPS**，目前提升到了约 **15 FPS**。",
+          "这还不是让我满意的速度。不过，逐一找到并修正瓶颈，确实已经带来了画面上看得见的变化。接下来也会用同样的方式检查剩下的问题，争取让它达到能够舒适游玩的水平。",
+          "看来，正式把 Fopla 带给大家还需要一些时间。既然是自己设计、自己实现的，我也会继续认真检查不足之处，把它慢慢打磨好。期间也会不时分享新的进展。",
+          "感谢大家的耐心等待和支持。"
+        ],
+        "zh-Hant": [
+          "想向一直等待 Fopla 消息的各位，說說目前的進展。",
+          "Fopla 是我基於自己對 DirectX、Metal，以及 Windows、Apple 環境的了解，**從轉譯層的結構開始，親自設計並編寫程式碼開發的專案。** 從接收圖形指令、轉換著色器，到管理記憶體和工作執行順序，我都在逐步實作，希望能發揮 Apple Silicon 和 Metal 的特點。",
+          "目前，設計、程式碼編寫，以及透過 ABI 與 Wine 連接的工作已經完成。現在正在執行實際遊戲，邊測試邊調整，而這個過程中不斷發現需要修改的地方，比預想的還要多。",
+          "有些部分在單元測試裡表現不錯，放進實際遊戲後卻是另一回事。尤其是之前較多關注了可以重複使用既有結果的「快取命中」，對沒有可用結果、需要重新處理的「快取未命中」所帶來的成本，考慮得還不夠充分。畢竟，實際遊戲不可能總在快取恰好都能派上用場的條件下執行。",
+          "一些為了最佳化而修改的程式碼，也對其他處理產生了意料之外的影響。有時修好一個地方，又會在另一處發現瓶頸。整體設計已經落實成了程式碼，但當這些程式碼在實際遊戲中一起執行時，仍有不少問題需要面對。",
+          "所以現在，我會同時檢查快取命中和未命中的情況，確認一處的改善是否給別處增加了負擔，並**重新最佳化整個執行流程。** 也在逐一找出並修正那些只有追蹤實際執行才看得到的問題，例如準備圖形資源資訊時，每次都處理了遠超實際所需數量的項目。",
+          "經過這些調整，測試畫面從最初約 **2.5 FPS**，經過 **5 FPS**，目前提升到了約 **15 FPS**。",
+          "這還不是讓我滿意的速度。不過，逐一找到並修正瓶頸，確實已經帶來了畫面上看得見的變化。接下來也會用同樣的方式檢查剩下的問題，爭取讓它達到能夠舒適遊玩的水準。",
+          "看來，正式把 Fopla 帶給大家還需要一些時間。既然是自己設計、自己實作的，我也會繼續認真檢查不足之處，把它慢慢打磨好。期間也會不時分享新的進展。",
+          "感謝大家的耐心等待和支持。"
+        ]
+      },
+      "images": [
+        {
+          "src": "site-assets/announcements/fopla-development-20261111-2-5-fps.png",
+          "width": 3024,
+          "height": 1964,
+          "afterParagraph": 6,
+          "caption": {
+            "ko": "초기 테스트 화면 — 약 2.5 FPS",
+            "en": "Initial test scene — about 2.5 FPS",
+            "de": "Erste Testszene – etwa 2,5 FPS",
+            "es": "Escena de prueba inicial — unos 2,5 FPS",
+            "fr": "Première scène de test — environ 2,5 FPS",
+            "ja": "初期のテスト画面 — 約2.5 FPS",
+            "zh-Hans": "初期测试画面 — 约 2.5 FPS",
+            "zh-Hant": "初期測試畫面 — 約 2.5 FPS"
+          },
+          "alt": {
+            "ko": "포플라 Frame Check에 원본 GPU 2.5 FPS가 표시된 게임 실행 화면",
+            "en": "Game screen with Fopla Frame Check showing an original GPU rate of 2.5 FPS",
+            "de": "Spielbildschirm mit 2,5 FPS für das Original-GPU-Bild in Fopla Frame Check",
+            "es": "Pantalla del juego con 2,5 FPS de GPU originales en Fopla Frame Check",
+            "fr": "Écran du jeu avec un débit GPU d’origine de 2,5 FPS dans Fopla Frame Check",
+            "ja": "Fopla Frame Checkに元のGPUフレームレート2.5 FPSが表示されたゲーム画面",
+            "zh-Hans": "Fopla Frame Check 显示原始 GPU 帧率为 2.5 FPS 的游戏运行画面",
+            "zh-Hant": "Fopla Frame Check 顯示原始 GPU 影格率為 2.5 FPS 的遊戲執行畫面"
+          }
+        },
+        {
+          "src": "site-assets/announcements/fopla-development-20261111-5-fps.png",
+          "width": 3024,
+          "height": 1964,
+          "afterParagraph": 6,
+          "caption": {
+            "ko": "최적화 진행 화면 — 약 5 FPS",
+            "en": "Optimization in progress — about 5 FPS",
+            "de": "Optimierung im Verlauf – etwa 5 FPS",
+            "es": "Optimización en curso — unos 5 FPS",
+            "fr": "Optimisation en cours — environ 5 FPS",
+            "ja": "最適化途中の画面 — 約5 FPS",
+            "zh-Hans": "优化过程中的画面 — 约 5 FPS",
+            "zh-Hant": "最佳化過程中的畫面 — 約 5 FPS"
+          },
+          "alt": {
+            "ko": "포플라 Frame Check에 원본 GPU 4.9 FPS와 최종 표시 5.1 FPS가 표시된 게임 실행 화면",
+            "en": "Game screen with Fopla Frame Check showing 4.9 original GPU FPS and 5.1 displayed FPS",
+            "de": "Spielbildschirm mit 4,9 Original-GPU-FPS und 5,1 angezeigten FPS in Fopla Frame Check",
+            "es": "Pantalla del juego con 4,9 FPS de GPU originales y 5,1 FPS mostrados en Fopla Frame Check",
+            "fr": "Écran du jeu avec 4,9 FPS GPU d’origine et 5,1 FPS affichées dans Fopla Frame Check",
+            "ja": "Fopla Frame Checkに元のGPUフレームレート4.9 FPSと表示フレームレート5.1 FPSが表示されたゲーム画面",
+            "zh-Hans": "Fopla Frame Check 显示原始 GPU 帧率 4.9 FPS、最终显示帧率 5.1 FPS 的游戏运行画面",
+            "zh-Hant": "Fopla Frame Check 顯示原始 GPU 影格率 4.9 FPS、最終顯示影格率 5.1 FPS 的遊戲執行畫面"
+          }
+        },
+        {
+          "src": "site-assets/announcements/fopla-development-20261111-15-fps.png",
+          "width": 3024,
+          "height": 1964,
+          "afterParagraph": 6,
+          "caption": {
+            "ko": "최근 테스트 화면 — 약 15 FPS",
+            "en": "Latest test scene — about 15 FPS",
+            "de": "Neueste Testszene – etwa 15 FPS",
+            "es": "Escena de prueba más reciente — unos 15 FPS",
+            "fr": "Dernière scène de test — environ 15 FPS",
+            "ja": "最近のテスト画面 — 約15 FPS",
+            "zh-Hans": "最近的测试画面 — 约 15 FPS",
+            "zh-Hant": "最近的測試畫面 — 約 15 FPS"
+          },
+          "alt": {
+            "ko": "포플라 Frame Check에 원본 GPU 15.0 FPS와 최종 표시 15.1 FPS가 표시된 게임 실행 화면",
+            "en": "Game screen with Fopla Frame Check showing 15.0 original GPU FPS and 15.1 displayed FPS",
+            "de": "Spielbildschirm mit 15,0 Original-GPU-FPS und 15,1 angezeigten FPS in Fopla Frame Check",
+            "es": "Pantalla del juego con 15,0 FPS de GPU originales y 15,1 FPS mostrados en Fopla Frame Check",
+            "fr": "Écran du jeu avec 15,0 FPS GPU d’origine et 15,1 FPS affichées dans Fopla Frame Check",
+            "ja": "Fopla Frame Checkに元のGPUフレームレート15.0 FPSと表示フレームレート15.1 FPSが表示されたゲーム画面",
+            "zh-Hans": "Fopla Frame Check 显示原始 GPU 帧率 15.0 FPS、最终显示帧率 15.1 FPS 的游戏运行画面",
+            "zh-Hant": "Fopla Frame Check 顯示原始 GPU 影格率 15.0 FPS、最終顯示影格率 15.1 FPS 的遊戲執行畫面"
+          }
+        }
+      ],
+      "href": "updates.html#update-forgeplay-fopla-development-20261111"
+    },
     {
       "id": "forgeplay-2-5-0-update",
       "type": "release",
       "publishedAt": "2026-11-01",
-      "featured": true,
+      "featured": false,
       "titles": {
         "ko": "ForgePlay 2.5.0 업데이트",
         "en": "ForgePlay 2.5.0 Update",

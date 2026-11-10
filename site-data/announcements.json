@@ -1,13 +1,40 @@
 {
   "$schema": "./announcements.schema.json",
   "schemaVersion": 2,
-  "updatedAt": "2026-11-01",
+  "updatedAt": "2026-11-11",
   "announcements": [
+    {
+      "id": "forgeplay-fopla-development-20261111",
+      "type": "project",
+      "publishedAt": "2026-11-11",
+      "featured": true,
+      "titles": {
+        "ko": "ForgePlay 자체 그래픽스 번역 레이어, 포플라(Fopla)의 개발 소식을 전합니다.",
+        "en": "An update on Fopla, ForgePlay’s own graphics translation layer",
+        "de": "Neuigkeiten zur Entwicklung von Fopla, ForgePlays eigener Grafik-Übersetzungsschicht",
+        "es": "Novedades sobre Fopla, la capa de traducción gráfica propia de ForgePlay",
+        "fr": "Des nouvelles de Fopla, la couche de traduction graphique développée pour ForgePlay",
+        "ja": "ForgePlay独自のグラフィックス変換レイヤー、Foplaの開発状況をお伝えします。",
+        "zh-Hans": "分享 ForgePlay 自研图形转换层 Fopla 的开发近况",
+        "zh-Hant": "分享 ForgePlay 自研圖形轉譯層 Fopla 的開發近況"
+      },
+      "summaries": {
+        "ko": "독자적으로 설계하고 직접 구현한 포플라의 최적화 소식을 전합니다. 캐시 처리와 코드 병목을 다듬으며 테스트 화면은 2.5 → 5 → 15 FPS 수준까지 개선됐습니다. 선보이기까지는 시간이 조금 더 필요합니다.",
+        "en": "Fopla’s original design and implementation are now being refined in real game runs. Work on caching and code bottlenecks has taken the test scene from 2.5 to 5 to 15 FPS. There is still more work to do before it is ready.",
+        "de": "Foplas selbst entworfene und programmierte Umsetzung wird nun mit echten Spielen optimiert. Arbeiten an Caches und Code-Engpässen haben die Testszene von 2,5 über 5 auf 15 FPS gebracht. Bis zur Veröffentlichung ist noch etwas Zeit nötig.",
+        "es": "El diseño y código propios de Fopla se están afinando con juegos reales. Las mejoras de caché y de los cuellos de botella han llevado la escena de prueba de 2,5 a 5 y después a 15 FPS. Aún hará falta algo más de tiempo.",
+        "fr": "La conception et le code propres à Fopla sont désormais affinés avec de vrais jeux. Le travail sur le cache et les goulots d’étranglement a fait passer la scène de test de 2,5 à 5, puis à 15 FPS. Il reste encore du travail avant sa sortie.",
+        "ja": "独自に設計・実装したFoplaの最適化を進めています。キャッシュ処理やコードのボトルネックを改善し、テスト画面は約2.5→5→15 FPSまで向上しました。お届けするまでには、もう少し時間が必要です。",
+        "zh-Hans": "独立设计、亲自编写的 Fopla 正在进行实际游戏优化。随着缓存处理和代码瓶颈逐步改善，测试画面已从约 2.5 FPS 提升至 5 FPS，再到 15 FPS。正式与大家见面还需要一些时间。",
+        "zh-Hant": "獨立設計、親自編寫的 Fopla 正在進行實際遊戲最佳化。隨著快取處理和程式碼瓶頸逐步改善，測試畫面已從約 2.5 FPS 提升至 5 FPS，再到 15 FPS。正式與大家見面還需要一些時間。"
+      },
+      "href": "updates.html#update-forgeplay-fopla-development-20261111"
+    },
     {
       "id": "forgeplay-2-5-0-update",
       "type": "release",
       "publishedAt": "2026-11-01",
-      "featured": true,
+      "featured": false,
       "titles": {
         "ko": "ForgePlay 2.5.0 업데이트",
         "en": "ForgePlay 2.5.0 Update",
