@@ -1,13 +1,40 @@
 {
   "$schema": "./announcements.schema.json",
   "schemaVersion": 2,
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-11-27",
   "announcements": [
+    {
+      "id": "forgeplay-fopla-optimization-20261127",
+      "type": "project",
+      "publishedAt": "2026-11-27",
+      "featured": true,
+      "titles": {
+        "ko": "ForgePlay 자체 그래픽스 번역 레이어, 포플라(Fopla)의 최적화 소식을 전합니다.",
+        "en": "Optimization news from Fopla, ForgePlay’s own graphics translation layer",
+        "de": "Neuigkeiten zur Optimierung von Fopla, ForgePlays eigener Grafik-Übersetzungsschicht",
+        "es": "Novedades sobre la optimización de Fopla, la capa de traducción gráfica propia de ForgePlay",
+        "fr": "Des nouvelles de l’optimisation de Fopla, la couche de traduction graphique développée pour ForgePlay",
+        "ja": "ForgePlay独自のグラフィックス変換レイヤー、Foplaの最適化状況をお伝えします。",
+        "zh-Hans": "分享 ForgePlay 自研图形转换层 Fopla 的优化近况",
+        "zh-Hant": "分享 ForgePlay 自研圖形轉譯層 Fopla 的最佳化近況"
+      },
+      "summaries": {
+        "ko": "DirectX 11·12 게임을 직접 테스트하며 한 달째 포플라를 최적화하고 있습니다. 큰 병목 두 곳을 잡으며 DirectX 11은 D3DMetal에 근접한 수준까지 올라왔고, 같은 테스트 화면은 0.9 → 50 FPS 수준까지 개선됐습니다. DirectX 12는 그다음 순서로 집중하며, 다음 달 즈음 완성을 예상하고 있습니다.",
+        "en": "I’ve spent the past month optimizing Fopla by testing DirectX 11 and 12 games. Fixing two major bottlenecks has brought DirectX 11 close to D3DMetal, and the same test scene has improved from 0.9 to around 50 FPS. DirectX 12 comes next, and I expect Fopla to be complete around next month.",
+        "de": "Seit einem Monat optimiere ich Fopla mit Tests in DirectX-11- und DirectX-12-Spielen. Durch das Beheben von zwei großen Engpässen liegt DirectX 11 inzwischen nahe an D3DMetal, und dieselbe Testszene hat sich von 0,9 auf rund 50 FPS verbessert. Danach ist DirectX 12 an der Reihe; fertig sein soll Fopla voraussichtlich etwa im nächsten Monat.",
+        "es": "Llevo un mes optimizando Fopla con pruebas en juegos DirectX 11 y 12. Al corregir dos grandes cuellos de botella, DirectX 11 ya se acerca a D3DMetal y la misma escena de prueba ha pasado de 0,9 a unos 50 FPS. DirectX 12 será lo siguiente, y espero tener Fopla terminado hacia el mes que viene.",
+        "fr": "Depuis un mois, j’optimise Fopla en testant des jeux DirectX 11 et 12. En corrigeant deux gros goulots d’étranglement, DirectX 11 s’approche désormais de D3DMetal, et la même scène de test est passée de 0,9 à environ 50 FPS. DirectX 12 viendra ensuite, et je pense terminer Fopla vers le mois prochain.",
+        "ja": "DirectX 11・12のゲームを実際に動かしながら、1か月にわたってFoplaの最適化を進めています。大きなボトルネック2か所を解消し、DirectX 11はD3DMetalに迫る水準まで上がり、同じテスト画面は0.9 → 50 FPS程度まで改善しました。DirectX 12はその次に取り組み、来月ごろの完成を見込んでいます。",
+        "zh-Hans": "一个月来，我一直在实际运行 DirectX 11 和 12 游戏，对 Fopla 进行优化。解决了两个主要瓶颈后，DirectX 11 已接近 D3DMetal 的水平，同一测试画面也从 0.9 FPS 提升到约 50 FPS。接下来会专注于 DirectX 12，预计下个月前后完成。",
+        "zh-Hant": "一個月來，我一直實際執行 DirectX 11 和 12 遊戲，對 Fopla 進行最佳化。解決了兩個主要瓶頸後，DirectX 11 已接近 D3DMetal 的水準，同一測試畫面也從 0.9 FPS 提升到約 50 FPS。接下來會專注於 DirectX 12，預計下個月前後完成。"
+      },
+      "href": "updates.html#update-forgeplay-fopla-optimization-20261127"
+    },
     {
       "id": "forgeplay-fopla-development-20261111",
       "type": "project",
       "publishedAt": "2026-11-11",
-      "featured": true,
+      "featured": false,
       "titles": {
         "ko": "ForgePlay 자체 그래픽스 번역 레이어, 포플라(Fopla)의 개발 소식을 전합니다.",
         "en": "An update on Fopla, ForgePlay’s own graphics translation layer",
