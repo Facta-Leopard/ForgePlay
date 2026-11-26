@@ -1,13 +1,382 @@
 {
   "$schema": "./announcements.schema.json",
   "schemaVersion": 2,
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-11-27",
   "announcements": [
+    {
+      "id": "forgeplay-fopla-optimization-20261127",
+      "type": "project",
+      "publishedAt": "2026-11-27",
+      "featured": true,
+      "titles": {
+        "ko": "ForgePlay 자체 그래픽스 번역 레이어, 포플라(Fopla)의 최적화 소식을 전합니다.",
+        "en": "Optimization news from Fopla, ForgePlay’s own graphics translation layer",
+        "de": "Neuigkeiten zur Optimierung von Fopla, ForgePlays eigener Grafik-Übersetzungsschicht",
+        "es": "Novedades sobre la optimización de Fopla, la capa de traducción gráfica propia de ForgePlay",
+        "fr": "Des nouvelles de l’optimisation de Fopla, la couche de traduction graphique développée pour ForgePlay",
+        "ja": "ForgePlay独自のグラフィックス変換レイヤー、Foplaの最適化状況をお伝えします。",
+        "zh-Hans": "分享 ForgePlay 自研图形转换层 Fopla 的优化近况",
+        "zh-Hant": "分享 ForgePlay 自研圖形轉譯層 Fopla 的最佳化近況"
+      },
+      "summaries": {
+        "ko": "DirectX 11·12 게임을 직접 테스트하며 한 달째 포플라를 최적화하고 있습니다. 큰 병목 두 곳을 잡으며 DirectX 11은 D3DMetal에 근접한 수준까지 올라왔고, 같은 테스트 화면은 0.9 → 50 FPS 수준까지 개선됐습니다. DirectX 12는 그다음 순서로 집중하며, 다음 달 즈음 완성을 예상하고 있습니다.",
+        "en": "I’ve spent the past month optimizing Fopla by testing DirectX 11 and 12 games. Fixing two major bottlenecks has brought DirectX 11 close to D3DMetal, and the same test scene has improved from 0.9 to around 50 FPS. DirectX 12 comes next, and I expect Fopla to be complete around next month.",
+        "de": "Seit einem Monat optimiere ich Fopla mit Tests in DirectX-11- und DirectX-12-Spielen. Durch das Beheben von zwei großen Engpässen liegt DirectX 11 inzwischen nahe an D3DMetal, und dieselbe Testszene hat sich von 0,9 auf rund 50 FPS verbessert. Danach ist DirectX 12 an der Reihe; fertig sein soll Fopla voraussichtlich etwa im nächsten Monat.",
+        "es": "Llevo un mes optimizando Fopla con pruebas en juegos DirectX 11 y 12. Al corregir dos grandes cuellos de botella, DirectX 11 ya se acerca a D3DMetal y la misma escena de prueba ha pasado de 0,9 a unos 50 FPS. DirectX 12 será lo siguiente, y espero tener Fopla terminado hacia el mes que viene.",
+        "fr": "Depuis un mois, j’optimise Fopla en testant des jeux DirectX 11 et 12. En corrigeant deux gros goulots d’étranglement, DirectX 11 s’approche désormais de D3DMetal, et la même scène de test est passée de 0,9 à environ 50 FPS. DirectX 12 viendra ensuite, et je pense terminer Fopla vers le mois prochain.",
+        "ja": "DirectX 11・12のゲームを実際に動かしながら、1か月にわたってFoplaの最適化を進めています。大きなボトルネック2か所を解消し、DirectX 11はD3DMetalに迫る水準まで上がり、同じテスト画面は0.9 → 50 FPS程度まで改善しました。DirectX 12はその次に取り組み、来月ごろの完成を見込んでいます。",
+        "zh-Hans": "一个月来，我一直在实际运行 DirectX 11 和 12 游戏，对 Fopla 进行优化。解决了两个主要瓶颈后，DirectX 11 已接近 D3DMetal 的水平，同一测试画面也从 0.9 FPS 提升到约 50 FPS。接下来会专注于 DirectX 12，预计下个月前后完成。",
+        "zh-Hant": "一個月來，我一直實際執行 DirectX 11 和 12 遊戲，對 Fopla 進行最佳化。解決了兩個主要瓶頸後，DirectX 11 已接近 D3DMetal 的水準，同一測試畫面也從 0.9 FPS 提升到約 50 FPS。接下來會專注於 DirectX 12，預計下個月前後完成。"
+      },
+      "paragraphs": {
+        "ko": [
+          "포플라의 최적화 소식을 전해 드리려 합니다.",
+          "지난 소식 이후, DirectX 11과 DirectX 12 게임을 직접 돌려 보면서 포플라를 계속 다듬어 왔습니다. 이런 최적화 작업이 벌써 한 달째 이어지고 있는데, 그중 **DirectX 11 쪽은 최적화가 막바지에 다다랐고, D3DMetal에 근접한 수준까지 올라왔습니다.**",
+          "이번에 크게 나아진 데에는 **가장 큰 병목이었던 두 곳**을 잡은 영향이 컸습니다. 실제 게임의 실행 과정을 따라가 보니 유독 시간을 많이 잡아먹는 지점이 있었고, 이 부분을 바로잡자 화면에서 바로 변화가 나타났습니다. 병목의 큰 원인을 찾아낸 만큼, 앞으로의 최적화에도 속도가 붙을 것 같습니다.",
+          "같은 메인 메뉴 화면을 기준으로, 처음 약 **0.9 FPS**였던 화면이 **4.2 FPS**와 **16.3 FPS**를 거쳐 현재는 **50 FPS** 수준까지 올라왔습니다. 실제 게임 플레이 화면에서도 50 FPS 안팎이 나오고 있습니다.",
+          "아직 최적화할 부분이 남아 있어서, 앞으로 더 좋아질 것으로 기대하고 있습니다. 남은 부분까지 다듬으면 **D3DMetal보다 10~20% 정도 더 나은 성능**도 나올 것으로 기대하고 있습니다.",
+          "DirectX 12 게임은 아직 최적화할 부분이 많이 남아 있습니다. 한동안은 셰이더 컴파일 자체가 되지 않는 문제도 있었고, 이를 하나씩 바로잡으면서 지금은 **돌아는 가는 수준**까지 왔습니다. DirectX 11 쪽 최적화를 마무리한 뒤 본격적으로 집중하려 합니다.",
+          "여기까지 오는 길이 순탄하지만은 않았습니다. 실제 게임을 돌려 보니 처음 설계에서 미처 생각하지 못한 부분이 드러났고, 코드 몇 줄을 고치는 것으로는 풀리지 않아 **일부 구조는 설계부터 다시 바꿔야 했습니다.**",
+          "한동안은 셰이더가 아예 동작하지 않기도 했습니다. 화면에 무엇을 어떻게 그릴지 정하는 셰이더가 제대로 옮겨지지 않으면, 화면의 상당 부분이 그려지지 않으니까요. 셰이더가 돌기 시작한 뒤에도 메뉴의 배경이 비어 있거나, 인터페이스만 보이고 게임 속 세상은 검게 나오는 등 렌더링 문제가 한동안 이어졌습니다.",
+          "Wine과의 연결에서도 손볼 곳이 있었습니다. 포플라는 ABI라는 정해진 규칙에 따라 Wine과 정보를 주고받는데, 실제 게임에서는 이 규칙이 서로 어긋나는 곳이 있었습니다. 같은 내용을 서로 다르게 이해하면 게임이 멈추거나 화면이 나오지 않기 때문에, 연결부를 하나씩 맞춰 나갔습니다.",
+          "이렇게 여러 문제를 차례로 풀어 온 덕분에 지금의 결과까지 올 수 있었습니다. 지금 흐름대로라면 **다음 달 즈음에는 포플라를 완성할 수 있을 것 같습니다.** DirectX 11 마무리와 DirectX 12 최적화 소식도 계속 전해 드리겠습니다.",
+          "기다려 주시고 응원해 주셔서 감사합니다."
+        ],
+        "en": [
+          "I’d like to share some news on Fopla’s optimization.",
+          "Since the last update, I’ve kept refining Fopla by running DirectX 11 and DirectX 12 games myself. This optimization work has now been going on for a month, and **the DirectX 11 side is in the final stretch, with performance now close to D3DMetal.**",
+          "The big jump this time came largely from fixing **the two biggest bottlenecks.** Tracing how real games run revealed spots that were eating up an unusual amount of time, and once I fixed them, the difference showed up on screen right away. Now that I’ve found the main cause of the slowdown, I expect the remaining optimization to move faster.",
+          "On the same main menu screen, the frame rate has gone from roughly **0.9 FPS** at first, through **4.2 FPS** and **16.3 FPS**, to around **50 FPS** now. Actual gameplay is also running at around 50 FPS.",
+          "There’s still optimization left to do, so I expect things to get even better. Once the remaining parts are polished, I’m hoping for **performance around 10–20% better than D3DMetal.**",
+          "DirectX 12 games still have a lot of optimization ahead. For a while, shaders wouldn’t even compile, and after fixing those issues one by one, the games are now at the point where they **at least run.** I plan to focus on DirectX 12 in earnest once the DirectX 11 optimization is wrapped up.",
+          "Getting here wasn’t always smooth. Running real games exposed things I hadn’t considered in the original design, and since they couldn’t be solved by changing a few lines of code, **I had to redesign parts of the structure from the ground up.**",
+          "For a while, shaders didn’t work at all. Shaders decide what gets drawn on screen and how, so if they aren’t translated correctly, much of the screen simply doesn’t get drawn. Even after shaders started working, rendering problems lingered for some time: menu backgrounds came up empty, or only the interface showed while the game world stayed black.",
+          "The connection with Wine needed work too. Fopla exchanges information with Wine according to a fixed set of rules called the ABI, and in real games there were places where the two sides didn’t line up. When each side reads the same information differently, the game can freeze or show nothing at all, so I matched up the connection one piece at a time.",
+          "Working through these problems in turn is what made today’s results possible. At the current pace, **I expect to complete Fopla around next month.** I’ll keep sharing news as I wrap up DirectX 11 and move on to DirectX 12 optimization.",
+          "Thank you for your patience and encouragement."
+        ],
+        "de": [
+          "Ich möchte euch Neuigkeiten zur Optimierung von Fopla geben.",
+          "Seit dem letzten Update habe ich Fopla weiter verfeinert und dafür selbst DirectX-11- und DirectX-12-Spiele laufen lassen. Diese Optimierungsarbeit läuft inzwischen schon seit einem Monat, und **bei DirectX 11 ist die Optimierung auf der Zielgeraden; die Leistung liegt jetzt nahe an D3DMetal.**",
+          "Den großen Sprung verdanke ich vor allem dem Beheben der **zwei größten Engpässe.** Als ich den Ablauf in echten Spielen verfolgt habe, zeigten sich Stellen, die ungewöhnlich viel Zeit kosteten. Sobald ich sie behoben hatte, war der Unterschied sofort auf dem Bildschirm zu sehen. Da ich die Hauptursache der Engpässe gefunden habe, dürfte die weitere Optimierung jetzt schneller vorangehen.",
+          "Im selben Hauptmenü ist die Bildrate von anfangs etwa **0,9 FPS** über **4,2 FPS** und **16,3 FPS** auf inzwischen rund **50 FPS** gestiegen. Auch im eigentlichen Spiel sind es rund 50 FPS.",
+          "Es gibt noch einiges zu optimieren, daher erwarte ich weitere Verbesserungen. Wenn auch die restlichen Stellen überarbeitet sind, rechne ich mit **einer um etwa 10–20 % höheren Leistung als D3DMetal.**",
+          "Bei DirectX-12-Spielen gibt es noch viel zu optimieren. Eine Zeit lang ließen sich die Shader nicht einmal kompilieren. Nachdem ich diese Probleme nach und nach behoben habe, **laufen die Spiele inzwischen immerhin.** Sobald die Optimierung für DirectX 11 abgeschlossen ist, werde ich mich voll auf DirectX 12 konzentrieren.",
+          "Der Weg bis hierhin war nicht immer einfach. Beim Testen echter Spiele zeigten sich Dinge, die ich im ursprünglichen Entwurf nicht bedacht hatte. Mit ein paar geänderten Codezeilen war das nicht zu lösen, deshalb **musste ich Teile der Struktur von Grund auf neu entwerfen.**",
+          "Eine Zeit lang funktionierten die Shader überhaupt nicht. Shader bestimmen, was auf dem Bildschirm wie gezeichnet wird. Werden sie nicht richtig übertragen, bleibt ein großer Teil des Bildes leer. Auch nachdem die Shader liefen, gab es noch eine Weile Darstellungsprobleme: Der Hintergrund des Menüs fehlte, oder es war nur die Benutzeroberfläche zu sehen, während die Spielwelt schwarz blieb.",
+          "Auch bei der Verbindung zu Wine gab es einiges zu tun. Fopla tauscht Informationen mit Wine nach festen Regeln aus, der sogenannten ABI. In echten Spielen passten diese Regeln an manchen Stellen nicht zusammen. Wenn beide Seiten dieselben Informationen unterschiedlich verstehen, friert das Spiel ein oder zeigt gar nichts an. Deshalb habe ich die Verbindung Stück für Stück abgestimmt.",
+          "Erst dadurch, dass ich diese Probleme nacheinander gelöst habe, wurden die heutigen Ergebnisse möglich. Wenn es so weitergeht, **sollte Fopla etwa im nächsten Monat fertig sein.** Über den Abschluss von DirectX 11 und die Optimierung von DirectX 12 halte ich euch weiter auf dem Laufenden.",
+          "Vielen Dank für eure Geduld und Unterstützung."
+        ],
+        "es": [
+          "Quiero contaros cómo va la optimización de Fopla.",
+          "Desde la última actualización, he seguido afinando Fopla ejecutando yo mismo juegos DirectX 11 y DirectX 12. Este trabajo de optimización ya lleva un mes, y **la parte de DirectX 11 está en su recta final, con un rendimiento que ya se acerca al de D3DMetal.**",
+          "Esta gran mejora se debe sobre todo a haber corregido **los dos mayores cuellos de botella.** Al seguir la ejecución de juegos reales aparecieron puntos que consumían muchísimo tiempo, y en cuanto los corregí, el cambio se notó enseguida en pantalla. Ahora que he dado con la causa principal, creo que el resto de la optimización avanzará más rápido.",
+          "En la misma pantalla del menú principal, la tasa de fotogramas ha pasado de unos **0,9 FPS** al principio a **4,2 FPS** y **16,3 FPS**, y ahora ronda los **50 FPS**. En partida real también ronda los 50 FPS.",
+          "Todavía queda optimización por hacer, así que espero que mejore aún más. Cuando termine de pulir lo que falta, espero conseguir **un rendimiento entre un 10 y un 20 % superior al de D3DMetal.**",
+          "A los juegos DirectX 12 todavía les queda mucha optimización. Durante un tiempo, los shaders ni siquiera llegaban a compilar; tras ir corrigiéndolo poco a poco, ahora **al menos funcionan.** Pienso centrarme de lleno en DirectX 12 cuando termine la optimización de DirectX 11.",
+          "Llegar hasta aquí no ha sido fácil. Al ejecutar juegos reales salieron a la luz cosas que no había previsto en el diseño inicial y, como no se arreglaban cambiando unas pocas líneas de código, **tuve que rediseñar desde cero parte de la estructura.**",
+          "Durante un tiempo, los shaders no funcionaban en absoluto. Los shaders deciden qué se dibuja en pantalla y cómo, así que si no se traducen bien, buena parte de la imagen no llega a dibujarse. Incluso cuando empezaron a funcionar, los problemas de renderizado siguieron un tiempo: el fondo del menú aparecía vacío, o solo se veía la interfaz mientras el mundo del juego quedaba en negro.",
+          "La conexión con Wine también necesitó trabajo. Fopla intercambia información con Wine siguiendo unas reglas fijas llamadas ABI, y en los juegos reales había puntos en los que ambas partes no coincidían. Si cada lado interpreta la misma información de forma distinta, el juego puede congelarse o no mostrar nada, así que fui ajustando la conexión pieza a pieza.",
+          "Haber ido resolviendo estos problemas uno tras otro es lo que ha hecho posibles los resultados actuales. Si todo sigue así, **creo que podré terminar Fopla hacia el mes que viene.** Os seguiré contando cómo va el cierre de DirectX 11 y la optimización de DirectX 12.",
+          "Gracias por vuestra paciencia y vuestro apoyo."
+        ],
+        "fr": [
+          "Je voudrais vous donner des nouvelles de l’optimisation de Fopla.",
+          "Depuis la dernière annonce, j’ai continué à peaufiner Fopla en lançant moi-même des jeux DirectX 11 et DirectX 12. Ce travail d’optimisation dure maintenant depuis un mois, et **côté DirectX 11, l’optimisation arrive dans sa dernière ligne droite, avec des performances désormais proches de D3DMetal.**",
+          "Ce grand bond en avant vient surtout de la correction **des deux plus gros goulots d’étranglement.** En suivant l’exécution de vrais jeux, j’ai trouvé des points qui prenaient un temps anormalement long, et dès qu’ils ont été corrigés, la différence s’est vue immédiatement à l’écran. Maintenant que j’ai identifié la cause principale, je pense que la suite de l’optimisation va s’accélérer.",
+          "Sur le même écran de menu principal, la fréquence d’images est passée d’environ **0,9 FPS** au départ à **4,2 FPS**, puis **16,3 FPS**, pour atteindre environ **50 FPS** aujourd’hui. En jeu, on tourne aussi autour des 50 FPS.",
+          "Il reste encore de l’optimisation à faire, donc je m’attends à ce que cela s’améliore encore. Une fois le reste peaufiné, j’espère atteindre **des performances supérieures d’environ 10 à 20 % à celles de D3DMetal.**",
+          "Pour les jeux DirectX 12, il reste encore beaucoup à optimiser. Pendant un temps, les shaders ne parvenaient même pas à être compilés ; après avoir corrigé ces problèmes un à un, les jeux **tournent au moins** aujourd’hui. Je compte me consacrer pleinement à DirectX 12 une fois l’optimisation de DirectX 11 terminée.",
+          "Le chemin jusqu’ici n’a pas toujours été simple. En lançant de vrais jeux, des points que je n’avais pas envisagés dans la conception initiale sont apparus, et comme quelques lignes de code ne suffisaient pas à les régler, **j’ai dû repenser certaines parties de la structure dès la conception.**",
+          "Pendant un temps, les shaders ne fonctionnaient pas du tout. Ce sont eux qui déterminent ce qui est dessiné à l’écran et comment ; s’ils ne sont pas correctement traduits, une grande partie de l’image n’est tout simplement pas dessinée. Même après que les shaders ont commencé à fonctionner, des problèmes de rendu ont persisté un moment : l’arrière-plan du menu restait vide, ou seule l’interface s’affichait tandis que le monde du jeu restait noir.",
+          "La connexion avec Wine a elle aussi demandé du travail. Fopla échange des informations avec Wine selon un ensemble de règles fixes appelé ABI, et dans de vrais jeux, les deux côtés ne concordaient pas à certains endroits. Quand chacun interprète différemment la même information, le jeu peut se figer ou ne rien afficher ; j’ai donc ajusté la connexion point par point.",
+          "C’est en réglant ces problèmes les uns après les autres que les résultats d’aujourd’hui ont été possibles. Si les choses continuent ainsi, **je pense pouvoir terminer Fopla vers le mois prochain.** Je continuerai à vous tenir au courant de la finalisation de DirectX 11 et de l’optimisation de DirectX 12.",
+          "Merci pour votre patience et vos encouragements."
+        ],
+        "ja": [
+          "Foplaの最適化の状況をお伝えしたいと思います。",
+          "前回のお知らせ以降、DirectX 11とDirectX 12のゲームを自分で動かしながら、Foplaの調整を続けてきました。こうした最適化作業はもう1か月続いていますが、**DirectX 11のほうは最適化が大詰めを迎え、D3DMetalに迫る水準まで上がってきました。**",
+          "今回大きく改善できたのは、**最大のボトルネックだった2か所**を解消できたことが大きいです。実際のゲームの動作を追ってみると、特に時間を取られている箇所があり、そこを直すとすぐに画面に変化が表れました。ボトルネックの大きな原因を見つけられたので、今後の最適化にも弾みがつきそうです。",
+          "同じメインメニュー画面で比べると、当初は約**0.9 FPS**だった画面が、**4.2 FPS**、**16.3 FPS**を経て、現在は**50 FPS**程度まで上がりました。実際のゲームプレイ画面でも50 FPS前後が出ています。",
+          "まだ最適化できる部分が残っているので、さらに良くなると期待しています。残りの部分まで仕上げれば、**D3DMetalより10〜20%ほど高い性能**も出せると見込んでいます。",
+          "DirectX 12のゲームは、まだ最適化すべき部分が多く残っています。一時期はシェーダーのコンパイル自体ができない問題もあり、それを一つずつ直して、今は**とりあえず動く程度**まで来ました。DirectX 11の最適化を終えてから、本格的に取り組む予定です。",
+          "ここまでの道のりは、決して順調なことばかりではありませんでした。実際のゲームを動かしてみると、最初の設計では考えが及ばなかった部分が見えてきて、コードを数行直すだけでは解決できなかったため、**一部の構造は設計からやり直す必要がありました。**",
+          "一時期は、シェーダーがまったく動かないこともありました。シェーダーは画面に何をどう描くかを決めるものなので、これが正しく変換されないと、画面の大部分が描かれません。シェーダーが動き始めてからも、メニューの背景が空っぽになったり、インターフェースだけが表示されてゲームの世界は真っ黒になったりと、描画の問題がしばらく続きました。",
+          "Wineとの接続にも手を入れる必要がありました。FoplaはABIという決められたルールに沿ってWineと情報をやり取りしていますが、実際のゲームではこのルールが食い違う箇所がありました。同じ情報を互いに違う意味で受け取ると、ゲームが止まったり画面が表示されなくなったりするため、接続部分を一つずつ合わせていきました。",
+          "こうしていくつもの問題を順に解決してきたからこそ、今の結果にたどり着けました。このままの流れなら、**来月ごろにはFoplaを完成させられそうです。** DirectX 11の仕上げとDirectX 12の最適化についても、引き続きお伝えしていきます。",
+          "お待ちいただき、応援してくださってありがとうございます。"
+        ],
+        "zh-Hans": [
+          "想和大家分享 Fopla 的优化进展。",
+          "上次分享之后，我一直亲自运行 DirectX 11 和 DirectX 12 游戏，持续打磨 Fopla。这样的优化工作已经进行了一个月，其中**DirectX 11 部分的优化已进入收尾阶段，性能已接近 D3DMetal 的水平。**",
+          "这次能有明显提升，很大程度上是因为解决了**最主要的两个瓶颈**。跟踪实际游戏的运行过程后，我发现有几处特别耗时的地方，修正之后，画面马上就有了变化。既然已经找到了瓶颈的主要原因，接下来的优化应该也会加快。",
+          "以同一个主菜单画面为准，最初约 **0.9 FPS** 的画面，经过 **4.2 FPS** 和 **16.3 FPS**，目前已经提升到约 **50 FPS**。实际游玩画面也在 50 FPS 上下。",
+          "还有一些可以优化的地方，所以我期待接下来会更好。等剩下的部分也打磨完成，预计能达到**比 D3DMetal 高 10~20% 左右的性能**。",
+          "DirectX 12 游戏还有很多需要优化的地方。有一段时间，连着色器编译本身都无法完成；把这些问题逐一修正后，现在已经达到**能运行起来的程度**。等 DirectX 11 的优化收尾后，我会全力投入 DirectX 12。",
+          "走到这一步并不总是一帆风顺。实际运行游戏后，最初设计中没有考虑到的部分暴露了出来，而且不是改几行代码就能解决的，所以**部分结构不得不从设计开始重新调整。**",
+          "有一段时间，着色器完全无法工作。着色器决定了画面上画什么、怎么画，如果没有正确转换，画面的大部分就画不出来。着色器开始运作之后，渲染问题也持续了一段时间：菜单背景一片空白，或者只显示界面，游戏世界却是一片黑。",
+          "与 Wine 的连接也有需要修正的地方。Fopla 依照名为 ABI 的既定规则与 Wine 交换信息，但在实际游戏中，有些地方双方的规则对不上。如果双方对同一信息的理解不同，游戏就可能卡住或无法显示画面，所以我把连接的部分逐一对齐。",
+          "正是因为把这些问题依次解决，才有了现在的成果。照这样的势头，**预计下个月前后就能完成 Fopla。** DirectX 11 的收尾和 DirectX 12 的优化进展，我也会继续和大家分享。",
+          "感谢大家的耐心等待和支持。"
+        ],
+        "zh-Hant": [
+          "想和大家分享 Fopla 的最佳化進展。",
+          "上次分享之後，我一直親自執行 DirectX 11 和 DirectX 12 遊戲，持續打磨 Fopla。這樣的最佳化工作已經進行了一個月，其中**DirectX 11 部分的最佳化已進入收尾階段，效能已接近 D3DMetal 的水準。**",
+          "這次能有明顯提升，很大程度上是因為解決了**最主要的兩個瓶頸**。追蹤實際遊戲的執行過程後，我發現有幾處特別耗時的地方，修正之後，畫面馬上就有了變化。既然已經找到了瓶頸的主要原因，接下來的最佳化應該也會加快。",
+          "以同一個主選單畫面為準，最初約 **0.9 FPS** 的畫面，經過 **4.2 FPS** 和 **16.3 FPS**，目前已經提升到約 **50 FPS**。實際遊玩畫面也在 50 FPS 上下。",
+          "還有一些可以最佳化的地方，所以我期待接下來會更好。等剩下的部分也打磨完成，預計能達到**比 D3DMetal 高 10~20% 左右的效能**。",
+          "DirectX 12 遊戲還有很多需要最佳化的地方。有一段時間，連著色器編譯本身都無法完成；把這些問題逐一修正後，現在已經達到**能執行起來的程度**。等 DirectX 11 的最佳化收尾後，我會全力投入 DirectX 12。",
+          "走到這一步並不總是一帆風順。實際執行遊戲後，最初設計中沒有考慮到的部分暴露了出來，而且不是改幾行程式碼就能解決的，所以**部分結構不得不從設計開始重新調整。**",
+          "有一段時間，著色器完全無法運作。著色器決定了畫面上畫什麼、怎麼畫，如果沒有正確轉譯，畫面的大部分就畫不出來。著色器開始運作之後，渲染問題也持續了一段時間：選單背景一片空白，或者只顯示介面，遊戲世界卻是一片黑。",
+          "與 Wine 的連接也有需要修正的地方。Fopla 依照名為 ABI 的既定規則與 Wine 交換資訊，但在實際遊戲中，有些地方雙方的規則對不上。如果雙方對同一資訊的理解不同，遊戲就可能卡住或無法顯示畫面，所以我把連接的部分逐一對齊。",
+          "正是因為把這些問題依序解決，才有了現在的成果。照這樣的勢頭，**預計下個月前後就能完成 Fopla。** DirectX 11 的收尾和 DirectX 12 的最佳化進展，我也會繼續和大家分享。",
+          "感謝大家的耐心等待和支持。"
+        ]
+      },
+      "images": [
+        {
+          "src": "site-assets/announcements/fopla-optimization-20261127-0-9-fps.png",
+          "width": 3024,
+          "height": 1890,
+          "afterParagraph": 3,
+          "caption": {
+            "ko": "초기 메인 메뉴 화면 — 약 0.9 FPS",
+            "en": "Early main menu — about 0.9 FPS",
+            "de": "Frühes Hauptmenü – etwa 0,9 FPS",
+            "es": "Menú principal inicial — unos 0,9 FPS",
+            "fr": "Menu principal au début — environ 0,9 FPS",
+            "ja": "初期のメインメニュー画面 — 約0.9 FPS",
+            "zh-Hans": "初期主菜单画面 — 约 0.9 FPS",
+            "zh-Hant": "初期主選單畫面 — 約 0.9 FPS"
+          },
+          "alt": {
+            "ko": "포플라 Frame Check에 원본 GPU 0.9 FPS가 표시되고 배경이 그려지지 않은 메인 메뉴 화면",
+            "en": "Main menu with Fopla Frame Check showing 0.9 original GPU FPS and no background drawn",
+            "de": "Hauptmenü mit 0,9 Original-GPU-FPS in Fopla Frame Check, ohne gezeichneten Hintergrund",
+            "es": "Menú principal con 0,9 FPS de GPU originales en Fopla Frame Check y sin fondo dibujado",
+            "fr": "Menu principal avec 0,9 FPS GPU d’origine dans Fopla Frame Check, sans arrière-plan dessiné",
+            "ja": "Fopla Frame Checkに元のGPUフレームレート0.9 FPSが表示され、背景が描かれていないメインメニュー画面",
+            "zh-Hans": "Fopla Frame Check 显示原始 GPU 帧率为 0.9 FPS、背景未绘制的主菜单画面",
+            "zh-Hant": "Fopla Frame Check 顯示原始 GPU 影格率為 0.9 FPS、背景未繪製的主選單畫面"
+          }
+        },
+        {
+          "src": "site-assets/announcements/fopla-optimization-20261127-4-2-fps.png",
+          "width": 3000,
+          "height": 1878,
+          "afterParagraph": 3,
+          "caption": {
+            "ko": "최적화 진행 화면 — 약 4.2 FPS",
+            "en": "Optimization in progress — about 4.2 FPS",
+            "de": "Optimierung im Verlauf – etwa 4,2 FPS",
+            "es": "Optimización en curso — unos 4,2 FPS",
+            "fr": "Optimisation en cours — environ 4,2 FPS",
+            "ja": "最適化途中の画面 — 約4.2 FPS",
+            "zh-Hans": "优化过程中的画面 — 约 4.2 FPS",
+            "zh-Hant": "最佳化過程中的畫面 — 約 4.2 FPS"
+          },
+          "alt": {
+            "ko": "포플라 Frame Check에 원본 GPU 4.2 FPS가 표시된 메인 메뉴 화면",
+            "en": "Main menu with Fopla Frame Check showing 4.2 original GPU FPS",
+            "de": "Hauptmenü mit 4,2 Original-GPU-FPS in Fopla Frame Check",
+            "es": "Menú principal con 4,2 FPS de GPU originales en Fopla Frame Check",
+            "fr": "Menu principal avec 4,2 FPS GPU d’origine dans Fopla Frame Check",
+            "ja": "Fopla Frame Checkに元のGPUフレームレート4.2 FPSが表示されたメインメニュー画面",
+            "zh-Hans": "Fopla Frame Check 显示原始 GPU 帧率为 4.2 FPS 的主菜单画面",
+            "zh-Hant": "Fopla Frame Check 顯示原始 GPU 影格率為 4.2 FPS 的主選單畫面"
+          }
+        },
+        {
+          "src": "site-assets/announcements/fopla-optimization-20261127-16-3-fps.png",
+          "width": 2714,
+          "height": 1700,
+          "afterParagraph": 3,
+          "caption": {
+            "ko": "최적화 진행 화면 — 약 16.3 FPS",
+            "en": "Optimization in progress — about 16.3 FPS",
+            "de": "Optimierung im Verlauf – etwa 16,3 FPS",
+            "es": "Optimización en curso — unos 16,3 FPS",
+            "fr": "Optimisation en cours — environ 16,3 FPS",
+            "ja": "最適化途中の画面 — 約16.3 FPS",
+            "zh-Hans": "优化过程中的画面 — 约 16.3 FPS",
+            "zh-Hant": "最佳化過程中的畫面 — 約 16.3 FPS"
+          },
+          "alt": {
+            "ko": "포플라 Frame Check에 원본 GPU 16.3 FPS가 표시된 메인 메뉴 화면",
+            "en": "Main menu with Fopla Frame Check showing 16.3 original GPU FPS",
+            "de": "Hauptmenü mit 16,3 Original-GPU-FPS in Fopla Frame Check",
+            "es": "Menú principal con 16,3 FPS de GPU originales en Fopla Frame Check",
+            "fr": "Menu principal avec 16,3 FPS GPU d’origine dans Fopla Frame Check",
+            "ja": "Fopla Frame Checkに元のGPUフレームレート16.3 FPSが表示されたメインメニュー画面",
+            "zh-Hans": "Fopla Frame Check 显示原始 GPU 帧率为 16.3 FPS 的主菜单画面",
+            "zh-Hant": "Fopla Frame Check 顯示原始 GPU 影格率為 16.3 FPS 的主選單畫面"
+          }
+        },
+        {
+          "src": "site-assets/announcements/fopla-optimization-20261127-50-fps.png",
+          "width": 3000,
+          "height": 1878,
+          "afterParagraph": 3,
+          "caption": {
+            "ko": "최근 테스트 화면 — 약 50 FPS",
+            "en": "Latest test scene — about 50 FPS",
+            "de": "Neueste Testszene – etwa 50 FPS",
+            "es": "Escena de prueba más reciente — unos 50 FPS",
+            "fr": "Dernière scène de test — environ 50 FPS",
+            "ja": "最近のテスト画面 — 約50 FPS",
+            "zh-Hans": "最近的测试画面 — 约 50 FPS",
+            "zh-Hant": "最近的測試畫面 — 約 50 FPS"
+          },
+          "alt": {
+            "ko": "포플라 Frame Check에 원본 GPU 50.1 FPS가 표시된 메인 메뉴 화면",
+            "en": "Main menu with Fopla Frame Check showing 50.1 original GPU FPS",
+            "de": "Hauptmenü mit 50,1 Original-GPU-FPS in Fopla Frame Check",
+            "es": "Menú principal con 50,1 FPS de GPU originales en Fopla Frame Check",
+            "fr": "Menu principal avec 50,1 FPS GPU d’origine dans Fopla Frame Check",
+            "ja": "Fopla Frame Checkに元のGPUフレームレート50.1 FPSが表示されたメインメニュー画面",
+            "zh-Hans": "Fopla Frame Check 显示原始 GPU 帧率为 50.1 FPS 的主菜单画面",
+            "zh-Hant": "Fopla Frame Check 顯示原始 GPU 影格率為 50.1 FPS 的主選單畫面"
+          }
+        },
+        {
+          "src": "site-assets/announcements/fopla-optimization-20261127-gameplay-54-5-fps.png",
+          "width": 3024,
+          "height": 1890,
+          "afterParagraph": 3,
+          "caption": {
+            "ko": "최근 게임 플레이 화면 — 약 54.5 FPS",
+            "en": "Latest gameplay — about 54.5 FPS",
+            "de": "Neueste Spielszene – etwa 54,5 FPS",
+            "es": "Partida más reciente — unos 54,5 FPS",
+            "fr": "Dernière scène en jeu — environ 54,5 FPS",
+            "ja": "最近のゲームプレイ画面 — 約54.5 FPS",
+            "zh-Hans": "最近的游玩画面 — 约 54.5 FPS",
+            "zh-Hant": "最近的遊玩畫面 — 約 54.5 FPS"
+          },
+          "alt": {
+            "ko": "포플라 Frame Check에 원본 GPU 54.5 FPS가 표시된 게임 플레이 화면",
+            "en": "Gameplay with Fopla Frame Check showing 54.5 original GPU FPS",
+            "de": "Spielszene mit 54,5 Original-GPU-FPS in Fopla Frame Check",
+            "es": "Partida con 54,5 FPS de GPU originales en Fopla Frame Check",
+            "fr": "Scène de jeu avec 54,5 FPS GPU d’origine dans Fopla Frame Check",
+            "ja": "Fopla Frame Checkに元のGPUフレームレート54.5 FPSが表示されたゲームプレイ画面",
+            "zh-Hans": "Fopla Frame Check 显示原始 GPU 帧率为 54.5 FPS 的游玩画面",
+            "zh-Hant": "Fopla Frame Check 顯示原始 GPU 影格率為 54.5 FPS 的遊玩畫面"
+          }
+        },
+        {
+          "src": "site-assets/announcements/fopla-optimization-20261127-dx12-shader.png",
+          "width": 3024,
+          "height": 1964,
+          "afterParagraph": 5,
+          "caption": {
+            "ko": "DirectX 12 게임의 셰이더 준비 화면",
+            "en": "Shader preparation screen in a DirectX 12 game",
+            "de": "Shader-Vorbereitung in einem DirectX-12-Spiel",
+            "es": "Pantalla de preparación de shaders en un juego DirectX 12",
+            "fr": "Écran de préparation des shaders dans un jeu DirectX 12",
+            "ja": "DirectX 12ゲームのシェーダー準備画面",
+            "zh-Hans": "DirectX 12 游戏的着色器准备画面",
+            "zh-Hant": "DirectX 12 遊戲的著色器準備畫面"
+          },
+          "alt": {
+            "ko": "DirectX 12 게임에서 셰이더 준비가 100%까지 진행된 화면",
+            "en": "Shader preparation screen at 100% in a DirectX 12 game",
+            "de": "Shader-Vorbereitung bei 100 % in einem DirectX-12-Spiel",
+            "es": "Pantalla de preparación de shaders al 100 % en un juego DirectX 12",
+            "fr": "Écran de préparation des shaders à 100 % dans un jeu DirectX 12",
+            "ja": "DirectX 12ゲームでシェーダー準備が100%まで進んだ画面",
+            "zh-Hans": "DirectX 12 游戏中着色器准备进行到 100% 的画面",
+            "zh-Hant": "DirectX 12 遊戲中著色器準備進行到 100% 的畫面"
+          }
+        },
+        {
+          "src": "site-assets/announcements/fopla-optimization-20261127-dx12-menu.png",
+          "width": 3024,
+          "height": 1964,
+          "afterParagraph": 5,
+          "caption": {
+            "ko": "DirectX 12 게임 메인 메뉴 — 약 58 FPS",
+            "en": "DirectX 12 game main menu — about 58 FPS",
+            "de": "Hauptmenü eines DirectX-12-Spiels – etwa 58 FPS",
+            "es": "Menú principal de un juego DirectX 12 — unos 58 FPS",
+            "fr": "Menu principal d’un jeu DirectX 12 — environ 58 FPS",
+            "ja": "DirectX 12ゲームのメインメニュー — 約58 FPS",
+            "zh-Hans": "DirectX 12 游戏主菜单 — 约 58 FPS",
+            "zh-Hant": "DirectX 12 遊戲主選單 — 約 58 FPS"
+          },
+          "alt": {
+            "ko": "포플라 Frame Check에 원본 GPU 58.0 FPS가 표시된 DirectX 12 게임 메인 메뉴 화면",
+            "en": "DirectX 12 game main menu with Fopla Frame Check showing 58.0 original GPU FPS",
+            "de": "Hauptmenü eines DirectX-12-Spiels mit 58,0 Original-GPU-FPS in Fopla Frame Check",
+            "es": "Menú principal de un juego DirectX 12 con 58,0 FPS de GPU originales en Fopla Frame Check",
+            "fr": "Menu principal d’un jeu DirectX 12 avec 58,0 FPS GPU d’origine dans Fopla Frame Check",
+            "ja": "Fopla Frame Checkに元のGPUフレームレート58.0 FPSが表示されたDirectX 12ゲームのメインメニュー画面",
+            "zh-Hans": "Fopla Frame Check 显示原始 GPU 帧率为 58.0 FPS 的 DirectX 12 游戏主菜单画面",
+            "zh-Hant": "Fopla Frame Check 顯示原始 GPU 影格率為 58.0 FPS 的 DirectX 12 遊戲主選單畫面"
+          }
+        },
+        {
+          "src": "site-assets/announcements/fopla-optimization-20261127-dx12-gameplay.png",
+          "width": 3024,
+          "height": 1964,
+          "afterParagraph": 5,
+          "caption": {
+            "ko": "DirectX 12 게임 플레이 화면 — 약 9 FPS",
+            "en": "DirectX 12 gameplay — about 9 FPS",
+            "de": "Spielszene eines DirectX-12-Spiels – etwa 9 FPS",
+            "es": "Partida en un juego DirectX 12 — unos 9 FPS",
+            "fr": "En jeu dans un titre DirectX 12 — environ 9 FPS",
+            "ja": "DirectX 12ゲームのプレイ画面 — 約9 FPS",
+            "zh-Hans": "DirectX 12 游戏游玩画面 — 约 9 FPS",
+            "zh-Hant": "DirectX 12 遊戲遊玩畫面 — 約 9 FPS"
+          },
+          "alt": {
+            "ko": "포플라 Frame Check에 원본 GPU 9.1 FPS가 표시된 DirectX 12 게임 플레이 화면",
+            "en": "DirectX 12 gameplay with Fopla Frame Check showing 9.1 original GPU FPS",
+            "de": "Spielszene eines DirectX-12-Spiels mit 9,1 Original-GPU-FPS in Fopla Frame Check",
+            "es": "Partida en un juego DirectX 12 con 9,1 FPS de GPU originales en Fopla Frame Check",
+            "fr": "Scène de jeu DirectX 12 avec 9,1 FPS GPU d’origine dans Fopla Frame Check",
+            "ja": "Fopla Frame Checkに元のGPUフレームレート9.1 FPSが表示されたDirectX 12ゲームのプレイ画面",
+            "zh-Hans": "Fopla Frame Check 显示原始 GPU 帧率为 9.1 FPS 的 DirectX 12 游戏游玩画面",
+            "zh-Hant": "Fopla Frame Check 顯示原始 GPU 影格率為 9.1 FPS 的 DirectX 12 遊戲遊玩畫面"
+          }
+        },
+        {
+          "src": "site-assets/announcements/fopla-optimization-20261127-rendering-issue.png",
+          "width": 3000,
+          "height": 1878,
+          "afterParagraph": 7,
+          "caption": {
+            "ko": "렌더링 문제 — 인터페이스만 보이고 게임 화면이 검게 나오던 모습",
+            "en": "Rendering issue — only the interface visible while the game screen stayed black",
+            "de": "Darstellungsproblem – nur die Benutzeroberfläche sichtbar, das Spielbild schwarz",
+            "es": "Problema de renderizado — solo se veía la interfaz y la imagen del juego quedaba en negro",
+            "fr": "Problème de rendu — seule l’interface s’affichait et l’image du jeu restait noire",
+            "ja": "描画の問題 — インターフェースだけが表示され、ゲーム画面が真っ黒だった様子",
+            "zh-Hans": "渲染问题 — 只显示界面、游戏画面一片黑的情况",
+            "zh-Hant": "渲染問題 — 只顯示介面、遊戲畫面一片黑的情況"
+          },
+          "alt": {
+            "ko": "인터페이스만 표시되고 게임 화면은 검게 나온 렌더링 오류 화면",
+            "en": "Rendering error screen showing only the interface while the game view is black",
+            "de": "Darstellungsfehler: Nur die Benutzeroberfläche ist sichtbar, das Spielbild bleibt schwarz",
+            "es": "Pantalla con error de renderizado: solo se ve la interfaz y la imagen del juego está en negro",
+            "fr": "Écran avec erreur de rendu : seule l’interface est visible et l’image du jeu reste noire",
+            "ja": "インターフェースだけが表示され、ゲーム画面が真っ黒になった描画エラーの画面",
+            "zh-Hans": "只显示界面、游戏画面为黑色的渲染错误画面",
+            "zh-Hant": "只顯示介面、遊戲畫面為黑色的渲染錯誤畫面"
+          }
+        }
+      ],
+      "href": "updates.html#update-forgeplay-fopla-optimization-20261127"
+    },
     {
       "id": "forgeplay-fopla-development-20261111",
       "type": "project",
       "publishedAt": "2026-11-11",
-      "featured": true,
+      "featured": false,
       "titles": {
         "ko": "ForgePlay 자체 그래픽스 번역 레이어, 포플라(Fopla)의 개발 소식을 전합니다.",
         "en": "An update on Fopla, ForgePlay’s own graphics translation layer",
