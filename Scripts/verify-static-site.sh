@@ -1789,9 +1789,10 @@ expected_developer_app_ids = {
     "seolapin",
     "brambletread",
     "moonwhisk-vale",
+    "forgeplayvp",
 }
 developer_app_ids = set()
-platform_counts = {"mac": 0, "ipad": 0, "iphone": 0}
+platform_counts = {"mac": 0, "ipad": 0, "iphone": 0, "vision": 0}
 for app in developer_apps:
     identifier = app.get("id") if isinstance(app, dict) else None
     if not isinstance(identifier, str) or not identifier or identifier in developer_app_ids:
@@ -1856,7 +1857,7 @@ for app in developer_apps:
 
 if developer_app_ids != expected_developer_app_ids:
     raise SystemExit("developer app catalog does not match the in-app catalog")
-if platform_counts != {"mac": 7, "ipad": 4, "iphone": 2}:
+if platform_counts != {"mac": 7, "ipad": 4, "iphone": 2, "vision": 1}:
     raise SystemExit(f"developer app platform counts are invalid: {platform_counts}")
 if [app["id"] for app in developer_apps[:2]] != ["forgeplay", "majordex"]:
     raise SystemExit("MajorDex must be the first App Store app after ForgePlay")

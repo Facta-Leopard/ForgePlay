@@ -85,7 +85,7 @@
           "minLength": 1
         },
         "platform": {
-          "enum": ["mac", "ipad", "iphone"]
+          "enum": ["mac", "ipad", "iphone", "vision"]
         },
         "kind": {
           "enum": ["app", "game"]

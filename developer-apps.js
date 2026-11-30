@@ -8,7 +8,7 @@
   };
 
   const databaseURL = cacheBustedDataURL("site-data/developer-apps.json");
-  const platforms = new Set(["mac", "ipad", "iphone"]);
+  const platforms = new Set(["mac", "ipad", "iphone", "vision"]);
   const views = new Set(["catalog", "development"]);
   const grid = document.querySelector("[data-developer-app-grid]");
   const count = document.querySelector("[data-developer-app-count]");
