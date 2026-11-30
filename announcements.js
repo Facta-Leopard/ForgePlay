@@ -133,7 +133,15 @@
     parent.append(document.createTextNode(text.slice(offset)));
   };
 
+  const imageLocales = ["en", "ko", "de", "es", "fr", "ja", "zh-Hans", "zh-Hant"];
+  const imageMatchesLocale = (asset, selectedLocale) => {
+    if (!Array.isArray(asset.locales)) return true;
+    const effective = imageLocales.includes(selectedLocale) ? selectedLocale : "en";
+    return asset.locales.includes(effective);
+  };
+
   const appendImage = (parent, asset, selectedLocale, className = "") => {
+    if (!imageMatchesLocale(asset, selectedLocale)) return;
     if (!/^site-assets\/announcements\/[a-z0-9-]+\.(?:jpg|png|gif)$/.test(asset.src)) return;
     const figure = document.createElement("figure");
     figure.className = className;
@@ -156,7 +164,7 @@
 
   const appendAction = (parent, action, selectedLocale) => {
     const releaseDownload = /^https:\/\/github\.com\/Facta-Leopard\/ForgePlay\/releases\/download\/v([0-9]+\.[0-9]+\.[0-9]+)\/ForgePlay-\1-[0-9]+\.dmg$/;
-    if (!["https://github.com/Facta-Leopard/ForgePlay/issues", "site-assets/guide.html", "https://facta-leopard.github.io/ForgePlayVP/", "https://store.steampowered.com/subscriber_agreement/", "https://github.com/Sikarugir-App/Sikarugir", "updates.html#update-forgeplay-2-1-0-released", "updates.html#update-forgeplay-graphics-optimization-research", "https://x.com/asha_shar/status/2110083127741702241", "https://github.com/Facta-Leopard/ForgePlay/releases/tag/v2.3.0", "https://support.apple.com/en-us/149521", "https://www.microsoft.com/en-us/security/blog/2026/10/30/inside-malicious-claude-code-branded-cursor-extension-persistent-ssh-backdoor/"].includes(action.href)
+    if (!["https://github.com/Facta-Leopard/ForgePlay/issues", "site-assets/guide.html", "https://facta-leopard.github.io/ForgePlayVP/", "https://store.steampowered.com/subscriber_agreement/", "https://github.com/Sikarugir-App/Sikarugir", "updates.html#update-forgeplay-2-1-0-released", "updates.html#update-forgeplay-graphics-optimization-research", "https://x.com/asha_shar/status/2110083127741702241", "https://github.com/Facta-Leopard/ForgePlay/releases/tag/v2.3.0", "https://support.apple.com/en-us/149521", "https://www.microsoft.com/en-us/security/blog/2026/10/30/inside-malicious-claude-code-branded-cursor-extension-persistent-ssh-backdoor/", "https://apps.apple.com/us/app/forgeplayvp/id6821667893"].includes(action.href)
       && !releaseDownload.test(action.href)) return;
     const link = appendTextElement(parent, "a", "update-feedback-button", localizedText(action.label, selectedLocale));
     const href=action.href==='https://facta-leopard.github.io/ForgePlayVP/'?action.href+selectedLocale+'/':action.href;
