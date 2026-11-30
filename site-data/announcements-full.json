@@ -1,13 +1,1676 @@
 {
   "$schema": "./announcements.schema.json",
   "schemaVersion": 2,
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-01",
   "announcements": [
+    {
+      "id": "forgeplayvp-app-store-release-20261201",
+      "type": "release",
+      "publishedAt": "2026-12-01",
+      "featured": true,
+      "titles": {
+        "ko": "Vision Pro용 ForgePlayVP가 App Store에 출시되었습니다.",
+        "en": "ForgePlayVP for Vision Pro is now on the App Store",
+        "de": "ForgePlayVP für Vision Pro ist jetzt im App Store",
+        "es": "ForgePlayVP para Vision Pro ya está en la App Store",
+        "fr": "ForgePlayVP pour Vision Pro est disponible sur l’App Store",
+        "ja": "Vision Pro用ForgePlayVPがApp Storeで公開されました。",
+        "zh-Hans": "Vision Pro 版 ForgePlayVP 已在 App Store 上架",
+        "zh-Hant": "Vision Pro 版 ForgePlayVP 已在 App Store 上架"
+      },
+      "summaries": {
+        "ko": "Vision Pro용 ForgePlayVP가 App Store 심사를 통과해 출시되었습니다. 한 달 넘는 심사 지연과 반려를 겪었지만, 결국 처음 제출한 그대로 승인되었습니다. 이제 ForgePlay와 연결해 Vision Pro에서 VR 게임을 즐길 수 있습니다. 안티치트 게임은 제외됩니다.",
+        "en": "ForgePlayVP for Vision Pro has passed App Store review and is now available. After more than a month of review delays and rejections, it was finally approved exactly as first submitted. You can now connect it to ForgePlay and play VR games on Vision Pro. Games with anti-cheat are not supported.",
+        "de": "ForgePlayVP für Vision Pro hat die App-Store-Prüfung bestanden und ist jetzt verfügbar. Nach über einem Monat Verzögerung und Ablehnungen wurde die App am Ende genau so freigegeben, wie sie ursprünglich eingereicht wurde. Mit ForgePlay verbunden lassen sich jetzt VR-Spiele auf der Vision Pro spielen. Spiele mit Anti-Cheat werden nicht unterstützt.",
+        "es": "ForgePlayVP para Vision Pro ha superado la revisión de la App Store y ya está disponible. Tras más de un mes de retrasos y rechazos, al final se aprobó exactamente tal como se envió. Ahora puedes conectarla a ForgePlay y jugar juegos de RV en Vision Pro. No se admiten juegos con antitrampas.",
+        "fr": "ForgePlayVP pour Vision Pro a passé la vérification de l’App Store et est maintenant disponible. Après plus d’un mois de retards et de refus, l’app a finalement été approuvée telle qu’elle avait été soumise. Vous pouvez désormais la connecter à ForgePlay et jouer à des jeux VR sur Vision Pro. Les jeux avec anti-triche ne sont pas pris en charge.",
+        "ja": "Vision Pro用ForgePlayVPがApp Store審査を通過し、公開されました。1か月以上の審査遅延とリジェクトを経て、最終的には最初に提出したまま承認されました。ForgePlayと接続して、Vision ProでVRゲームを楽しめます。アンチチートを使うゲームは対象外です。",
+        "zh-Hans": "Vision Pro 版 ForgePlayVP 已通过 App Store 审核并上架。经历了一个多月的审核拖延和拒绝后，最终按最初提交的原样获得批准。现在可以与 ForgePlay 连接，在 Vision Pro 上畅玩 VR 游戏。使用反作弊的游戏除外。",
+        "zh-Hant": "Vision Pro 版 ForgePlayVP 已通過 App Store 審查並上架。歷經一個多月的審查延宕與退件後，最終以最初提交的原樣獲得核准。現在可以與 ForgePlay 連線，在 Vision Pro 上暢玩 VR 遊戲。使用反作弊的遊戲除外。"
+      },
+      "paragraphs": {
+        "ko": [
+          "**Vision Pro용 ForgePlayVP가 App Store에 출시되었습니다.** 이제 Mac의 ForgePlay와 Vision Pro의 ForgePlayVP를 연결해, Steam의 VR 게임을 Vision Pro에서 즐길 수 있습니다. ForgePlayVP는 무료이며 App Store에서 바로 받으실 수 있습니다.",
+          "## 처음 제출한 그대로 승인되었습니다",
+          "오래 기다려 주신 만큼, 그동안의 심사 과정을 있는 그대로 말씀드리려 합니다.",
+          "10월 13일 받은 첫 번째 반려는 실제 기기로 연결 과정을 보여 주는 시연 영상을 달라는 요청이었고, 같은 날 아래 영상을 보냈습니다. 10월 16일에는 Vision Pro와 Mac이 같은 로컬 네트워크에 있어야 하는지 묻는 질문을 받았고, 9분 만에 답변했습니다.",
+          "ForgePlayVP는 사용자 본인의 Mac과 가까이 있는 Vision Pro를 직접 연결하는 앱입니다. 처음 한 번 Mac 화면에 표시되는 페어링 코드를 입력해야 연결되고, 인터넷이나 중계 서버를 거치는 경로는 아예 없습니다. 당시에는 두 기기가 Wi-Fi 공유기를 거치지 않고 AWDL로 직접 데이터를 주고받기 때문에, **같은 공유기에 연결할 필요는 없다**고 답했습니다.",
+          "그 뒤로 한 달 가까이 아무 결과가 없었습니다. 그 사이 빠른 심사 요청과 문의 메일을 여러 차례 보냈지만 답은 거의 없었고, 돌아온 답장은 심사 절차를 안내하는 내용뿐이었습니다.",
+          "더 기다릴 수 없다고 판단해, **전기통신사업법이 금지하는 앱 심사의 부당한 지연**으로 정부에 신고했습니다. 그리고 바로 다음 날인 11월 19일, 가이드라인 4.2.7 원격 데스크톱 클라이언트 조항에 맞지 않는다는 반려 통보를 받았습니다. 호스트는 사용자 본인 소유의 컴퓨터여야 하고, 두 기기는 LAN 기반의 로컬 네트워크로 연결되어야 한다는 조건이었습니다.",
+          "ForgePlayVP는 이 조건을 처음부터 지키고 있었습니다. 본인의 Mac과 바로 옆의 Vision Pro가 직접 연결되는 것도 로컬 연결입니다. 하지만 10월 16일의 답변은 LAN 조건을 지키지 않는다는 뜻으로 받아들여졌고, 이의를 제기했지만 11월 26일 App Review Board는 원래 판단이 맞다며 받아들이지 않았습니다. 이때 Apple 담당자가 전화로 결과를 설명하겠다는 안내도 받았지만, 승인될 때까지 전화는 오지 않았습니다.",
+          "그리고 12월 1일 아침, ForgePlayVP는 심사를 통과했습니다. **앱은 한 줄도 고치지 않았습니다. 처음 제출한 1.0 빌드 1 그대로 승인되었습니다.**",
+          "10월 12일 첫 심사부터 승인까지 50일이 걸렸습니다. 고칠 것이 없던 앱이 그대로 승인되기까지 이만큼 걸렸다는 점에서, **저는 이번 심사 지연과 반려가 부당했다고 생각합니다.** 신고한 건은 관계 기관이 Apple에 의견을 조회한 상태이며, 진행되는 내용이 있으면 알려 드리겠습니다.",
+          "## Vision Pro에서 VR 게임 즐기기",
+          "Mac에서 실행한 Steam의 VR 게임을 Vision Pro에서 즐길 수 있습니다. 머리와 손의 움직임이 게임에 반영되고, **별도의 VR 컨트롤러 없이 맨손으로 가리키고 손가락을 맞대어 선택**할 수 있습니다. DualSense와 Xbox 컨트롤러도 사용할 수 있습니다.",
+          "이용하려면 다음이 필요합니다.",
+          "- macOS 27 이상의 Apple Silicon Mac과 ForgePlay 2.2.0 이상\n- visionOS 27 이상의 Apple Vision Pro와 ForgePlayVP\n- 처음 한 번 Mac에 표시되는 페어링 코드를 입력하면, 이후에는 저장된 Mac에 자동으로 연결됩니다.\n- 플레이하는 동안 Mac 가상 디스플레이와 AWDL 연결을 유지해 주세요.",
+          "다음은 지원하지 않습니다.",
+          "- **안티치트를 사용하는 게임**\n- DirectX 12 게임\n- VR이 아닌 게임을 VR로 바꿔 실행하는 기능, SteamVR 대시보드와 오버레이 앱",
+          "자세한 연결 방법은 사용 가이드와 ForgePlayVP 홈페이지에서 확인해 주세요.",
+          "출시를 기다리며 응원해 주신 모든 분께 감사드립니다. Vision Pro에서 잘 되는 게임도, 문제가 있는 게임도 GitHub 이슈로 알려 주세요."
+        ],
+        "en": [
+          "**ForgePlayVP for Vision Pro is now on the App Store.** Connect ForgePlay on your Mac with ForgePlayVP on Vision Pro, and you can play Steam VR games on Vision Pro. ForgePlayVP is free and available on the App Store now.",
+          "## Approved exactly as first submitted",
+          "Since you waited so long, I want to tell you plainly how the review went.",
+          "The first rejection, on October 13, asked for a demo video showing the connection on real devices. I sent the video below the same day. On October 16, Apple asked whether the Vision Pro and the Mac need to be on the same local network, and I answered nine minutes later.",
+          "ForgePlayVP connects your own Mac directly to a Vision Pro next to it. It only connects after you enter the pairing code shown on the Mac the first time, and there is no path through the internet or a relay server. At the time I answered that **the devices do not need to join the same router**, because the two devices exchange data directly over AWDL rather than through a Wi-Fi router.",
+          "After that, nothing happened for almost a month. I sent several expedited review requests and inquiry emails in the meantime, but got almost no response, and the only reply described the review process.",
+          "I decided I could not wait any longer and reported it to the Korean government as **an unfair delay of app review, which the Telecommunications Business Act prohibits.** The very next day, November 19, I received a rejection saying the app did not meet Guideline 4.2.7 for remote desktop clients. The condition was that the host must be a computer owned by the user, and both devices must be connected over a local, LAN-based network.",
+          "ForgePlayVP met this condition from the start. Your own Mac directly connected to the Vision Pro beside it is a local connection too. But my October 16 answer was read as not meeting the LAN condition. I appealed, and on November 26 the App Review Board upheld the original decision. I was also told an Apple representative would call to explain the result, but no call came before the approval.",
+          "Then, on the morning of December 1, ForgePlayVP passed review. **I did not change a single line of the app. It was approved as version 1.0, build 1, exactly as first submitted.**",
+          "It took 50 days from the first review on October 12 to approval. Since an app that needed no changes took this long to be approved as it was, **I believe this review delay and rejection were unfair.** For my report, the relevant authority has sent Apple a request for its opinion, and I will share any further progress.",
+          "## Playing VR games on Vision Pro",
+          "You can play Steam VR games running on your Mac on Vision Pro. Head and hand movements are reflected in the game, and **you can point with your bare hands and pinch to select, without a separate VR controller.** DualSense and Xbox controllers also work.",
+          "You will need the following.",
+          "- An Apple Silicon Mac with macOS 27 or later and ForgePlay 2.2.0 or later\n- Apple Vision Pro with visionOS 27 or later and ForgePlayVP\n- Enter the pairing code shown on the Mac once, and later connections to the saved Mac happen automatically.\n- Keep Mac Virtual Display and AWDL connected while you play.",
+          "The following are not supported.",
+          "- **Games that use anti-cheat**\n- DirectX 12 games\n- Turning non-VR games into VR, the SteamVR dashboard and overlay apps",
+          "See the user guide and the ForgePlayVP website for detailed connection steps.",
+          "Thank you to everyone who waited and cheered for this release. Please tell me on GitHub Issues which games work well on Vision Pro, and which ones have problems."
+        ],
+        "de": [
+          "**ForgePlayVP für Vision Pro ist jetzt im App Store.** Verbinde ForgePlay auf dem Mac mit ForgePlayVP auf der Vision Pro, und du kannst Steam-VR-Spiele auf der Vision Pro spielen. ForgePlayVP ist kostenlos und ab sofort im App Store erhältlich.",
+          "## Genau so freigegeben, wie ursprünglich eingereicht",
+          "Ihr habt lange gewartet, deshalb möchte ich offen erzählen, wie die Prüfung verlaufen ist.",
+          "Die erste Ablehnung am 13. Oktober verlangte ein Demovideo, das die Verbindung auf echten Geräten zeigt. Ich habe das Video unten noch am selben Tag geschickt. Am 16. Oktober fragte Apple, ob Vision Pro und Mac im selben lokalen Netzwerk sein müssen, und ich habe neun Minuten später geantwortet.",
+          "ForgePlayVP verbindet deinen eigenen Mac direkt mit einer Vision Pro in der Nähe. Die Verbindung kommt erst zustande, wenn du beim ersten Mal den auf dem Mac angezeigten Kopplungscode eingibst, und es gibt keinen Weg über das Internet oder einen Relay-Server. Damals habe ich geantwortet, dass **die Geräte nicht mit demselben Router verbunden sein müssen**, weil beide Geräte ihre Daten direkt über AWDL austauschen und nicht über einen WLAN-Router.",
+          "Danach geschah fast einen Monat lang nichts. In dieser Zeit habe ich mehrere Anträge auf beschleunigte Prüfung und Anfrage-Mails geschickt, aber kaum eine Antwort bekommen, und die einzige Antwort beschrieb nur den Prüfprozess.",
+          "Ich konnte nicht länger warten und habe es bei der koreanischen Regierung als **unzulässige Verzögerung der App-Prüfung gemeldet, die das koreanische Telekommunikationsgesetz verbietet.** Gleich am nächsten Tag, dem 19. November, kam die Ablehnung: Die App erfülle Richtlinie 4.2.7 für Remote-Desktop-Clients nicht. Die Bedingung lautete, dass der Host ein Computer im Besitz des Nutzers sein muss und beide Geräte über ein lokales, LAN-basiertes Netzwerk verbunden sein müssen.",
+          "ForgePlayVP hat diese Bedingung von Anfang an erfüllt. Wenn dein eigener Mac direkt mit der Vision Pro daneben verbunden ist, ist das ebenfalls eine lokale Verbindung. Meine Antwort vom 16. Oktober wurde jedoch so verstanden, als sei die LAN-Bedingung nicht erfüllt. Ich habe Einspruch eingelegt, und am 26. November bestätigte das App Review Board die ursprüngliche Entscheidung. Mir wurde auch ein Anruf von Apple angekündigt, der das Ergebnis erklären sollte, doch bis zur Freigabe kam kein Anruf.",
+          "Am Morgen des 1. Dezember hat ForgePlayVP die Prüfung dann bestanden. **Ich habe keine einzige Zeile der App geändert. Freigegeben wurde Version 1.0, Build 1, genau so wie ursprünglich eingereicht.**",
+          "Von der ersten Prüfung am 12. Oktober bis zur Freigabe vergingen 50 Tage. Weil eine App, an der nichts zu ändern war, so lange bis zur unveränderten Freigabe brauchte, **halte ich diese Verzögerung und die Ablehnung für ungerechtfertigt.** Zu meiner Meldung hat die zuständige Behörde Apple um eine Stellungnahme gebeten. Wenn es Neuigkeiten gibt, berichte ich davon.",
+          "## VR-Spiele auf der Vision Pro spielen",
+          "Steam-VR-Spiele, die auf deinem Mac laufen, kannst du auf der Vision Pro spielen. Kopf- und Handbewegungen werden im Spiel umgesetzt, und **du kannst ohne eigenen VR-Controller mit bloßen Händen zeigen und durch Zusammenführen der Finger auswählen.** DualSense- und Xbox-Controller funktionieren ebenfalls.",
+          "Du brauchst Folgendes.",
+          "- Einen Mac mit Apple Silicon, macOS 27 oder neuer und ForgePlay 2.2.0 oder neuer\n- Apple Vision Pro mit visionOS 27 oder neuer und ForgePlayVP\n- Gib beim ersten Mal den auf dem Mac angezeigten Kopplungscode ein. Danach verbindet sich die App automatisch mit dem gespeicherten Mac.\n- Halte Mac Virtual Display und AWDL während des Spielens verbunden.",
+          "Folgendes wird nicht unterstützt.",
+          "- **Spiele mit Anti-Cheat**\n- DirectX-12-Spiele\n- Das Umwandeln von Nicht-VR-Spielen in VR, das SteamVR-Dashboard und Overlay-Apps",
+          "Ausführliche Schritte zur Verbindung findest du im Benutzerhandbuch und auf der ForgePlayVP-Website.",
+          "Danke an alle, die auf diesen Start gewartet und mitgefiebert haben. Sag mir über GitHub Issues, welche Spiele auf der Vision Pro gut laufen und welche Probleme machen."
+        ],
+        "es": [
+          "**ForgePlayVP para Vision Pro ya está en la App Store.** Conecta ForgePlay en tu Mac con ForgePlayVP en Vision Pro y podrás jugar juegos de RV de Steam en Vision Pro. ForgePlayVP es gratis y ya está disponible en la App Store.",
+          "## Aprobada exactamente como se envió",
+          "Ya que habéis esperado tanto, quiero contar con claridad cómo fue la revisión.",
+          "El primer rechazo, el 13 de octubre, pedía un vídeo de demostración que mostrara la conexión en dispositivos reales. Envié el vídeo de abajo ese mismo día. El 16 de octubre, Apple preguntó si Vision Pro y el Mac debían estar en la misma red local, y respondí nueve minutos después.",
+          "ForgePlayVP conecta directamente tu propio Mac con un Vision Pro que tengas cerca. Solo se conecta después de introducir la primera vez el código de emparejamiento que muestra el Mac, y no existe ninguna ruta por internet ni por un servidor de retransmisión. En aquel momento respondí que **no hace falta que los dispositivos se conecten al mismo router**, porque los dos intercambian datos directamente por AWDL y no a través de un router wifi.",
+          "Después no pasó nada durante casi un mes. En ese tiempo envié varias solicitudes de revisión urgente y correos de consulta, pero casi no obtuve respuesta, y la única que llegó solo describía el proceso de revisión.",
+          "Decidí que no podía esperar más y lo denuncié ante el Gobierno de Corea como **un retraso injusto en la revisión de apps, algo que prohíbe la Ley de Telecomunicaciones de Corea.** Justo al día siguiente, el 19 de noviembre, recibí un rechazo según el cual la app no cumplía la directriz 4.2.7 sobre clientes de escritorio remoto. La condición era que el host debe ser un ordenador propiedad del usuario y que ambos dispositivos deben conectarse por una red local basada en LAN.",
+          "ForgePlayVP cumplía esta condición desde el principio. Tu propio Mac conectado directamente al Vision Pro que tienes al lado también es una conexión local. Sin embargo, mi respuesta del 16 de octubre se interpretó como que no cumplía la condición de LAN. Apelé, y el 26 de noviembre el App Review Board mantuvo la decisión original. También me dijeron que un representante de Apple me llamaría para explicar el resultado, pero esa llamada no llegó antes de la aprobación.",
+          "Y la mañana del 1 de diciembre, ForgePlayVP superó la revisión. **No cambié ni una sola línea de la app. Se aprobó la versión 1.0, compilación 1, exactamente como se envió por primera vez.**",
+          "Pasaron 50 días desde la primera revisión, el 12 de octubre, hasta la aprobación. Que una app que no necesitaba cambios tardara tanto en aprobarse tal cual es la razón por la que **creo que este retraso y este rechazo fueron injustos.** Sobre mi denuncia, la autoridad competente ha pedido a Apple su opinión, y compartiré cualquier novedad.",
+          "## Jugar juegos de RV en Vision Pro",
+          "Puedes jugar en Vision Pro a los juegos de RV de Steam que se ejecutan en tu Mac. Los movimientos de la cabeza y las manos se reflejan en el juego, y **puedes señalar con las manos y juntar los dedos para seleccionar, sin un mando de RV aparte.** También funcionan los mandos DualSense y Xbox.",
+          "Necesitarás lo siguiente.",
+          "- Un Mac con Apple Silicon, macOS 27 o posterior y ForgePlay 2.2.0 o posterior\n- Apple Vision Pro con visionOS 27 o posterior y ForgePlayVP\n- Introduce una vez el código de emparejamiento que muestra el Mac y, después, se conectará automáticamente al Mac guardado.\n- Mantén conectados Mac Virtual Display y AWDL mientras juegas.",
+          "No se admite lo siguiente.",
+          "- **Juegos que usan antitrampas**\n- Juegos DirectX 12\n- Convertir juegos que no son de RV en RV, el panel de SteamVR y las apps superpuestas",
+          "Consulta la guía de uso y la web de ForgePlayVP para ver los pasos de conexión en detalle.",
+          "Gracias a todos los que habéis esperado y apoyado este lanzamiento. Contadme en GitHub Issues qué juegos funcionan bien en Vision Pro y cuáles dan problemas."
+        ],
+        "fr": [
+          "**ForgePlayVP pour Vision Pro est disponible sur l’App Store.** Connectez ForgePlay sur votre Mac à ForgePlayVP sur Vision Pro, et vous pourrez jouer à des jeux VR Steam sur Vision Pro. ForgePlayVP est gratuit et disponible dès maintenant sur l’App Store.",
+          "## Approuvée telle qu’elle avait été soumise",
+          "Vous avez longtemps attendu, alors je veux vous raconter franchement comment s’est déroulée la vérification.",
+          "Le premier refus, le 13 octobre, demandait une vidéo de démonstration montrant la connexion sur de vrais appareils. J’ai envoyé la vidéo ci-dessous le jour même. Le 16 octobre, Apple a demandé si le Vision Pro et le Mac devaient être sur le même réseau local, et j’ai répondu neuf minutes plus tard.",
+          "ForgePlayVP relie directement votre propre Mac à un Vision Pro situé à proximité. La connexion ne s’établit qu’après la saisie, la première fois, du code d’appairage affiché sur le Mac, et aucun chemin ne passe par internet ou par un serveur relais. J’avais alors répondu que **les appareils n’ont pas besoin d’être connectés au même routeur**, car ils échangent leurs données directement par AWDL et non par un routeur Wi-Fi.",
+          "Ensuite, il ne s’est rien passé pendant près d’un mois. Entre-temps, j’ai envoyé plusieurs demandes de vérification accélérée et des e-mails, sans presque aucune réponse, et la seule réponse reçue décrivait la procédure de vérification.",
+          "J’ai estimé ne plus pouvoir attendre et j’ai signalé la situation au gouvernement coréen comme **un retard injustifié de vérification d’app, interdit par la loi coréenne sur les télécommunications.** Dès le lendemain, le 19 novembre, j’ai reçu un refus indiquant que l’app ne respectait pas la règle 4.2.7 sur les clients de bureau à distance. La condition était que l’hôte soit un ordinateur appartenant à l’utilisateur et que les deux appareils soient connectés par un réseau local de type LAN.",
+          "ForgePlayVP respectait cette condition dès le départ. Votre propre Mac relié directement au Vision Pro posé à côté, c’est aussi une connexion locale. Pourtant, ma réponse du 16 octobre a été comprise comme ne respectant pas la condition de LAN. J’ai fait appel, et le 26 novembre l’App Review Board a confirmé la décision initiale. On m’avait aussi annoncé l’appel d’un représentant d’Apple pour m’expliquer le résultat, mais aucun appel n’est venu avant l’approbation.",
+          "Puis, le matin du 1er décembre, ForgePlayVP a passé la vérification. **Je n’ai pas modifié une seule ligne de l’app. C’est la version 1.0, build 1, telle qu’elle avait été soumise, qui a été approuvée.**",
+          "Il s’est écoulé 50 jours entre la première vérification, le 12 octobre, et l’approbation. Parce qu’une app qui n’avait rien à corriger a mis autant de temps à être approuvée telle quelle, **j’estime que ce retard et ce refus étaient injustes.** Concernant mon signalement, l’autorité compétente a demandé l’avis d’Apple, et je vous tiendrai informés de la suite.",
+          "## Jouer à des jeux VR sur Vision Pro",
+          "Vous pouvez jouer sur Vision Pro aux jeux VR Steam lancés sur votre Mac. Les mouvements de la tête et des mains sont pris en compte dans le jeu, et **vous pouvez pointer à mains nues et pincer les doigts pour sélectionner, sans manette VR séparée.** Les manettes DualSense et Xbox fonctionnent aussi.",
+          "Voici ce qu’il vous faut.",
+          "- Un Mac Apple Silicon sous macOS 27 ou version ultérieure, avec ForgePlay 2.2.0 ou version ultérieure\n- Un Apple Vision Pro sous visionOS 27 ou version ultérieure, avec ForgePlayVP\n- Saisissez une fois le code d’appairage affiché sur le Mac, puis la connexion au Mac enregistré se fera automatiquement.\n- Gardez Mac Virtual Display et AWDL connectés pendant que vous jouez.",
+          "Les éléments suivants ne sont pas pris en charge.",
+          "- **Les jeux qui utilisent un anti-triche**\n- Les jeux DirectX 12\n- La conversion de jeux non VR en VR, le tableau de bord SteamVR et les apps en surimpression",
+          "Consultez le guide d’utilisation et le site de ForgePlayVP pour les étapes de connexion détaillées.",
+          "Merci à toutes celles et ceux qui ont attendu et soutenu cette sortie. Dites-moi sur GitHub Issues quels jeux fonctionnent bien sur Vision Pro et lesquels posent problème."
+        ],
+        "ja": [
+          "**Vision Pro用ForgePlayVPがApp Storeで公開されました。** MacのForgePlayとVision ProのForgePlayVPを接続すれば、SteamのVRゲームをVision Proで楽しめます。ForgePlayVPは無料で、App Storeからすぐに入手できます。",
+          "## 最初に提出したまま承認されました",
+          "長くお待たせしたので、これまでの審査の経緯をありのままお伝えします。",
+          "10月13日の最初のリジェクトは、実機で接続の流れを見せるデモ動画を求める内容で、同じ日に下の動画を送りました。10月16日にはVision ProとMacが同じローカルネットワークにある必要があるかという質問を受け、9分後に回答しました。",
+          "ForgePlayVPは、ユーザー自身のMacと近くにあるVision Proを直接つなぐアプリです。最初に一度、Macに表示されるペアリングコードを入力しないと接続できず、インターネットや中継サーバーを経由する経路はまったくありません。当時は、2台がWi-Fiルーターを通さずAWDLで直接データをやり取りするため、**同じルーターに接続する必要はない**と回答しました。",
+          "その後、1か月近く何の結果もありませんでした。その間、迅速審査のリクエストや問い合わせメールを何度も送りましたが、返事はほとんどなく、届いた返信は審査の手続きを案内する内容だけでした。",
+          "これ以上待てないと判断し、**韓国の電気通信事業法が禁じるアプリ審査の不当な遅延**として政府に申告しました。するとその翌日の11月19日、ガイドライン4.2.7のリモートデスクトップクライアントの条件を満たしていないというリジェクト通知を受けました。ホストはユーザー自身が所有するコンピュータであり、2台はLANベースのローカルネットワークで接続されていなければならない、という条件でした。",
+          "ForgePlayVPはこの条件を最初から守っていました。自分のMacとすぐそばのVision Proが直接つながるのも、ローカル接続です。しかし10月16日の回答はLANの条件を満たさないという意味に受け取られ、異議を申し立てましたが、11月26日にApp Review Boardは元の判断が正しいとして認めませんでした。このときAppleの担当者が電話で結果を説明するという案内もありましたが、承認されるまで電話はありませんでした。",
+          "そして12月1日の朝、ForgePlayVPは審査を通過しました。**アプリは1行も変更していません。最初に提出したバージョン1.0、ビルド1のまま承認されました。**",
+          "10月12日の最初の審査から承認まで50日かかりました。直すべき点のなかったアプリがそのまま承認されるまでにこれだけかかったことから、**今回の審査遅延とリジェクトは不当だったと私は考えています。** 申告した件については関係機関がAppleに意見照会を行っており、進展があればお知らせします。",
+          "## Vision ProでVRゲームを楽しむ",
+          "Macで起動したSteamのVRゲームをVision Proで楽しめます。頭と手の動きがゲームに反映され、**VRコントローラーなしで、素手で指し示し、指をつまんで選択**できます。DualSenseやXboxコントローラーも使えます。",
+          "利用には次のものが必要です。",
+          "- macOS 27以降のApple Silicon MacとForgePlay 2.2.0以降\n- visionOS 27以降のApple Vision ProとForgePlayVP\n- 最初に一度Macに表示されるペアリングコードを入力すれば、以降は保存したMacに自動で接続します。\n- プレイ中はMac仮想ディスプレイとAWDLの接続を維持してください。",
+          "次のものには対応していません。",
+          "- **アンチチートを使うゲーム**\n- DirectX 12ゲーム\n- VRではないゲームをVR化する機能、SteamVRダッシュボードとオーバーレイアプリ",
+          "詳しい接続方法は、使用ガイドとForgePlayVPのホームページでご確認ください。",
+          "公開を待ちながら応援してくださった皆さん、ありがとうございます。Vision Proでうまく動くゲームも、問題があるゲームも、GitHub Issuesで教えてください。"
+        ],
+        "zh-Hans": [
+          "**Vision Pro 版 ForgePlayVP 已在 App Store 上架。** 将 Mac 上的 ForgePlay 与 Vision Pro 上的 ForgePlayVP 连接后，即可在 Vision Pro 上畅玩 Steam 的 VR 游戏。ForgePlayVP 免费提供，现在就能在 App Store 下载。",
+          "## 按最初提交的原样获得批准",
+          "大家等了这么久，我想如实说明这段时间的审核经过。",
+          "10 月 13 日收到的第一次拒绝，是要求提供在真机上展示连接过程的演示视频，我当天就发送了下面这段视频。10 月 16 日，Apple 询问 Vision Pro 和 Mac 是否需要处于同一本地网络，我在 9 分钟后作了回答。",
+          "ForgePlayVP 是把用户自己的 Mac 与身边的 Vision Pro 直接相连的应用。首次必须输入 Mac 上显示的配对码才能连接，也完全没有经过互联网或中继服务器的路径。当时我回答说，**两台设备不需要连接同一台路由器**，因为它们通过 AWDL 直接交换数据，而不经过 Wi-Fi 路由器。",
+          "此后将近一个月没有任何结果。其间我多次发送加急审核请求和咨询邮件，却几乎没有回应，唯一的回复只是介绍审核流程。",
+          "我判断不能再等下去，便以**韩国《电气通信事业法》所禁止的应用审核不当拖延**为由向政府提出了举报。就在第二天，也就是 11 月 19 日，我收到了拒绝通知，称应用不符合远程桌面客户端的 4.2.7 准则。条件是主机必须是用户本人拥有的电脑，两台设备必须通过基于 LAN 的本地网络连接。",
+          "ForgePlayVP 从一开始就满足这一条件。自己的 Mac 与旁边的 Vision Pro 直接相连，同样是本地连接。但 10 月 16 日的回答被理解为不满足 LAN 条件。我提出了申诉，11 月 26 日 App Review Board 认定原判断正确，没有接受。当时还被告知 Apple 负责人会致电说明结果，但直到获批，电话都没有打来。",
+          "然后在 12 月 1 日早上，ForgePlayVP 通过了审核。**应用一行都没有改。批准的是最初提交的 1.0 版本、构建 1，原封不动。**",
+          "从 10 月 12 日第一次审核到获批，用了 50 天。一个无需修改的应用，原样获批却耗时这么久，因此**我认为这次的审核拖延和拒绝是不公正的。** 关于我的举报，相关机构已向 Apple 征询意见，如有进展会再告诉大家。",
+          "## 在 Vision Pro 上畅玩 VR 游戏",
+          "在 Mac 上运行的 Steam VR 游戏，可以在 Vision Pro 上游玩。头部和手部动作会反映到游戏中，**无需另配 VR 手柄，徒手指向、捏合手指即可选择。** 也可以使用 DualSense 和 Xbox 手柄。",
+          "使用时需要以下条件。",
+          "- macOS 27 或更高版本的 Apple 芯片 Mac，以及 ForgePlay 2.2.0 或更高版本\n- visionOS 27 或更高版本的 Apple Vision Pro，以及 ForgePlayVP\n- 首次输入一次 Mac 上显示的配对码，之后会自动连接已保存的 Mac。\n- 游玩期间请保持 Mac 虚拟显示器和 AWDL 连接。",
+          "以下内容不受支持。",
+          "- **使用反作弊的游戏**\n- DirectX 12 游戏\n- 将非 VR 游戏转换为 VR 的功能、SteamVR 仪表板和叠加应用",
+          "详细的连接方法，请查看使用指南和 ForgePlayVP 主页。",
+          "感谢所有等待并支持这次上架的朋友。无论在 Vision Pro 上运行良好的游戏，还是有问题的游戏，都欢迎通过 GitHub Issues 告诉我。"
+        ],
+        "zh-Hant": [
+          "**Vision Pro 版 ForgePlayVP 已在 App Store 上架。** 將 Mac 上的 ForgePlay 與 Vision Pro 上的 ForgePlayVP 連線後，即可在 Vision Pro 上暢玩 Steam 的 VR 遊戲。ForgePlayVP 免費提供，現在就能在 App Store 下載。",
+          "## 以最初提交的原樣獲得核准",
+          "大家等了這麼久，我想如實說明這段期間的審查經過。",
+          "10 月 13 日收到的第一次退件，是要求提供在實機上展示連線過程的示範影片，我當天就寄出了下面這段影片。10 月 16 日，Apple 詢問 Vision Pro 和 Mac 是否需要位於同一區域網路，我在 9 分鐘後作出回覆。",
+          "ForgePlayVP 是把使用者自己的 Mac 與身旁的 Vision Pro 直接相連的 App。第一次必須輸入 Mac 上顯示的配對碼才能連線，也完全沒有經過網際網路或中繼伺服器的路徑。當時我回覆，**兩台裝置不需要連上同一台路由器**，因為它們透過 AWDL 直接交換資料，而不經過 Wi-Fi 路由器。",
+          "此後將近一個月沒有任何結果。期間我多次送出加急審查請求和詢問郵件，卻幾乎沒有回應，唯一的回覆只是說明審查流程。",
+          "我判斷不能再等下去，便以**韓國《電氣通信事業法》所禁止的 App 審查不當延宕**為由向政府提出檢舉。就在隔天，也就是 11 月 19 日，我收到退件通知，指出 App 不符合遠端桌面用戶端的 4.2.7 準則。條件是主機必須是使用者本人擁有的電腦，兩台裝置必須透過以 LAN 為基礎的區域網路連線。",
+          "ForgePlayVP 從一開始就符合這項條件。自己的 Mac 與旁邊的 Vision Pro 直接相連，同樣是區域連線。但 10 月 16 日的回覆被理解為不符合 LAN 條件。我提出了申訴，11 月 26 日 App Review Board 認定原判斷正確，沒有接受。當時也被告知 Apple 負責人會來電說明結果，但直到核准，電話都沒有打來。",
+          "接著在 12 月 1 日早上，ForgePlayVP 通過了審查。**App 一行都沒有改。核准的是最初提交的 1.0 版、建置 1，原封不動。**",
+          "從 10 月 12 日第一次審查到核准，花了 50 天。一個不需要修改的 App，原樣核准卻耗時這麼久，因此**我認為這次的審查延宕與退件是不公正的。** 關於我的檢舉，相關機關已向 Apple 徵詢意見，若有進展會再告訴大家。",
+          "## 在 Vision Pro 上暢玩 VR 遊戲",
+          "在 Mac 上執行的 Steam VR 遊戲，可以在 Vision Pro 上遊玩。頭部和手部動作會反映到遊戲中，**不需另配 VR 控制器，徒手指向、捏合手指即可選取。** 也可以使用 DualSense 和 Xbox 控制器。",
+          "使用時需要以下條件。",
+          "- macOS 27 或更新版本的 Apple 晶片 Mac，以及 ForgePlay 2.2.0 或更新版本\n- visionOS 27 或更新版本的 Apple Vision Pro，以及 ForgePlayVP\n- 第一次輸入一次 Mac 上顯示的配對碼，之後會自動連線到已儲存的 Mac。\n- 遊玩期間請保持 Mac 虛擬顯示器和 AWDL 連線。",
+          "以下內容不受支援。",
+          "- **使用反作弊的遊戲**\n- DirectX 12 遊戲\n- 將非 VR 遊戲轉換成 VR 的功能、SteamVR 儀表板和疊加 App",
+          "詳細的連線方式，請參閱使用指南和 ForgePlayVP 首頁。",
+          "感謝所有等待並支持這次上架的朋友。無論在 Vision Pro 上執行良好的遊戲，還是有問題的遊戲，都歡迎透過 GitHub Issues 告訴我。"
+        ]
+      },
+      "images": [
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-ko-01.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "ko"
+          ],
+          "caption": {
+            "ko": "Mac과 Vision Pro로 VR 게임을",
+            "en": "VR games on Mac and Vision Pro",
+            "de": "VR-Spiele mit Mac und Vision Pro",
+            "es": "Juegos de RV con Mac y Vision Pro",
+            "fr": "Des jeux VR avec Mac et Vision Pro",
+            "ja": "MacとVision ProでVRゲームを",
+            "zh-Hans": "用 Mac 和 Vision Pro 玩 VR 游戏",
+            "zh-Hant": "用 Mac 和 Vision Pro 玩 VR 遊戲"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: Mac과 Vision Pro로 VR 게임을",
+            "en": "ForgePlayVP: VR games on Mac and Vision Pro",
+            "de": "ForgePlayVP: VR-Spiele mit Mac und Vision Pro",
+            "es": "ForgePlayVP: Juegos de RV con Mac y Vision Pro",
+            "fr": "ForgePlayVP: Des jeux VR avec Mac et Vision Pro",
+            "ja": "ForgePlayVP: MacとVision ProでVRゲームを",
+            "zh-Hans": "ForgePlayVP: 用 Mac 和 Vision Pro 玩 VR 游戏",
+            "zh-Hant": "ForgePlayVP: 用 Mac 和 Vision Pro 玩 VR 遊戲"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-ko-02.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "ko"
+          ],
+          "caption": {
+            "ko": "Windows PC 없이, Mac과 Vision Pro로",
+            "en": "No Windows PC, just Mac and Vision Pro",
+            "de": "Ohne Windows-PC, mit Mac und Vision Pro",
+            "es": "Sin PC con Windows, con Mac y Vision Pro",
+            "fr": "Sans PC Windows, avec Mac et Vision Pro",
+            "ja": "Windows PCなしで、MacとVision Proで",
+            "zh-Hans": "无需 Windows PC，只用 Mac 和 Vision Pro",
+            "zh-Hant": "不需 Windows PC，只用 Mac 和 Vision Pro"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: Windows PC 없이, Mac과 Vision Pro로",
+            "en": "ForgePlayVP: No Windows PC, just Mac and Vision Pro",
+            "de": "ForgePlayVP: Ohne Windows-PC, mit Mac und Vision Pro",
+            "es": "ForgePlayVP: Sin PC con Windows, con Mac y Vision Pro",
+            "fr": "ForgePlayVP: Sans PC Windows, avec Mac et Vision Pro",
+            "ja": "ForgePlayVP: Windows PCなしで、MacとVision Proで",
+            "zh-Hans": "ForgePlayVP: 无需 Windows PC，只用 Mac 和 Vision Pro",
+            "zh-Hant": "ForgePlayVP: 不需 Windows PC，只用 Mac 和 Vision Pro"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-ko-03.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "ko"
+          ],
+          "caption": {
+            "ko": "고개를 돌리면 게임 속 세상",
+            "en": "Turn your head and you are in the game",
+            "de": "Kopf drehen und mitten im Spiel sein",
+            "es": "Gira la cabeza y estás dentro del juego",
+            "fr": "Tournez la tête, vous êtes dans le jeu",
+            "ja": "振り向けば、ゲームの世界",
+            "zh-Hans": "转头即是游戏世界",
+            "zh-Hant": "轉頭即是遊戲世界"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 고개를 돌리면 게임 속 세상",
+            "en": "ForgePlayVP: Turn your head and you are in the game",
+            "de": "ForgePlayVP: Kopf drehen und mitten im Spiel sein",
+            "es": "ForgePlayVP: Gira la cabeza y estás dentro del juego",
+            "fr": "ForgePlayVP: Tournez la tête, vous êtes dans le jeu",
+            "ja": "ForgePlayVP: 振り向けば、ゲームの世界",
+            "zh-Hans": "ForgePlayVP: 转头即是游戏世界",
+            "zh-Hant": "ForgePlayVP: 轉頭即是遊戲世界"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-ko-04.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "ko"
+          ],
+          "caption": {
+            "ko": "컨트롤러 없이 손으로 플레이",
+            "en": "Play with your hands, no controller",
+            "de": "Mit den Händen spielen, ohne Controller",
+            "es": "Juega con las manos, sin mando",
+            "fr": "Jouez avec les mains, sans manette",
+            "ja": "コントローラーなしで、手でプレイ",
+            "zh-Hans": "无需手柄，徒手游玩",
+            "zh-Hant": "不需控制器，徒手遊玩"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 컨트롤러 없이 손으로 플레이",
+            "en": "ForgePlayVP: Play with your hands, no controller",
+            "de": "ForgePlayVP: Mit den Händen spielen, ohne Controller",
+            "es": "ForgePlayVP: Juega con las manos, sin mando",
+            "fr": "ForgePlayVP: Jouez avec les mains, sans manette",
+            "ja": "ForgePlayVP: コントローラーなしで、手でプレイ",
+            "zh-Hans": "ForgePlayVP: 无需手柄，徒手游玩",
+            "zh-Hant": "ForgePlayVP: 不需控制器，徒手遊玩"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-ko-05.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "ko"
+          ],
+          "caption": {
+            "ko": "손도, 게임패드도 원하는 방식으로",
+            "en": "Hands or gamepad, your choice",
+            "de": "Hände oder Gamepad, wie du willst",
+            "es": "Manos o mando, como prefieras",
+            "fr": "Mains ou manette, à vous de choisir",
+            "ja": "手でも、ゲームパッドでも",
+            "zh-Hans": "徒手或手柄，随你选择",
+            "zh-Hant": "徒手或控制器，隨你選擇"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 손도, 게임패드도 원하는 방식으로",
+            "en": "ForgePlayVP: Hands or gamepad, your choice",
+            "de": "ForgePlayVP: Hände oder Gamepad, wie du willst",
+            "es": "ForgePlayVP: Manos o mando, como prefieras",
+            "fr": "ForgePlayVP: Mains ou manette, à vous de choisir",
+            "ja": "ForgePlayVP: 手でも、ゲームパッドでも",
+            "zh-Hans": "ForgePlayVP: 徒手或手柄，随你选择",
+            "zh-Hant": "ForgePlayVP: 徒手或控制器，隨你選擇"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-ko-06.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 13,
+          "locales": [
+            "ko"
+          ],
+          "caption": {
+            "ko": "시작 방법: Mac 준비, 기기 연결, VR 게임 시작",
+            "en": "Getting started: prepare the Mac, connect, start a VR game",
+            "de": "So geht’s: Mac vorbereiten, verbinden, VR-Spiel starten",
+            "es": "Cómo empezar: prepara el Mac, conecta y abre un juego de RV",
+            "fr": "Pour commencer : préparer le Mac, connecter, lancer un jeu VR",
+            "ja": "始め方：Macの準備、接続、VRゲーム開始",
+            "zh-Hans": "开始方法：准备 Mac、连接设备、启动 VR 游戏",
+            "zh-Hant": "開始方式：準備 Mac、連線裝置、啟動 VR 遊戲"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 시작 방법: Mac 준비, 기기 연결, VR 게임 시작",
+            "en": "ForgePlayVP: Getting started: prepare the Mac, connect, start a VR game",
+            "de": "ForgePlayVP: So geht’s: Mac vorbereiten, verbinden, VR-Spiel starten",
+            "es": "ForgePlayVP: Cómo empezar: prepara el Mac, conecta y abre un juego de RV",
+            "fr": "ForgePlayVP: Pour commencer : préparer le Mac, connecter, lancer un jeu VR",
+            "ja": "ForgePlayVP: 始め方：Macの準備、接続、VRゲーム開始",
+            "zh-Hans": "ForgePlayVP: 开始方法：准备 Mac、连接设备、启动 VR 游戏",
+            "zh-Hant": "ForgePlayVP: 開始方式：準備 Mac、連線裝置、啟動 VR 遊戲"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-en-01.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "en"
+          ],
+          "caption": {
+            "ko": "Mac과 Vision Pro로 VR 게임을",
+            "en": "VR games on Mac and Vision Pro",
+            "de": "VR-Spiele mit Mac und Vision Pro",
+            "es": "Juegos de RV con Mac y Vision Pro",
+            "fr": "Des jeux VR avec Mac et Vision Pro",
+            "ja": "MacとVision ProでVRゲームを",
+            "zh-Hans": "用 Mac 和 Vision Pro 玩 VR 游戏",
+            "zh-Hant": "用 Mac 和 Vision Pro 玩 VR 遊戲"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: Mac과 Vision Pro로 VR 게임을",
+            "en": "ForgePlayVP: VR games on Mac and Vision Pro",
+            "de": "ForgePlayVP: VR-Spiele mit Mac und Vision Pro",
+            "es": "ForgePlayVP: Juegos de RV con Mac y Vision Pro",
+            "fr": "ForgePlayVP: Des jeux VR avec Mac et Vision Pro",
+            "ja": "ForgePlayVP: MacとVision ProでVRゲームを",
+            "zh-Hans": "ForgePlayVP: 用 Mac 和 Vision Pro 玩 VR 游戏",
+            "zh-Hant": "ForgePlayVP: 用 Mac 和 Vision Pro 玩 VR 遊戲"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-en-02.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "en"
+          ],
+          "caption": {
+            "ko": "Windows PC 없이, Mac과 Vision Pro로",
+            "en": "No Windows PC, just Mac and Vision Pro",
+            "de": "Ohne Windows-PC, mit Mac und Vision Pro",
+            "es": "Sin PC con Windows, con Mac y Vision Pro",
+            "fr": "Sans PC Windows, avec Mac et Vision Pro",
+            "ja": "Windows PCなしで、MacとVision Proで",
+            "zh-Hans": "无需 Windows PC，只用 Mac 和 Vision Pro",
+            "zh-Hant": "不需 Windows PC，只用 Mac 和 Vision Pro"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: Windows PC 없이, Mac과 Vision Pro로",
+            "en": "ForgePlayVP: No Windows PC, just Mac and Vision Pro",
+            "de": "ForgePlayVP: Ohne Windows-PC, mit Mac und Vision Pro",
+            "es": "ForgePlayVP: Sin PC con Windows, con Mac y Vision Pro",
+            "fr": "ForgePlayVP: Sans PC Windows, avec Mac et Vision Pro",
+            "ja": "ForgePlayVP: Windows PCなしで、MacとVision Proで",
+            "zh-Hans": "ForgePlayVP: 无需 Windows PC，只用 Mac 和 Vision Pro",
+            "zh-Hant": "ForgePlayVP: 不需 Windows PC，只用 Mac 和 Vision Pro"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-en-03.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "en"
+          ],
+          "caption": {
+            "ko": "고개를 돌리면 게임 속 세상",
+            "en": "Turn your head and you are in the game",
+            "de": "Kopf drehen und mitten im Spiel sein",
+            "es": "Gira la cabeza y estás dentro del juego",
+            "fr": "Tournez la tête, vous êtes dans le jeu",
+            "ja": "振り向けば、ゲームの世界",
+            "zh-Hans": "转头即是游戏世界",
+            "zh-Hant": "轉頭即是遊戲世界"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 고개를 돌리면 게임 속 세상",
+            "en": "ForgePlayVP: Turn your head and you are in the game",
+            "de": "ForgePlayVP: Kopf drehen und mitten im Spiel sein",
+            "es": "ForgePlayVP: Gira la cabeza y estás dentro del juego",
+            "fr": "ForgePlayVP: Tournez la tête, vous êtes dans le jeu",
+            "ja": "ForgePlayVP: 振り向けば、ゲームの世界",
+            "zh-Hans": "ForgePlayVP: 转头即是游戏世界",
+            "zh-Hant": "ForgePlayVP: 轉頭即是遊戲世界"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-en-04.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "en"
+          ],
+          "caption": {
+            "ko": "컨트롤러 없이 손으로 플레이",
+            "en": "Play with your hands, no controller",
+            "de": "Mit den Händen spielen, ohne Controller",
+            "es": "Juega con las manos, sin mando",
+            "fr": "Jouez avec les mains, sans manette",
+            "ja": "コントローラーなしで、手でプレイ",
+            "zh-Hans": "无需手柄，徒手游玩",
+            "zh-Hant": "不需控制器，徒手遊玩"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 컨트롤러 없이 손으로 플레이",
+            "en": "ForgePlayVP: Play with your hands, no controller",
+            "de": "ForgePlayVP: Mit den Händen spielen, ohne Controller",
+            "es": "ForgePlayVP: Juega con las manos, sin mando",
+            "fr": "ForgePlayVP: Jouez avec les mains, sans manette",
+            "ja": "ForgePlayVP: コントローラーなしで、手でプレイ",
+            "zh-Hans": "ForgePlayVP: 无需手柄，徒手游玩",
+            "zh-Hant": "ForgePlayVP: 不需控制器，徒手遊玩"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-en-05.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "en"
+          ],
+          "caption": {
+            "ko": "손도, 게임패드도 원하는 방식으로",
+            "en": "Hands or gamepad, your choice",
+            "de": "Hände oder Gamepad, wie du willst",
+            "es": "Manos o mando, como prefieras",
+            "fr": "Mains ou manette, à vous de choisir",
+            "ja": "手でも、ゲームパッドでも",
+            "zh-Hans": "徒手或手柄，随你选择",
+            "zh-Hant": "徒手或控制器，隨你選擇"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 손도, 게임패드도 원하는 방식으로",
+            "en": "ForgePlayVP: Hands or gamepad, your choice",
+            "de": "ForgePlayVP: Hände oder Gamepad, wie du willst",
+            "es": "ForgePlayVP: Manos o mando, como prefieras",
+            "fr": "ForgePlayVP: Mains ou manette, à vous de choisir",
+            "ja": "ForgePlayVP: 手でも、ゲームパッドでも",
+            "zh-Hans": "ForgePlayVP: 徒手或手柄，随你选择",
+            "zh-Hant": "ForgePlayVP: 徒手或控制器，隨你選擇"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-en-06.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 13,
+          "locales": [
+            "en"
+          ],
+          "caption": {
+            "ko": "시작 방법: Mac 준비, 기기 연결, VR 게임 시작",
+            "en": "Getting started: prepare the Mac, connect, start a VR game",
+            "de": "So geht’s: Mac vorbereiten, verbinden, VR-Spiel starten",
+            "es": "Cómo empezar: prepara el Mac, conecta y abre un juego de RV",
+            "fr": "Pour commencer : préparer le Mac, connecter, lancer un jeu VR",
+            "ja": "始め方：Macの準備、接続、VRゲーム開始",
+            "zh-Hans": "开始方法：准备 Mac、连接设备、启动 VR 游戏",
+            "zh-Hant": "開始方式：準備 Mac、連線裝置、啟動 VR 遊戲"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 시작 방법: Mac 준비, 기기 연결, VR 게임 시작",
+            "en": "ForgePlayVP: Getting started: prepare the Mac, connect, start a VR game",
+            "de": "ForgePlayVP: So geht’s: Mac vorbereiten, verbinden, VR-Spiel starten",
+            "es": "ForgePlayVP: Cómo empezar: prepara el Mac, conecta y abre un juego de RV",
+            "fr": "ForgePlayVP: Pour commencer : préparer le Mac, connecter, lancer un jeu VR",
+            "ja": "ForgePlayVP: 始め方：Macの準備、接続、VRゲーム開始",
+            "zh-Hans": "ForgePlayVP: 开始方法：准备 Mac、连接设备、启动 VR 游戏",
+            "zh-Hant": "ForgePlayVP: 開始方式：準備 Mac、連線裝置、啟動 VR 遊戲"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-de-01.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "de"
+          ],
+          "caption": {
+            "ko": "Mac과 Vision Pro로 VR 게임을",
+            "en": "VR games on Mac and Vision Pro",
+            "de": "VR-Spiele mit Mac und Vision Pro",
+            "es": "Juegos de RV con Mac y Vision Pro",
+            "fr": "Des jeux VR avec Mac et Vision Pro",
+            "ja": "MacとVision ProでVRゲームを",
+            "zh-Hans": "用 Mac 和 Vision Pro 玩 VR 游戏",
+            "zh-Hant": "用 Mac 和 Vision Pro 玩 VR 遊戲"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: Mac과 Vision Pro로 VR 게임을",
+            "en": "ForgePlayVP: VR games on Mac and Vision Pro",
+            "de": "ForgePlayVP: VR-Spiele mit Mac und Vision Pro",
+            "es": "ForgePlayVP: Juegos de RV con Mac y Vision Pro",
+            "fr": "ForgePlayVP: Des jeux VR avec Mac et Vision Pro",
+            "ja": "ForgePlayVP: MacとVision ProでVRゲームを",
+            "zh-Hans": "ForgePlayVP: 用 Mac 和 Vision Pro 玩 VR 游戏",
+            "zh-Hant": "ForgePlayVP: 用 Mac 和 Vision Pro 玩 VR 遊戲"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-de-02.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "de"
+          ],
+          "caption": {
+            "ko": "Windows PC 없이, Mac과 Vision Pro로",
+            "en": "No Windows PC, just Mac and Vision Pro",
+            "de": "Ohne Windows-PC, mit Mac und Vision Pro",
+            "es": "Sin PC con Windows, con Mac y Vision Pro",
+            "fr": "Sans PC Windows, avec Mac et Vision Pro",
+            "ja": "Windows PCなしで、MacとVision Proで",
+            "zh-Hans": "无需 Windows PC，只用 Mac 和 Vision Pro",
+            "zh-Hant": "不需 Windows PC，只用 Mac 和 Vision Pro"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: Windows PC 없이, Mac과 Vision Pro로",
+            "en": "ForgePlayVP: No Windows PC, just Mac and Vision Pro",
+            "de": "ForgePlayVP: Ohne Windows-PC, mit Mac und Vision Pro",
+            "es": "ForgePlayVP: Sin PC con Windows, con Mac y Vision Pro",
+            "fr": "ForgePlayVP: Sans PC Windows, avec Mac et Vision Pro",
+            "ja": "ForgePlayVP: Windows PCなしで、MacとVision Proで",
+            "zh-Hans": "ForgePlayVP: 无需 Windows PC，只用 Mac 和 Vision Pro",
+            "zh-Hant": "ForgePlayVP: 不需 Windows PC，只用 Mac 和 Vision Pro"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-de-03.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "de"
+          ],
+          "caption": {
+            "ko": "고개를 돌리면 게임 속 세상",
+            "en": "Turn your head and you are in the game",
+            "de": "Kopf drehen und mitten im Spiel sein",
+            "es": "Gira la cabeza y estás dentro del juego",
+            "fr": "Tournez la tête, vous êtes dans le jeu",
+            "ja": "振り向けば、ゲームの世界",
+            "zh-Hans": "转头即是游戏世界",
+            "zh-Hant": "轉頭即是遊戲世界"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 고개를 돌리면 게임 속 세상",
+            "en": "ForgePlayVP: Turn your head and you are in the game",
+            "de": "ForgePlayVP: Kopf drehen und mitten im Spiel sein",
+            "es": "ForgePlayVP: Gira la cabeza y estás dentro del juego",
+            "fr": "ForgePlayVP: Tournez la tête, vous êtes dans le jeu",
+            "ja": "ForgePlayVP: 振り向けば、ゲームの世界",
+            "zh-Hans": "ForgePlayVP: 转头即是游戏世界",
+            "zh-Hant": "ForgePlayVP: 轉頭即是遊戲世界"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-de-04.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "de"
+          ],
+          "caption": {
+            "ko": "컨트롤러 없이 손으로 플레이",
+            "en": "Play with your hands, no controller",
+            "de": "Mit den Händen spielen, ohne Controller",
+            "es": "Juega con las manos, sin mando",
+            "fr": "Jouez avec les mains, sans manette",
+            "ja": "コントローラーなしで、手でプレイ",
+            "zh-Hans": "无需手柄，徒手游玩",
+            "zh-Hant": "不需控制器，徒手遊玩"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 컨트롤러 없이 손으로 플레이",
+            "en": "ForgePlayVP: Play with your hands, no controller",
+            "de": "ForgePlayVP: Mit den Händen spielen, ohne Controller",
+            "es": "ForgePlayVP: Juega con las manos, sin mando",
+            "fr": "ForgePlayVP: Jouez avec les mains, sans manette",
+            "ja": "ForgePlayVP: コントローラーなしで、手でプレイ",
+            "zh-Hans": "ForgePlayVP: 无需手柄，徒手游玩",
+            "zh-Hant": "ForgePlayVP: 不需控制器，徒手遊玩"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-de-05.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "de"
+          ],
+          "caption": {
+            "ko": "손도, 게임패드도 원하는 방식으로",
+            "en": "Hands or gamepad, your choice",
+            "de": "Hände oder Gamepad, wie du willst",
+            "es": "Manos o mando, como prefieras",
+            "fr": "Mains ou manette, à vous de choisir",
+            "ja": "手でも、ゲームパッドでも",
+            "zh-Hans": "徒手或手柄，随你选择",
+            "zh-Hant": "徒手或控制器，隨你選擇"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 손도, 게임패드도 원하는 방식으로",
+            "en": "ForgePlayVP: Hands or gamepad, your choice",
+            "de": "ForgePlayVP: Hände oder Gamepad, wie du willst",
+            "es": "ForgePlayVP: Manos o mando, como prefieras",
+            "fr": "ForgePlayVP: Mains ou manette, à vous de choisir",
+            "ja": "ForgePlayVP: 手でも、ゲームパッドでも",
+            "zh-Hans": "ForgePlayVP: 徒手或手柄，随你选择",
+            "zh-Hant": "ForgePlayVP: 徒手或控制器，隨你選擇"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-de-06.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 13,
+          "locales": [
+            "de"
+          ],
+          "caption": {
+            "ko": "시작 방법: Mac 준비, 기기 연결, VR 게임 시작",
+            "en": "Getting started: prepare the Mac, connect, start a VR game",
+            "de": "So geht’s: Mac vorbereiten, verbinden, VR-Spiel starten",
+            "es": "Cómo empezar: prepara el Mac, conecta y abre un juego de RV",
+            "fr": "Pour commencer : préparer le Mac, connecter, lancer un jeu VR",
+            "ja": "始め方：Macの準備、接続、VRゲーム開始",
+            "zh-Hans": "开始方法：准备 Mac、连接设备、启动 VR 游戏",
+            "zh-Hant": "開始方式：準備 Mac、連線裝置、啟動 VR 遊戲"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 시작 방법: Mac 준비, 기기 연결, VR 게임 시작",
+            "en": "ForgePlayVP: Getting started: prepare the Mac, connect, start a VR game",
+            "de": "ForgePlayVP: So geht’s: Mac vorbereiten, verbinden, VR-Spiel starten",
+            "es": "ForgePlayVP: Cómo empezar: prepara el Mac, conecta y abre un juego de RV",
+            "fr": "ForgePlayVP: Pour commencer : préparer le Mac, connecter, lancer un jeu VR",
+            "ja": "ForgePlayVP: 始め方：Macの準備、接続、VRゲーム開始",
+            "zh-Hans": "ForgePlayVP: 开始方法：准备 Mac、连接设备、启动 VR 游戏",
+            "zh-Hant": "ForgePlayVP: 開始方式：準備 Mac、連線裝置、啟動 VR 遊戲"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-es-01.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "es"
+          ],
+          "caption": {
+            "ko": "Mac과 Vision Pro로 VR 게임을",
+            "en": "VR games on Mac and Vision Pro",
+            "de": "VR-Spiele mit Mac und Vision Pro",
+            "es": "Juegos de RV con Mac y Vision Pro",
+            "fr": "Des jeux VR avec Mac et Vision Pro",
+            "ja": "MacとVision ProでVRゲームを",
+            "zh-Hans": "用 Mac 和 Vision Pro 玩 VR 游戏",
+            "zh-Hant": "用 Mac 和 Vision Pro 玩 VR 遊戲"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: Mac과 Vision Pro로 VR 게임을",
+            "en": "ForgePlayVP: VR games on Mac and Vision Pro",
+            "de": "ForgePlayVP: VR-Spiele mit Mac und Vision Pro",
+            "es": "ForgePlayVP: Juegos de RV con Mac y Vision Pro",
+            "fr": "ForgePlayVP: Des jeux VR avec Mac et Vision Pro",
+            "ja": "ForgePlayVP: MacとVision ProでVRゲームを",
+            "zh-Hans": "ForgePlayVP: 用 Mac 和 Vision Pro 玩 VR 游戏",
+            "zh-Hant": "ForgePlayVP: 用 Mac 和 Vision Pro 玩 VR 遊戲"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-es-02.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "es"
+          ],
+          "caption": {
+            "ko": "Windows PC 없이, Mac과 Vision Pro로",
+            "en": "No Windows PC, just Mac and Vision Pro",
+            "de": "Ohne Windows-PC, mit Mac und Vision Pro",
+            "es": "Sin PC con Windows, con Mac y Vision Pro",
+            "fr": "Sans PC Windows, avec Mac et Vision Pro",
+            "ja": "Windows PCなしで、MacとVision Proで",
+            "zh-Hans": "无需 Windows PC，只用 Mac 和 Vision Pro",
+            "zh-Hant": "不需 Windows PC，只用 Mac 和 Vision Pro"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: Windows PC 없이, Mac과 Vision Pro로",
+            "en": "ForgePlayVP: No Windows PC, just Mac and Vision Pro",
+            "de": "ForgePlayVP: Ohne Windows-PC, mit Mac und Vision Pro",
+            "es": "ForgePlayVP: Sin PC con Windows, con Mac y Vision Pro",
+            "fr": "ForgePlayVP: Sans PC Windows, avec Mac et Vision Pro",
+            "ja": "ForgePlayVP: Windows PCなしで、MacとVision Proで",
+            "zh-Hans": "ForgePlayVP: 无需 Windows PC，只用 Mac 和 Vision Pro",
+            "zh-Hant": "ForgePlayVP: 不需 Windows PC，只用 Mac 和 Vision Pro"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-es-03.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "es"
+          ],
+          "caption": {
+            "ko": "고개를 돌리면 게임 속 세상",
+            "en": "Turn your head and you are in the game",
+            "de": "Kopf drehen und mitten im Spiel sein",
+            "es": "Gira la cabeza y estás dentro del juego",
+            "fr": "Tournez la tête, vous êtes dans le jeu",
+            "ja": "振り向けば、ゲームの世界",
+            "zh-Hans": "转头即是游戏世界",
+            "zh-Hant": "轉頭即是遊戲世界"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 고개를 돌리면 게임 속 세상",
+            "en": "ForgePlayVP: Turn your head and you are in the game",
+            "de": "ForgePlayVP: Kopf drehen und mitten im Spiel sein",
+            "es": "ForgePlayVP: Gira la cabeza y estás dentro del juego",
+            "fr": "ForgePlayVP: Tournez la tête, vous êtes dans le jeu",
+            "ja": "ForgePlayVP: 振り向けば、ゲームの世界",
+            "zh-Hans": "ForgePlayVP: 转头即是游戏世界",
+            "zh-Hant": "ForgePlayVP: 轉頭即是遊戲世界"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-es-04.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "es"
+          ],
+          "caption": {
+            "ko": "컨트롤러 없이 손으로 플레이",
+            "en": "Play with your hands, no controller",
+            "de": "Mit den Händen spielen, ohne Controller",
+            "es": "Juega con las manos, sin mando",
+            "fr": "Jouez avec les mains, sans manette",
+            "ja": "コントローラーなしで、手でプレイ",
+            "zh-Hans": "无需手柄，徒手游玩",
+            "zh-Hant": "不需控制器，徒手遊玩"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 컨트롤러 없이 손으로 플레이",
+            "en": "ForgePlayVP: Play with your hands, no controller",
+            "de": "ForgePlayVP: Mit den Händen spielen, ohne Controller",
+            "es": "ForgePlayVP: Juega con las manos, sin mando",
+            "fr": "ForgePlayVP: Jouez avec les mains, sans manette",
+            "ja": "ForgePlayVP: コントローラーなしで、手でプレイ",
+            "zh-Hans": "ForgePlayVP: 无需手柄，徒手游玩",
+            "zh-Hant": "ForgePlayVP: 不需控制器，徒手遊玩"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-es-05.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "es"
+          ],
+          "caption": {
+            "ko": "손도, 게임패드도 원하는 방식으로",
+            "en": "Hands or gamepad, your choice",
+            "de": "Hände oder Gamepad, wie du willst",
+            "es": "Manos o mando, como prefieras",
+            "fr": "Mains ou manette, à vous de choisir",
+            "ja": "手でも、ゲームパッドでも",
+            "zh-Hans": "徒手或手柄，随你选择",
+            "zh-Hant": "徒手或控制器，隨你選擇"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 손도, 게임패드도 원하는 방식으로",
+            "en": "ForgePlayVP: Hands or gamepad, your choice",
+            "de": "ForgePlayVP: Hände oder Gamepad, wie du willst",
+            "es": "ForgePlayVP: Manos o mando, como prefieras",
+            "fr": "ForgePlayVP: Mains ou manette, à vous de choisir",
+            "ja": "ForgePlayVP: 手でも、ゲームパッドでも",
+            "zh-Hans": "ForgePlayVP: 徒手或手柄，随你选择",
+            "zh-Hant": "ForgePlayVP: 徒手或控制器，隨你選擇"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-es-06.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 13,
+          "locales": [
+            "es"
+          ],
+          "caption": {
+            "ko": "시작 방법: Mac 준비, 기기 연결, VR 게임 시작",
+            "en": "Getting started: prepare the Mac, connect, start a VR game",
+            "de": "So geht’s: Mac vorbereiten, verbinden, VR-Spiel starten",
+            "es": "Cómo empezar: prepara el Mac, conecta y abre un juego de RV",
+            "fr": "Pour commencer : préparer le Mac, connecter, lancer un jeu VR",
+            "ja": "始め方：Macの準備、接続、VRゲーム開始",
+            "zh-Hans": "开始方法：准备 Mac、连接设备、启动 VR 游戏",
+            "zh-Hant": "開始方式：準備 Mac、連線裝置、啟動 VR 遊戲"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 시작 방법: Mac 준비, 기기 연결, VR 게임 시작",
+            "en": "ForgePlayVP: Getting started: prepare the Mac, connect, start a VR game",
+            "de": "ForgePlayVP: So geht’s: Mac vorbereiten, verbinden, VR-Spiel starten",
+            "es": "ForgePlayVP: Cómo empezar: prepara el Mac, conecta y abre un juego de RV",
+            "fr": "ForgePlayVP: Pour commencer : préparer le Mac, connecter, lancer un jeu VR",
+            "ja": "ForgePlayVP: 始め方：Macの準備、接続、VRゲーム開始",
+            "zh-Hans": "ForgePlayVP: 开始方法：准备 Mac、连接设备、启动 VR 游戏",
+            "zh-Hant": "ForgePlayVP: 開始方式：準備 Mac、連線裝置、啟動 VR 遊戲"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-fr-01.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "fr"
+          ],
+          "caption": {
+            "ko": "Mac과 Vision Pro로 VR 게임을",
+            "en": "VR games on Mac and Vision Pro",
+            "de": "VR-Spiele mit Mac und Vision Pro",
+            "es": "Juegos de RV con Mac y Vision Pro",
+            "fr": "Des jeux VR avec Mac et Vision Pro",
+            "ja": "MacとVision ProでVRゲームを",
+            "zh-Hans": "用 Mac 和 Vision Pro 玩 VR 游戏",
+            "zh-Hant": "用 Mac 和 Vision Pro 玩 VR 遊戲"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: Mac과 Vision Pro로 VR 게임을",
+            "en": "ForgePlayVP: VR games on Mac and Vision Pro",
+            "de": "ForgePlayVP: VR-Spiele mit Mac und Vision Pro",
+            "es": "ForgePlayVP: Juegos de RV con Mac y Vision Pro",
+            "fr": "ForgePlayVP: Des jeux VR avec Mac et Vision Pro",
+            "ja": "ForgePlayVP: MacとVision ProでVRゲームを",
+            "zh-Hans": "ForgePlayVP: 用 Mac 和 Vision Pro 玩 VR 游戏",
+            "zh-Hant": "ForgePlayVP: 用 Mac 和 Vision Pro 玩 VR 遊戲"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-fr-02.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "fr"
+          ],
+          "caption": {
+            "ko": "Windows PC 없이, Mac과 Vision Pro로",
+            "en": "No Windows PC, just Mac and Vision Pro",
+            "de": "Ohne Windows-PC, mit Mac und Vision Pro",
+            "es": "Sin PC con Windows, con Mac y Vision Pro",
+            "fr": "Sans PC Windows, avec Mac et Vision Pro",
+            "ja": "Windows PCなしで、MacとVision Proで",
+            "zh-Hans": "无需 Windows PC，只用 Mac 和 Vision Pro",
+            "zh-Hant": "不需 Windows PC，只用 Mac 和 Vision Pro"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: Windows PC 없이, Mac과 Vision Pro로",
+            "en": "ForgePlayVP: No Windows PC, just Mac and Vision Pro",
+            "de": "ForgePlayVP: Ohne Windows-PC, mit Mac und Vision Pro",
+            "es": "ForgePlayVP: Sin PC con Windows, con Mac y Vision Pro",
+            "fr": "ForgePlayVP: Sans PC Windows, avec Mac et Vision Pro",
+            "ja": "ForgePlayVP: Windows PCなしで、MacとVision Proで",
+            "zh-Hans": "ForgePlayVP: 无需 Windows PC，只用 Mac 和 Vision Pro",
+            "zh-Hant": "ForgePlayVP: 不需 Windows PC，只用 Mac 和 Vision Pro"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-fr-03.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "fr"
+          ],
+          "caption": {
+            "ko": "고개를 돌리면 게임 속 세상",
+            "en": "Turn your head and you are in the game",
+            "de": "Kopf drehen und mitten im Spiel sein",
+            "es": "Gira la cabeza y estás dentro del juego",
+            "fr": "Tournez la tête, vous êtes dans le jeu",
+            "ja": "振り向けば、ゲームの世界",
+            "zh-Hans": "转头即是游戏世界",
+            "zh-Hant": "轉頭即是遊戲世界"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 고개를 돌리면 게임 속 세상",
+            "en": "ForgePlayVP: Turn your head and you are in the game",
+            "de": "ForgePlayVP: Kopf drehen und mitten im Spiel sein",
+            "es": "ForgePlayVP: Gira la cabeza y estás dentro del juego",
+            "fr": "ForgePlayVP: Tournez la tête, vous êtes dans le jeu",
+            "ja": "ForgePlayVP: 振り向けば、ゲームの世界",
+            "zh-Hans": "ForgePlayVP: 转头即是游戏世界",
+            "zh-Hant": "ForgePlayVP: 轉頭即是遊戲世界"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-fr-04.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "fr"
+          ],
+          "caption": {
+            "ko": "컨트롤러 없이 손으로 플레이",
+            "en": "Play with your hands, no controller",
+            "de": "Mit den Händen spielen, ohne Controller",
+            "es": "Juega con las manos, sin mando",
+            "fr": "Jouez avec les mains, sans manette",
+            "ja": "コントローラーなしで、手でプレイ",
+            "zh-Hans": "无需手柄，徒手游玩",
+            "zh-Hant": "不需控制器，徒手遊玩"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 컨트롤러 없이 손으로 플레이",
+            "en": "ForgePlayVP: Play with your hands, no controller",
+            "de": "ForgePlayVP: Mit den Händen spielen, ohne Controller",
+            "es": "ForgePlayVP: Juega con las manos, sin mando",
+            "fr": "ForgePlayVP: Jouez avec les mains, sans manette",
+            "ja": "ForgePlayVP: コントローラーなしで、手でプレイ",
+            "zh-Hans": "ForgePlayVP: 无需手柄，徒手游玩",
+            "zh-Hant": "ForgePlayVP: 不需控制器，徒手遊玩"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-fr-05.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "fr"
+          ],
+          "caption": {
+            "ko": "손도, 게임패드도 원하는 방식으로",
+            "en": "Hands or gamepad, your choice",
+            "de": "Hände oder Gamepad, wie du willst",
+            "es": "Manos o mando, como prefieras",
+            "fr": "Mains ou manette, à vous de choisir",
+            "ja": "手でも、ゲームパッドでも",
+            "zh-Hans": "徒手或手柄，随你选择",
+            "zh-Hant": "徒手或控制器，隨你選擇"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 손도, 게임패드도 원하는 방식으로",
+            "en": "ForgePlayVP: Hands or gamepad, your choice",
+            "de": "ForgePlayVP: Hände oder Gamepad, wie du willst",
+            "es": "ForgePlayVP: Manos o mando, como prefieras",
+            "fr": "ForgePlayVP: Mains ou manette, à vous de choisir",
+            "ja": "ForgePlayVP: 手でも、ゲームパッドでも",
+            "zh-Hans": "ForgePlayVP: 徒手或手柄，随你选择",
+            "zh-Hant": "ForgePlayVP: 徒手或控制器，隨你選擇"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-fr-06.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 13,
+          "locales": [
+            "fr"
+          ],
+          "caption": {
+            "ko": "시작 방법: Mac 준비, 기기 연결, VR 게임 시작",
+            "en": "Getting started: prepare the Mac, connect, start a VR game",
+            "de": "So geht’s: Mac vorbereiten, verbinden, VR-Spiel starten",
+            "es": "Cómo empezar: prepara el Mac, conecta y abre un juego de RV",
+            "fr": "Pour commencer : préparer le Mac, connecter, lancer un jeu VR",
+            "ja": "始め方：Macの準備、接続、VRゲーム開始",
+            "zh-Hans": "开始方法：准备 Mac、连接设备、启动 VR 游戏",
+            "zh-Hant": "開始方式：準備 Mac、連線裝置、啟動 VR 遊戲"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 시작 방법: Mac 준비, 기기 연결, VR 게임 시작",
+            "en": "ForgePlayVP: Getting started: prepare the Mac, connect, start a VR game",
+            "de": "ForgePlayVP: So geht’s: Mac vorbereiten, verbinden, VR-Spiel starten",
+            "es": "ForgePlayVP: Cómo empezar: prepara el Mac, conecta y abre un juego de RV",
+            "fr": "ForgePlayVP: Pour commencer : préparer le Mac, connecter, lancer un jeu VR",
+            "ja": "ForgePlayVP: 始め方：Macの準備、接続、VRゲーム開始",
+            "zh-Hans": "ForgePlayVP: 开始方法：准备 Mac、连接设备、启动 VR 游戏",
+            "zh-Hant": "ForgePlayVP: 開始方式：準備 Mac、連線裝置、啟動 VR 遊戲"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-ja-01.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "ja"
+          ],
+          "caption": {
+            "ko": "Mac과 Vision Pro로 VR 게임을",
+            "en": "VR games on Mac and Vision Pro",
+            "de": "VR-Spiele mit Mac und Vision Pro",
+            "es": "Juegos de RV con Mac y Vision Pro",
+            "fr": "Des jeux VR avec Mac et Vision Pro",
+            "ja": "MacとVision ProでVRゲームを",
+            "zh-Hans": "用 Mac 和 Vision Pro 玩 VR 游戏",
+            "zh-Hant": "用 Mac 和 Vision Pro 玩 VR 遊戲"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: Mac과 Vision Pro로 VR 게임을",
+            "en": "ForgePlayVP: VR games on Mac and Vision Pro",
+            "de": "ForgePlayVP: VR-Spiele mit Mac und Vision Pro",
+            "es": "ForgePlayVP: Juegos de RV con Mac y Vision Pro",
+            "fr": "ForgePlayVP: Des jeux VR avec Mac et Vision Pro",
+            "ja": "ForgePlayVP: MacとVision ProでVRゲームを",
+            "zh-Hans": "ForgePlayVP: 用 Mac 和 Vision Pro 玩 VR 游戏",
+            "zh-Hant": "ForgePlayVP: 用 Mac 和 Vision Pro 玩 VR 遊戲"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-ja-02.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "ja"
+          ],
+          "caption": {
+            "ko": "Windows PC 없이, Mac과 Vision Pro로",
+            "en": "No Windows PC, just Mac and Vision Pro",
+            "de": "Ohne Windows-PC, mit Mac und Vision Pro",
+            "es": "Sin PC con Windows, con Mac y Vision Pro",
+            "fr": "Sans PC Windows, avec Mac et Vision Pro",
+            "ja": "Windows PCなしで、MacとVision Proで",
+            "zh-Hans": "无需 Windows PC，只用 Mac 和 Vision Pro",
+            "zh-Hant": "不需 Windows PC，只用 Mac 和 Vision Pro"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: Windows PC 없이, Mac과 Vision Pro로",
+            "en": "ForgePlayVP: No Windows PC, just Mac and Vision Pro",
+            "de": "ForgePlayVP: Ohne Windows-PC, mit Mac und Vision Pro",
+            "es": "ForgePlayVP: Sin PC con Windows, con Mac y Vision Pro",
+            "fr": "ForgePlayVP: Sans PC Windows, avec Mac et Vision Pro",
+            "ja": "ForgePlayVP: Windows PCなしで、MacとVision Proで",
+            "zh-Hans": "ForgePlayVP: 无需 Windows PC，只用 Mac 和 Vision Pro",
+            "zh-Hant": "ForgePlayVP: 不需 Windows PC，只用 Mac 和 Vision Pro"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-ja-03.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "ja"
+          ],
+          "caption": {
+            "ko": "고개를 돌리면 게임 속 세상",
+            "en": "Turn your head and you are in the game",
+            "de": "Kopf drehen und mitten im Spiel sein",
+            "es": "Gira la cabeza y estás dentro del juego",
+            "fr": "Tournez la tête, vous êtes dans le jeu",
+            "ja": "振り向けば、ゲームの世界",
+            "zh-Hans": "转头即是游戏世界",
+            "zh-Hant": "轉頭即是遊戲世界"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 고개를 돌리면 게임 속 세상",
+            "en": "ForgePlayVP: Turn your head and you are in the game",
+            "de": "ForgePlayVP: Kopf drehen und mitten im Spiel sein",
+            "es": "ForgePlayVP: Gira la cabeza y estás dentro del juego",
+            "fr": "ForgePlayVP: Tournez la tête, vous êtes dans le jeu",
+            "ja": "ForgePlayVP: 振り向けば、ゲームの世界",
+            "zh-Hans": "ForgePlayVP: 转头即是游戏世界",
+            "zh-Hant": "ForgePlayVP: 轉頭即是遊戲世界"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-ja-04.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "ja"
+          ],
+          "caption": {
+            "ko": "컨트롤러 없이 손으로 플레이",
+            "en": "Play with your hands, no controller",
+            "de": "Mit den Händen spielen, ohne Controller",
+            "es": "Juega con las manos, sin mando",
+            "fr": "Jouez avec les mains, sans manette",
+            "ja": "コントローラーなしで、手でプレイ",
+            "zh-Hans": "无需手柄，徒手游玩",
+            "zh-Hant": "不需控制器，徒手遊玩"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 컨트롤러 없이 손으로 플레이",
+            "en": "ForgePlayVP: Play with your hands, no controller",
+            "de": "ForgePlayVP: Mit den Händen spielen, ohne Controller",
+            "es": "ForgePlayVP: Juega con las manos, sin mando",
+            "fr": "ForgePlayVP: Jouez avec les mains, sans manette",
+            "ja": "ForgePlayVP: コントローラーなしで、手でプレイ",
+            "zh-Hans": "ForgePlayVP: 无需手柄，徒手游玩",
+            "zh-Hant": "ForgePlayVP: 不需控制器，徒手遊玩"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-ja-05.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "ja"
+          ],
+          "caption": {
+            "ko": "손도, 게임패드도 원하는 방식으로",
+            "en": "Hands or gamepad, your choice",
+            "de": "Hände oder Gamepad, wie du willst",
+            "es": "Manos o mando, como prefieras",
+            "fr": "Mains ou manette, à vous de choisir",
+            "ja": "手でも、ゲームパッドでも",
+            "zh-Hans": "徒手或手柄，随你选择",
+            "zh-Hant": "徒手或控制器，隨你選擇"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 손도, 게임패드도 원하는 방식으로",
+            "en": "ForgePlayVP: Hands or gamepad, your choice",
+            "de": "ForgePlayVP: Hände oder Gamepad, wie du willst",
+            "es": "ForgePlayVP: Manos o mando, como prefieras",
+            "fr": "ForgePlayVP: Mains ou manette, à vous de choisir",
+            "ja": "ForgePlayVP: 手でも、ゲームパッドでも",
+            "zh-Hans": "ForgePlayVP: 徒手或手柄，随你选择",
+            "zh-Hant": "ForgePlayVP: 徒手或控制器，隨你選擇"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-ja-06.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 13,
+          "locales": [
+            "ja"
+          ],
+          "caption": {
+            "ko": "시작 방법: Mac 준비, 기기 연결, VR 게임 시작",
+            "en": "Getting started: prepare the Mac, connect, start a VR game",
+            "de": "So geht’s: Mac vorbereiten, verbinden, VR-Spiel starten",
+            "es": "Cómo empezar: prepara el Mac, conecta y abre un juego de RV",
+            "fr": "Pour commencer : préparer le Mac, connecter, lancer un jeu VR",
+            "ja": "始め方：Macの準備、接続、VRゲーム開始",
+            "zh-Hans": "开始方法：准备 Mac、连接设备、启动 VR 游戏",
+            "zh-Hant": "開始方式：準備 Mac、連線裝置、啟動 VR 遊戲"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 시작 방법: Mac 준비, 기기 연결, VR 게임 시작",
+            "en": "ForgePlayVP: Getting started: prepare the Mac, connect, start a VR game",
+            "de": "ForgePlayVP: So geht’s: Mac vorbereiten, verbinden, VR-Spiel starten",
+            "es": "ForgePlayVP: Cómo empezar: prepara el Mac, conecta y abre un juego de RV",
+            "fr": "ForgePlayVP: Pour commencer : préparer le Mac, connecter, lancer un jeu VR",
+            "ja": "ForgePlayVP: 始め方：Macの準備、接続、VRゲーム開始",
+            "zh-Hans": "ForgePlayVP: 开始方法：准备 Mac、连接设备、启动 VR 游戏",
+            "zh-Hant": "ForgePlayVP: 開始方式：準備 Mac、連線裝置、啟動 VR 遊戲"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-zh-hans-01.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "zh-Hans"
+          ],
+          "caption": {
+            "ko": "Mac과 Vision Pro로 VR 게임을",
+            "en": "VR games on Mac and Vision Pro",
+            "de": "VR-Spiele mit Mac und Vision Pro",
+            "es": "Juegos de RV con Mac y Vision Pro",
+            "fr": "Des jeux VR avec Mac et Vision Pro",
+            "ja": "MacとVision ProでVRゲームを",
+            "zh-Hans": "用 Mac 和 Vision Pro 玩 VR 游戏",
+            "zh-Hant": "用 Mac 和 Vision Pro 玩 VR 遊戲"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: Mac과 Vision Pro로 VR 게임을",
+            "en": "ForgePlayVP: VR games on Mac and Vision Pro",
+            "de": "ForgePlayVP: VR-Spiele mit Mac und Vision Pro",
+            "es": "ForgePlayVP: Juegos de RV con Mac y Vision Pro",
+            "fr": "ForgePlayVP: Des jeux VR avec Mac et Vision Pro",
+            "ja": "ForgePlayVP: MacとVision ProでVRゲームを",
+            "zh-Hans": "ForgePlayVP: 用 Mac 和 Vision Pro 玩 VR 游戏",
+            "zh-Hant": "ForgePlayVP: 用 Mac 和 Vision Pro 玩 VR 遊戲"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-zh-hans-02.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "zh-Hans"
+          ],
+          "caption": {
+            "ko": "Windows PC 없이, Mac과 Vision Pro로",
+            "en": "No Windows PC, just Mac and Vision Pro",
+            "de": "Ohne Windows-PC, mit Mac und Vision Pro",
+            "es": "Sin PC con Windows, con Mac y Vision Pro",
+            "fr": "Sans PC Windows, avec Mac et Vision Pro",
+            "ja": "Windows PCなしで、MacとVision Proで",
+            "zh-Hans": "无需 Windows PC，只用 Mac 和 Vision Pro",
+            "zh-Hant": "不需 Windows PC，只用 Mac 和 Vision Pro"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: Windows PC 없이, Mac과 Vision Pro로",
+            "en": "ForgePlayVP: No Windows PC, just Mac and Vision Pro",
+            "de": "ForgePlayVP: Ohne Windows-PC, mit Mac und Vision Pro",
+            "es": "ForgePlayVP: Sin PC con Windows, con Mac y Vision Pro",
+            "fr": "ForgePlayVP: Sans PC Windows, avec Mac et Vision Pro",
+            "ja": "ForgePlayVP: Windows PCなしで、MacとVision Proで",
+            "zh-Hans": "ForgePlayVP: 无需 Windows PC，只用 Mac 和 Vision Pro",
+            "zh-Hant": "ForgePlayVP: 不需 Windows PC，只用 Mac 和 Vision Pro"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-zh-hans-03.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "zh-Hans"
+          ],
+          "caption": {
+            "ko": "고개를 돌리면 게임 속 세상",
+            "en": "Turn your head and you are in the game",
+            "de": "Kopf drehen und mitten im Spiel sein",
+            "es": "Gira la cabeza y estás dentro del juego",
+            "fr": "Tournez la tête, vous êtes dans le jeu",
+            "ja": "振り向けば、ゲームの世界",
+            "zh-Hans": "转头即是游戏世界",
+            "zh-Hant": "轉頭即是遊戲世界"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 고개를 돌리면 게임 속 세상",
+            "en": "ForgePlayVP: Turn your head and you are in the game",
+            "de": "ForgePlayVP: Kopf drehen und mitten im Spiel sein",
+            "es": "ForgePlayVP: Gira la cabeza y estás dentro del juego",
+            "fr": "ForgePlayVP: Tournez la tête, vous êtes dans le jeu",
+            "ja": "ForgePlayVP: 振り向けば、ゲームの世界",
+            "zh-Hans": "ForgePlayVP: 转头即是游戏世界",
+            "zh-Hant": "ForgePlayVP: 轉頭即是遊戲世界"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-zh-hans-04.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "zh-Hans"
+          ],
+          "caption": {
+            "ko": "컨트롤러 없이 손으로 플레이",
+            "en": "Play with your hands, no controller",
+            "de": "Mit den Händen spielen, ohne Controller",
+            "es": "Juega con las manos, sin mando",
+            "fr": "Jouez avec les mains, sans manette",
+            "ja": "コントローラーなしで、手でプレイ",
+            "zh-Hans": "无需手柄，徒手游玩",
+            "zh-Hant": "不需控制器，徒手遊玩"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 컨트롤러 없이 손으로 플레이",
+            "en": "ForgePlayVP: Play with your hands, no controller",
+            "de": "ForgePlayVP: Mit den Händen spielen, ohne Controller",
+            "es": "ForgePlayVP: Juega con las manos, sin mando",
+            "fr": "ForgePlayVP: Jouez avec les mains, sans manette",
+            "ja": "ForgePlayVP: コントローラーなしで、手でプレイ",
+            "zh-Hans": "ForgePlayVP: 无需手柄，徒手游玩",
+            "zh-Hant": "ForgePlayVP: 不需控制器，徒手遊玩"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-zh-hans-05.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "zh-Hans"
+          ],
+          "caption": {
+            "ko": "손도, 게임패드도 원하는 방식으로",
+            "en": "Hands or gamepad, your choice",
+            "de": "Hände oder Gamepad, wie du willst",
+            "es": "Manos o mando, como prefieras",
+            "fr": "Mains ou manette, à vous de choisir",
+            "ja": "手でも、ゲームパッドでも",
+            "zh-Hans": "徒手或手柄，随你选择",
+            "zh-Hant": "徒手或控制器，隨你選擇"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 손도, 게임패드도 원하는 방식으로",
+            "en": "ForgePlayVP: Hands or gamepad, your choice",
+            "de": "ForgePlayVP: Hände oder Gamepad, wie du willst",
+            "es": "ForgePlayVP: Manos o mando, como prefieras",
+            "fr": "ForgePlayVP: Mains ou manette, à vous de choisir",
+            "ja": "ForgePlayVP: 手でも、ゲームパッドでも",
+            "zh-Hans": "ForgePlayVP: 徒手或手柄，随你选择",
+            "zh-Hant": "ForgePlayVP: 徒手或控制器，隨你選擇"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-zh-hans-06.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 13,
+          "locales": [
+            "zh-Hans"
+          ],
+          "caption": {
+            "ko": "시작 방법: Mac 준비, 기기 연결, VR 게임 시작",
+            "en": "Getting started: prepare the Mac, connect, start a VR game",
+            "de": "So geht’s: Mac vorbereiten, verbinden, VR-Spiel starten",
+            "es": "Cómo empezar: prepara el Mac, conecta y abre un juego de RV",
+            "fr": "Pour commencer : préparer le Mac, connecter, lancer un jeu VR",
+            "ja": "始め方：Macの準備、接続、VRゲーム開始",
+            "zh-Hans": "开始方法：准备 Mac、连接设备、启动 VR 游戏",
+            "zh-Hant": "開始方式：準備 Mac、連線裝置、啟動 VR 遊戲"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 시작 방법: Mac 준비, 기기 연결, VR 게임 시작",
+            "en": "ForgePlayVP: Getting started: prepare the Mac, connect, start a VR game",
+            "de": "ForgePlayVP: So geht’s: Mac vorbereiten, verbinden, VR-Spiel starten",
+            "es": "ForgePlayVP: Cómo empezar: prepara el Mac, conecta y abre un juego de RV",
+            "fr": "ForgePlayVP: Pour commencer : préparer le Mac, connecter, lancer un jeu VR",
+            "ja": "ForgePlayVP: 始め方：Macの準備、接続、VRゲーム開始",
+            "zh-Hans": "ForgePlayVP: 开始方法：准备 Mac、连接设备、启动 VR 游戏",
+            "zh-Hant": "ForgePlayVP: 開始方式：準備 Mac、連線裝置、啟動 VR 遊戲"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-zh-hant-01.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "zh-Hant"
+          ],
+          "caption": {
+            "ko": "Mac과 Vision Pro로 VR 게임을",
+            "en": "VR games on Mac and Vision Pro",
+            "de": "VR-Spiele mit Mac und Vision Pro",
+            "es": "Juegos de RV con Mac y Vision Pro",
+            "fr": "Des jeux VR avec Mac et Vision Pro",
+            "ja": "MacとVision ProでVRゲームを",
+            "zh-Hans": "用 Mac 和 Vision Pro 玩 VR 游戏",
+            "zh-Hant": "用 Mac 和 Vision Pro 玩 VR 遊戲"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: Mac과 Vision Pro로 VR 게임을",
+            "en": "ForgePlayVP: VR games on Mac and Vision Pro",
+            "de": "ForgePlayVP: VR-Spiele mit Mac und Vision Pro",
+            "es": "ForgePlayVP: Juegos de RV con Mac y Vision Pro",
+            "fr": "ForgePlayVP: Des jeux VR avec Mac et Vision Pro",
+            "ja": "ForgePlayVP: MacとVision ProでVRゲームを",
+            "zh-Hans": "ForgePlayVP: 用 Mac 和 Vision Pro 玩 VR 游戏",
+            "zh-Hant": "ForgePlayVP: 用 Mac 和 Vision Pro 玩 VR 遊戲"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-zh-hant-02.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "zh-Hant"
+          ],
+          "caption": {
+            "ko": "Windows PC 없이, Mac과 Vision Pro로",
+            "en": "No Windows PC, just Mac and Vision Pro",
+            "de": "Ohne Windows-PC, mit Mac und Vision Pro",
+            "es": "Sin PC con Windows, con Mac y Vision Pro",
+            "fr": "Sans PC Windows, avec Mac et Vision Pro",
+            "ja": "Windows PCなしで、MacとVision Proで",
+            "zh-Hans": "无需 Windows PC，只用 Mac 和 Vision Pro",
+            "zh-Hant": "不需 Windows PC，只用 Mac 和 Vision Pro"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: Windows PC 없이, Mac과 Vision Pro로",
+            "en": "ForgePlayVP: No Windows PC, just Mac and Vision Pro",
+            "de": "ForgePlayVP: Ohne Windows-PC, mit Mac und Vision Pro",
+            "es": "ForgePlayVP: Sin PC con Windows, con Mac y Vision Pro",
+            "fr": "ForgePlayVP: Sans PC Windows, avec Mac et Vision Pro",
+            "ja": "ForgePlayVP: Windows PCなしで、MacとVision Proで",
+            "zh-Hans": "ForgePlayVP: 无需 Windows PC，只用 Mac 和 Vision Pro",
+            "zh-Hant": "ForgePlayVP: 不需 Windows PC，只用 Mac 和 Vision Pro"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-zh-hant-03.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "zh-Hant"
+          ],
+          "caption": {
+            "ko": "고개를 돌리면 게임 속 세상",
+            "en": "Turn your head and you are in the game",
+            "de": "Kopf drehen und mitten im Spiel sein",
+            "es": "Gira la cabeza y estás dentro del juego",
+            "fr": "Tournez la tête, vous êtes dans le jeu",
+            "ja": "振り向けば、ゲームの世界",
+            "zh-Hans": "转头即是游戏世界",
+            "zh-Hant": "轉頭即是遊戲世界"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 고개를 돌리면 게임 속 세상",
+            "en": "ForgePlayVP: Turn your head and you are in the game",
+            "de": "ForgePlayVP: Kopf drehen und mitten im Spiel sein",
+            "es": "ForgePlayVP: Gira la cabeza y estás dentro del juego",
+            "fr": "ForgePlayVP: Tournez la tête, vous êtes dans le jeu",
+            "ja": "ForgePlayVP: 振り向けば、ゲームの世界",
+            "zh-Hans": "ForgePlayVP: 转头即是游戏世界",
+            "zh-Hant": "ForgePlayVP: 轉頭即是遊戲世界"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-zh-hant-04.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "zh-Hant"
+          ],
+          "caption": {
+            "ko": "컨트롤러 없이 손으로 플레이",
+            "en": "Play with your hands, no controller",
+            "de": "Mit den Händen spielen, ohne Controller",
+            "es": "Juega con las manos, sin mando",
+            "fr": "Jouez avec les mains, sans manette",
+            "ja": "コントローラーなしで、手でプレイ",
+            "zh-Hans": "无需手柄，徒手游玩",
+            "zh-Hant": "不需控制器，徒手遊玩"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 컨트롤러 없이 손으로 플레이",
+            "en": "ForgePlayVP: Play with your hands, no controller",
+            "de": "ForgePlayVP: Mit den Händen spielen, ohne Controller",
+            "es": "ForgePlayVP: Juega con las manos, sin mando",
+            "fr": "ForgePlayVP: Jouez avec les mains, sans manette",
+            "ja": "ForgePlayVP: コントローラーなしで、手でプレイ",
+            "zh-Hans": "ForgePlayVP: 无需手柄，徒手游玩",
+            "zh-Hant": "ForgePlayVP: 不需控制器，徒手遊玩"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-zh-hant-05.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 11,
+          "locales": [
+            "zh-Hant"
+          ],
+          "caption": {
+            "ko": "손도, 게임패드도 원하는 방식으로",
+            "en": "Hands or gamepad, your choice",
+            "de": "Hände oder Gamepad, wie du willst",
+            "es": "Manos o mando, como prefieras",
+            "fr": "Mains ou manette, à vous de choisir",
+            "ja": "手でも、ゲームパッドでも",
+            "zh-Hans": "徒手或手柄，随你选择",
+            "zh-Hant": "徒手或控制器，隨你選擇"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 손도, 게임패드도 원하는 방식으로",
+            "en": "ForgePlayVP: Hands or gamepad, your choice",
+            "de": "ForgePlayVP: Hände oder Gamepad, wie du willst",
+            "es": "ForgePlayVP: Manos o mando, como prefieras",
+            "fr": "ForgePlayVP: Mains ou manette, à vous de choisir",
+            "ja": "ForgePlayVP: 手でも、ゲームパッドでも",
+            "zh-Hans": "ForgePlayVP: 徒手或手柄，随你选择",
+            "zh-Hant": "ForgePlayVP: 徒手或控制器，隨你選擇"
+          }
+        },
+        {
+          "src": "site-assets/announcements/forgeplayvp-release-20261201-zh-hant-06.jpg",
+          "width": 1920,
+          "height": 1080,
+          "afterParagraph": 13,
+          "locales": [
+            "zh-Hant"
+          ],
+          "caption": {
+            "ko": "시작 방법: Mac 준비, 기기 연결, VR 게임 시작",
+            "en": "Getting started: prepare the Mac, connect, start a VR game",
+            "de": "So geht’s: Mac vorbereiten, verbinden, VR-Spiel starten",
+            "es": "Cómo empezar: prepara el Mac, conecta y abre un juego de RV",
+            "fr": "Pour commencer : préparer le Mac, connecter, lancer un jeu VR",
+            "ja": "始め方：Macの準備、接続、VRゲーム開始",
+            "zh-Hans": "开始方法：准备 Mac、连接设备、启动 VR 游戏",
+            "zh-Hant": "開始方式：準備 Mac、連線裝置、啟動 VR 遊戲"
+          },
+          "alt": {
+            "ko": "ForgePlayVP: 시작 방법: Mac 준비, 기기 연결, VR 게임 시작",
+            "en": "ForgePlayVP: Getting started: prepare the Mac, connect, start a VR game",
+            "de": "ForgePlayVP: So geht’s: Mac vorbereiten, verbinden, VR-Spiel starten",
+            "es": "ForgePlayVP: Cómo empezar: prepara el Mac, conecta y abre un juego de RV",
+            "fr": "ForgePlayVP: Pour commencer : préparer le Mac, connecter, lancer un jeu VR",
+            "ja": "ForgePlayVP: 始め方：Macの準備、接続、VRゲーム開始",
+            "zh-Hans": "ForgePlayVP: 开始方法：准备 Mac、连接设备、启动 VR 游戏",
+            "zh-Hant": "ForgePlayVP: 開始方式：準備 Mac、連線裝置、啟動 VR 遊戲"
+          }
+        }
+      ],
+      "video": {
+        "youtubeId": "3BUhr--ep0k",
+        "title": "Apple Vision Pro + Mac = VR Gaming | ForgePlayVP — Dagon Demo",
+        "poster": "site-assets/announcements/forgeplay-vr-update-pointing.jpg",
+        "afterParagraph": 3
+      },
+      "action": {
+        "href": "https://apps.apple.com/us/app/forgeplayvp/id6821667893",
+        "afterParagraph": 0,
+        "label": {
+          "ko": "App Store에서 ForgePlayVP 받기",
+          "en": "Get ForgePlayVP on the App Store",
+          "de": "ForgePlayVP im App Store laden",
+          "es": "Descargar ForgePlayVP en la App Store",
+          "fr": "Télécharger ForgePlayVP sur l’App Store",
+          "ja": "App StoreでForgePlayVPを入手",
+          "zh-Hans": "在 App Store 获取 ForgePlayVP",
+          "zh-Hant": "在 App Store 取得 ForgePlayVP"
+        },
+        "accessibilityLabel": {
+          "ko": "App Store에서 ForgePlayVP 페이지 열기",
+          "en": "Open ForgePlayVP on the App Store",
+          "de": "ForgePlayVP im App Store öffnen",
+          "es": "Abrir ForgePlayVP en la App Store",
+          "fr": "Ouvrir ForgePlayVP sur l’App Store",
+          "ja": "App StoreでForgePlayVPのページを開く",
+          "zh-Hans": "在 App Store 打开 ForgePlayVP",
+          "zh-Hant": "在 App Store 開啟 ForgePlayVP"
+        }
+      },
+      "actions": [
+        {
+          "href": "site-assets/guide.html",
+          "afterParagraph": 16,
+          "label": {
+            "ko": "사용 가이드",
+            "en": "User guide",
+            "de": "Benutzerhandbuch",
+            "es": "Guía de uso",
+            "fr": "Guide d’utilisation",
+            "ja": "使用ガイド",
+            "zh-Hans": "使用指南",
+            "zh-Hant": "使用指南"
+          },
+          "accessibilityLabel": {
+            "ko": "ForgePlay 사용 가이드 열기",
+            "en": "Open the ForgePlay user guide",
+            "de": "ForgePlay-Benutzerhandbuch öffnen",
+            "es": "Abrir la guía de ForgePlay",
+            "fr": "Ouvrir le guide ForgePlay",
+            "ja": "ForgePlay使用ガイドを開く",
+            "zh-Hans": "打开 ForgePlay 使用指南",
+            "zh-Hant": "開啟 ForgePlay 使用指南"
+          }
+        },
+        {
+          "href": "https://facta-leopard.github.io/ForgePlayVP/",
+          "afterParagraph": 16,
+          "label": {
+            "ko": "ForgePlayVP 홈페이지",
+            "en": "ForgePlayVP website",
+            "de": "ForgePlayVP-Website",
+            "es": "Web de ForgePlayVP",
+            "fr": "Site de ForgePlayVP",
+            "ja": "ForgePlayVPホームページ",
+            "zh-Hans": "ForgePlayVP 主页",
+            "zh-Hant": "ForgePlayVP 首頁"
+          },
+          "accessibilityLabel": {
+            "ko": "ForgePlayVP 홈페이지 열기",
+            "en": "Open the ForgePlayVP website",
+            "de": "ForgePlayVP-Website öffnen",
+            "es": "Abrir la web de ForgePlayVP",
+            "fr": "Ouvrir le site de ForgePlayVP",
+            "ja": "ForgePlayVPホームページを開く",
+            "zh-Hans": "打开 ForgePlayVP 主页",
+            "zh-Hant": "開啟 ForgePlayVP 首頁"
+          }
+        }
+      ],
+      "href": "updates.html#update-forgeplayvp-app-store-release-20261201"
+    },
     {
       "id": "forgeplay-fopla-optimization-20261127",
       "type": "project",
       "publishedAt": "2026-11-27",
-      "featured": true,
+      "featured": false,
       "titles": {
         "ko": "ForgePlay 자체 그래픽스 번역 레이어, 포플라(Fopla)의 최적화 소식을 전합니다.",
         "en": "Optimization news from Fopla, ForgePlay’s own graphics translation layer",

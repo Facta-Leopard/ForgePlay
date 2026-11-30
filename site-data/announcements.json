@@ -1,13 +1,40 @@
 {
   "$schema": "./announcements.schema.json",
   "schemaVersion": 2,
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-01",
   "announcements": [
+    {
+      "id": "forgeplayvp-app-store-release-20261201",
+      "type": "release",
+      "publishedAt": "2026-12-01",
+      "featured": true,
+      "titles": {
+        "ko": "Vision Pro용 ForgePlayVP가 App Store에 출시되었습니다.",
+        "en": "ForgePlayVP for Vision Pro is now on the App Store",
+        "de": "ForgePlayVP für Vision Pro ist jetzt im App Store",
+        "es": "ForgePlayVP para Vision Pro ya está en la App Store",
+        "fr": "ForgePlayVP pour Vision Pro est disponible sur l’App Store",
+        "ja": "Vision Pro用ForgePlayVPがApp Storeで公開されました。",
+        "zh-Hans": "Vision Pro 版 ForgePlayVP 已在 App Store 上架",
+        "zh-Hant": "Vision Pro 版 ForgePlayVP 已在 App Store 上架"
+      },
+      "summaries": {
+        "ko": "Vision Pro용 ForgePlayVP가 App Store 심사를 통과해 출시되었습니다. 한 달 넘는 심사 지연과 반려를 겪었지만, 결국 처음 제출한 그대로 승인되었습니다. 이제 ForgePlay와 연결해 Vision Pro에서 VR 게임을 즐길 수 있습니다. 안티치트 게임은 제외됩니다.",
+        "en": "ForgePlayVP for Vision Pro has passed App Store review and is now available. After more than a month of review delays and rejections, it was finally approved exactly as first submitted. You can now connect it to ForgePlay and play VR games on Vision Pro. Games with anti-cheat are not supported.",
+        "de": "ForgePlayVP für Vision Pro hat die App-Store-Prüfung bestanden und ist jetzt verfügbar. Nach über einem Monat Verzögerung und Ablehnungen wurde die App am Ende genau so freigegeben, wie sie ursprünglich eingereicht wurde. Mit ForgePlay verbunden lassen sich jetzt VR-Spiele auf der Vision Pro spielen. Spiele mit Anti-Cheat werden nicht unterstützt.",
+        "es": "ForgePlayVP para Vision Pro ha superado la revisión de la App Store y ya está disponible. Tras más de un mes de retrasos y rechazos, al final se aprobó exactamente tal como se envió. Ahora puedes conectarla a ForgePlay y jugar juegos de RV en Vision Pro. No se admiten juegos con antitrampas.",
+        "fr": "ForgePlayVP pour Vision Pro a passé la vérification de l’App Store et est maintenant disponible. Après plus d’un mois de retards et de refus, l’app a finalement été approuvée telle qu’elle avait été soumise. Vous pouvez désormais la connecter à ForgePlay et jouer à des jeux VR sur Vision Pro. Les jeux avec anti-triche ne sont pas pris en charge.",
+        "ja": "Vision Pro用ForgePlayVPがApp Store審査を通過し、公開されました。1か月以上の審査遅延とリジェクトを経て、最終的には最初に提出したまま承認されました。ForgePlayと接続して、Vision ProでVRゲームを楽しめます。アンチチートを使うゲームは対象外です。",
+        "zh-Hans": "Vision Pro 版 ForgePlayVP 已通过 App Store 审核并上架。经历了一个多月的审核拖延和拒绝后，最终按最初提交的原样获得批准。现在可以与 ForgePlay 连接，在 Vision Pro 上畅玩 VR 游戏。使用反作弊的游戏除外。",
+        "zh-Hant": "Vision Pro 版 ForgePlayVP 已通過 App Store 審查並上架。歷經一個多月的審查延宕與退件後，最終以最初提交的原樣獲得核准。現在可以與 ForgePlay 連線，在 Vision Pro 上暢玩 VR 遊戲。使用反作弊的遊戲除外。"
+      },
+      "href": "updates.html#update-forgeplayvp-app-store-release-20261201"
+    },
     {
       "id": "forgeplay-fopla-optimization-20261127",
       "type": "project",
       "publishedAt": "2026-11-27",
-      "featured": true,
+      "featured": false,
       "titles": {
         "ko": "ForgePlay 자체 그래픽스 번역 레이어, 포플라(Fopla)의 최적화 소식을 전합니다.",
         "en": "Optimization news from Fopla, ForgePlay’s own graphics translation layer",

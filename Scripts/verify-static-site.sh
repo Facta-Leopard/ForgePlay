@@ -1649,7 +1649,9 @@ for announcement in announcements:
         if not isinstance(images, list) or not images:
             raise SystemExit(f"announcement {identifier}: images must be a non-empty list")
         for asset in images:
-            require_object_shape(asset, {"src", "caption"}, {"src", "caption", "alt", "width", "height", "afterParagraph"}, f"announcement {identifier} image")
+            require_object_shape(asset, {"src", "caption"}, {"src", "caption", "alt", "width", "height", "afterParagraph", "locales"}, f"announcement {identifier} image")
+            if "locales" in asset and (not isinstance(asset["locales"], list) or not asset["locales"] or len(set(asset["locales"])) != len(asset["locales"]) or not set(asset["locales"]) <= set(locale_names)):
+                raise SystemExit(f"announcement {identifier}: invalid image locales")
             src = asset["src"]
             if not isinstance(src, str) or not re.fullmatch(r"site-assets/announcements/[a-z0-9-]+\.(jpg|png|gif)", src):
                 raise SystemExit(f"announcement {identifier}: invalid image path")
@@ -1727,7 +1729,7 @@ for announcement in announcements:
         fields = {"href", "label", "accessibilityLabel", "afterParagraph"}
         require_object_shape(action, fields, fields, f"announcement {identifier} action")
         download_action = re.fullmatch(r"https://github\.com/Facta-Leopard/ForgePlay/releases/download/v([0-9]+\.[0-9]+\.[0-9]+)/ForgePlay-\1-[0-9]+\.dmg", action["href"])
-        if action["href"] not in {"https://github.com/Facta-Leopard/ForgePlay/issues", "site-assets/guide.html", "https://facta-leopard.github.io/ForgePlayVP/", "https://store.steampowered.com/subscriber_agreement/", "https://github.com/Sikarugir-App/Sikarugir", "updates.html#update-forgeplay-2-1-0-released", "updates.html#update-forgeplay-graphics-optimization-research", "https://x.com/asha_shar/status/2110083127741702241", "https://github.com/Facta-Leopard/ForgePlay/releases/tag/v2.3.0", "https://support.apple.com/en-us/149521", "https://www.microsoft.com/en-us/security/blog/2026/10/30/inside-malicious-claude-code-branded-cursor-extension-persistent-ssh-backdoor/"} and not download_action:
+        if action["href"] not in {"https://github.com/Facta-Leopard/ForgePlay/issues", "site-assets/guide.html", "https://facta-leopard.github.io/ForgePlayVP/", "https://store.steampowered.com/subscriber_agreement/", "https://github.com/Sikarugir-App/Sikarugir", "updates.html#update-forgeplay-2-1-0-released", "updates.html#update-forgeplay-graphics-optimization-research", "https://x.com/asha_shar/status/2110083127741702241", "https://github.com/Facta-Leopard/ForgePlay/releases/tag/v2.3.0", "https://support.apple.com/en-us/149521", "https://www.microsoft.com/en-us/security/blog/2026/10/30/inside-malicious-claude-code-branded-cursor-extension-persistent-ssh-backdoor/", "https://apps.apple.com/us/app/forgeplayvp/id6821667893"} and not download_action:
             raise SystemExit("announcement action must target an approved project, source reference or version-matched release DMG")
         for key in ("label", "accessibilityLabel"):
             if not isinstance(action[key],dict) or set(action[key]) != set(locale_names) or not all(isinstance(v,str) and v.strip() for v in action[key].values()):

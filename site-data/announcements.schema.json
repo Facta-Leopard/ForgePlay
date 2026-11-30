@@ -136,7 +136,11 @@
               "alt": {"$ref": "#/$defs/localizedText"},
               "width": {"type": "integer", "minimum": 1},
               "height": {"type": "integer", "minimum": 1},
-              "afterParagraph": {"type": "integer", "minimum": 0}
+              "afterParagraph": {"type": "integer", "minimum": 0},
+              "locales": {
+                "type": "array", "minItems": 1, "uniqueItems": true,
+                "items": {"enum": ["en", "ko", "de", "es", "fr", "ja", "zh-Hans", "zh-Hant"]}
+              }
             }
           }
         },
@@ -165,7 +169,7 @@
           "required": ["href", "label", "accessibilityLabel", "afterParagraph"],
           "properties": {
             "href": {"anyOf": [
-              {"enum": ["https://github.com/Facta-Leopard/ForgePlay/issues", "site-assets/guide.html", "https://facta-leopard.github.io/ForgePlayVP/", "https://store.steampowered.com/subscriber_agreement/", "https://github.com/Sikarugir-App/Sikarugir", "updates.html#update-forgeplay-2-1-0-released", "updates.html#update-forgeplay-graphics-optimization-research", "https://x.com/asha_shar/status/2110083127741702241", "https://github.com/Facta-Leopard/ForgePlay/releases/tag/v2.3.0", "https://support.apple.com/en-us/149521", "https://www.microsoft.com/en-us/security/blog/2026/10/30/inside-malicious-claude-code-branded-cursor-extension-persistent-ssh-backdoor/"]},
+              {"enum": ["https://github.com/Facta-Leopard/ForgePlay/issues", "site-assets/guide.html", "https://facta-leopard.github.io/ForgePlayVP/", "https://store.steampowered.com/subscriber_agreement/", "https://github.com/Sikarugir-App/Sikarugir", "updates.html#update-forgeplay-2-1-0-released", "updates.html#update-forgeplay-graphics-optimization-research", "https://x.com/asha_shar/status/2110083127741702241", "https://github.com/Facta-Leopard/ForgePlay/releases/tag/v2.3.0", "https://support.apple.com/en-us/149521", "https://www.microsoft.com/en-us/security/blog/2026/10/30/inside-malicious-claude-code-branded-cursor-extension-persistent-ssh-backdoor/", "https://apps.apple.com/us/app/forgeplayvp/id6821667893"]},
               {"type": "string", "pattern": "^https://github\\.com/Facta-Leopard/ForgePlay/releases/download/v([0-9]+\\.[0-9]+\\.[0-9]+)/ForgePlay-\\1-[0-9]+\\.dmg$"}
             ]},
             "label": {"$ref": "#/$defs/localizedText"},
