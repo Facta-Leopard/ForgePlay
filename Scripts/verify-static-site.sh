@@ -2124,7 +2124,7 @@ require_snippet "$ROOT_DIR/index.html" 'src="site-assets/version-posters/forgepl
 if rg -q 'data-poster-version="DLSS5"' "$ROOT_DIR/index.html"; then
   fail "versioned posters must not retain the old DLSS5 preview label"
 fi
-require_snippet "$ROOT_DIR/index.html" 'data-poster-version="VR" data-poster-preview'
+require_snippet "$ROOT_DIR/index.html" 'data-poster-version="VR" aria-label="View ForgePlay VR poster"'
 require_snippet "$ROOT_DIR/index.html" 'src="site-assets/version-posters/forgeplay-vr-preview.jpg"'
 require_snippet "$ROOT_DIR/index.html" 'data-poster-version="VM" data-poster-preview'
 require_snippet "$ROOT_DIR/index.html" 'src="site-assets/version-posters/forgeplay-vm-preview.jpg"'
@@ -2136,8 +2136,8 @@ root = Path(sys.argv[1])
 page = (root / 'index.html').read_text()
 cards = re.findall(r'<button\b[^>]*data-poster-version="([^"]+)"[^>]*>', page)
 previews = re.findall(r'<button\b[^>]*data-poster-preview[^>]*>', page)
-if cards != ['1.0','1.1','1.2','1.3','2.0.0','2.1.0','2.2.0','2.3.0','2.4.0','2.5.0','Next Update','VR','VM'] or len(previews) != 3 or any(f'data-poster-version="{name}"' not in previews[i] for i, name in enumerate(['Next Update','VR','VM'])):
-    raise SystemExit('Release posters must remain versioned; unnumbered next-update, VR and VM previews follow at the right')
+if cards != ['1.0','1.1','1.2','1.3','2.0.0','2.1.0','2.2.0','2.3.0','2.4.0','2.5.0','VR','Next Update','VM'] or len(previews) != 2 or any(f'data-poster-version="{name}"' not in previews[i] for i, name in enumerate(['Next Update','VM'])):
+    raise SystemExit('Release posters must remain versioned; the released VR poster follows 2.5.0, then next-update and VM previews')
 if 'src="site-assets/version-posters/forgeplay-2.5.0.png" width="1024" height="1536"' not in page:
     raise SystemExit('2.5.0 must use the supplied Lower Ping poster')
 if not (root / 'site-assets/version-posters/forgeplay-2.5.0.png').read_bytes().startswith(b'\x89PNG\r\n\x1a\n'):
