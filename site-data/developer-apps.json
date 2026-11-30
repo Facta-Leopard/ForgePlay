@@ -1,7 +1,7 @@
 {
   "$schema": "./developer-apps.schema.json",
   "schemaVersion": 2,
-  "updatedAt": "2026-10-09",
+  "updatedAt": "2026-12-01",
   "sourceRevision": "7b2734bbae93717d48aaaf509e234dc5d6a27131",
   "apps": [
     {
@@ -285,6 +285,27 @@
       "appleSiliconMacCompatible": false,
       "artwork": "site-assets/developer-apps/moonwhisk-vale.jpg",
       "href": "https://apps.apple.com/us/app/moonwhisk-vale/id6767978392"
+    },
+    {
+      "id": "forgeplayvp",
+      "appStoreID": "6821667893",
+      "name": "ForgePlayVP",
+      "platform": "vision",
+      "kind": "app",
+      "summaries": {
+        "ko": "Mac과 Vision Pro로 즐기는 VR 게임",
+        "en": "VR gaming on Mac & Vision Pro",
+        "de": "VR-Spiele mit Mac & Vision Pro",
+        "es": "Juegos VR con Mac y Vision Pro",
+        "fr": "Jeux VR sur Mac et Vision Pro",
+        "ja": "MacとVision Proで楽しむVRゲーム",
+        "zh-Hans": "用 Mac 和 Vision Pro 玩 VR 游戏",
+        "zh-Hant": "用 Mac 和 Vision Pro 玩 VR 遊戲"
+      },
+      "supportedLanguages": ["en", "ko", "es", "de", "ja", "zh-Hans", "zh-Hant", "fr"],
+      "appleSiliconMacCompatible": false,
+      "artwork": "site-assets/developer-apps/forgeplayvp.png",
+      "href": "https://apps.apple.com/us/app/forgeplayvp/id6821667893"
     }
   ],
   "inDevelopment": [
