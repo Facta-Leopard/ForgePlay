@@ -353,6 +353,7 @@ python3 - "$ROOT_DIR" \
   "$ROOT_DIR/index.html" \
   "$ROOT_DIR/site-assets/dlss5.html" \
   "$ROOT_DIR/site-assets/guide.html" \
+  "$ROOT_DIR/site-assets/apps.html" \
   "$ROOT_DIR/why.html" \
   "$ROOT_DIR/license.html" \
   "$ROOT_DIR/privacy.html" \
@@ -436,13 +437,14 @@ def parse_page(path):
                 ("site-assets/guide.html", "guide"),
                 ("compatibility.html", "compatibility"),
                 ("updates.html", "updates"), ("why.html", "why"),
+                ("site-assets/apps.html", "apps"),
                 ("license.html", "license"),
                 ("site-assets/supporters.html", "supporters"),
                 ("support.html", "support"),
             ]
             actual_navigation = [(a.get("href"), a.get("data-nav-page")) for a in parser.navigation]
             if actual_navigation != expected_navigation:
-                raise SystemExit(f"{path}: primary navigation differs from the shared eight-item order")
+                raise SystemExit(f"{path}: primary navigation differs from the shared nine-item order")
             if parser.navigation[1].get("data-i18n") != "shared.navGuide":
                 raise SystemExit(f"{path}: guide navigation must use the shared localized label")
         if parser.base_href is not None:
@@ -466,7 +468,7 @@ def parse_page(path):
 for path in paths:
     parse_page(path)
 
-for page_name in ("index.html", "compatibility.html"):
+for page_name in ("compatibility.html",):
     parser = Parser()
     parser.feed((root / page_name).read_text(encoding="utf-8"))
     parser.close()
@@ -518,7 +520,10 @@ for path in paths:
                     parsed.path.lower(),
                     parsed.query.lower(),
                 )
-                if issue_destination not in allowed_issue_destinations:
+                # The shared top bar's Feedback button opens the issue list on every page.
+                if issue_destination not in allowed_issue_destinations and (
+                    parsed.path.lower(), parsed.query
+                ) != ("/facta-leopard/forgeplay/issues", ""):
                     raise SystemExit(
                         f"{path}: unexpected GitHub Issues destination: {reference}"
                     )
@@ -1960,25 +1965,15 @@ for html in index.html why.html license.html privacy.html support.html compatibi
     require_snippet "$ROOT_DIR/$html" 'href="site.css?v=20260811-22"'
   elif [[ "$html" == "updates.html" ]]; then
     require_snippet "$ROOT_DIR/$html" 'href="site.css?v=20260821-1"'
-  elif [[ "$html" == "index.html" ]]; then
-    require_snippet "$ROOT_DIR/$html" 'href="site.css?v=20260821-2"'
-  else
+  elif [[ "$html" != "index.html" ]]; then
     require_snippet "$ROOT_DIR/$html" 'href="site.css?v=20260729-14"'
   fi
-  if [[ "$html" == "license.html" || "$html" == "site-assets/dlss5.html" ]]; then
-    require_snippet "$ROOT_DIR/$html" 'src="site.js?v=20261101-release250"'
-  elif [[ "$html" == "index.html" ]]; then
-    require_snippet "$ROOT_DIR/$html" 'src="site.js?v=20261101-release250"'
-  else
-    require_snippet "$ROOT_DIR/$html" 'src="site.js?v=20261101-release250"'
-  fi
-  require_snippet "$ROOT_DIR/$html" 'site-assets/site-shell.css?v=20260905-7'
-  require_snippet "$ROOT_DIR/$html" 'site-assets/site-shell.js?v=20261001-fopl1'
+  require_snippet "$ROOT_DIR/$html" 'src="site.js?v=20261101-release250"'
   if [[ "$html" != "index.html" ]]; then
+    require_snippet "$ROOT_DIR/$html" 'site-assets/site-shell.css?v=20260905-7'
     require_snippet "$ROOT_DIR/$html" 'site-assets/page-experience.css?v=20260905-7'
   fi
   require_snippet "$ROOT_DIR/$html" 'data-language-select'
-  require_snippet "$ROOT_DIR/$html" 'site-assets/forgeplay-icon.png?v=20260821-dark-1'
   require_snippet "$ROOT_DIR/$html" 'target="_blank" rel="noopener noreferrer"'
   require_snippet "$ROOT_DIR/$html" 'href="https://github.com/Facta-Leopard/ForgePlay/releases/latest"'
   require_snippet "$ROOT_DIR/$html" 'href="https://github.com/Facta-Leopard/ForgePlay/tree/main"'
@@ -1989,9 +1984,30 @@ for html in index.html why.html license.html privacy.html support.html compatibi
   fi
 done
 
+# Liquid Glass shell: every page shares the same top bar, footer and glass styles.
+for html in index.html why.html license.html privacy.html support.html compatibility.html updates.html site-assets/guide.html site-assets/dlss5.html site-assets/supporters.html site-assets/apps.html; do
+  require_snippet "$ROOT_DIR/$html" 'href="site-assets/glass/glass.css?v=20261212-glass1"'
+  require_snippet "$ROOT_DIR/$html" 'src="site-assets/glass/glass-shell.js?v=20261212-glass1"'
+  require_snippet "$ROOT_DIR/$html" 'class="navwrap"'
+  require_snippet "$ROOT_DIR/$html" 'class="nl-glass"'
+  require_snippet "$ROOT_DIR/$html" 'id="fp-lang-menu"'
+  require_snippet "$ROOT_DIR/$html" 'site-assets/glass/img/logo-light.webp'
+  require_snippet "$ROOT_DIR/$html" 'site-assets/glass/img/logo-dark.webp'
+  require_snippet "$ROOT_DIR/$html" 'site-assets/glass/img/keyring.webp'
+  require_snippet "$ROOT_DIR/$html" 'data-i18n="glass.navApps"'
+  require_snippet "$ROOT_DIR/$html" 'class="foot"'
+  for retired in 'site-assets/site-shell.js' 'site-assets/site-theme.css' 'site-assets/arcade/arcade.js' 'site-assets/supporters-nav.js' 'fp-retro'; do
+    if grep -Fq "$retired" "$ROOT_DIR/$html"; then
+      fail "$html still loads the retired shell piece: $retired"
+    fi
+  done
+done
+require_snippet "$ROOT_DIR/site-assets/apps.html" '<base href="../">'
+require_snippet "$ROOT_DIR/site-assets/apps.html" 'src="site-assets/glass/apps.js?v=20261212-glass1"'
+require_snippet "$ROOT_DIR/site-assets/apps.html" 'id="ap-list"'
+
 require_snippet "$ROOT_DIR/site-assets/dlss5.html" 'id="game-mode"'
 require_snippet "$ROOT_DIR/site-assets/dlss5.html" 'id="difference"'
-require_snippet "$ROOT_DIR/index.html" 'data-i18n="firsts.homeLink"'
 if grep -Eq 'class="fp-feature-section"|data-feature-tab' "$ROOT_DIR/index.html"; then
   fail "Game Mode explanation must live on the world-firsts page, not the homepage"
 fi
@@ -1999,9 +2015,6 @@ require_snippet "$ROOT_DIR/site-assets/dlss5.html" 'data-feature-tab="0"'
 require_snippet "$ROOT_DIR/site-assets/dlss5.html" 'class="fp-firsts-jump"'
 require_snippet "$ROOT_DIR/site-assets/firsts.js" 'redirectLegacySection'
 require_snippet "$ROOT_DIR/site-assets/dlss5.html" 'id="dlss5-evidence"'
-require_snippet "$ROOT_DIR/index.html" 'data-i18n="firsts.badge"'
-require_snippet "$ROOT_DIR/index.html" 'THREE WORLD FIRSTS*'
-require_snippet "$ROOT_DIR/index.html" 'data-i18n="coordinatorFirst.homeClaim"'
 require_snippet "$ROOT_DIR/site-assets/dlss5.html" 'id="ai-coordinator"'
 require_snippet "$ROOT_DIR/site-assets/dlss5.html" 'id="coordinator-evidence"'
 require_snippet "$ROOT_DIR/site-assets/dlss5.html" 'data-i18n="coordinatorFirst.scope"'
@@ -2017,8 +2030,6 @@ if grep -Eq 'dlss5-(before|after)\.jpg|fp-neural-compare' "$ROOT_DIR/site-assets
 fi
 require_snippet "$ROOT_DIR/site-assets/dlss5.html" 'data-page="dlss5"'
 require_snippet "$ROOT_DIR/site-assets/dlss5.html" 'src="site-assets/firsts.js?v=20260928-2"'
-require_snippet "$ROOT_DIR/index.html" 'src="site-assets/firsts.js?v=20260928-2"'
-require_snippet "$ROOT_DIR/index.html" 'id="release"'
 if grep -Fq 'data-vision-experience' "$ROOT_DIR/index.html"; then
   fail "Vision Pro experience belongs in the user guide, not the homepage"
 fi
@@ -2027,47 +2038,13 @@ require_snippet "$ROOT_DIR/site-assets/guide.html" 'data-demo-text="visionWarnin
 require_snippet "$ROOT_DIR/site-assets/dlss5.html" 'CPU + GPU'
 require_snippet "$ROOT_DIR/site-assets/dlss5.html" 'Bluetooth sampling rate'
 require_snippet "$ROOT_DIR/site-assets/dlss5.html" 'href="https://support.apple.com/105118"'
-require_snippet "$ROOT_DIR/index.html" 'macOS 27 or later · Rosetta required'
 require_snippet "$ROOT_DIR/site-assets/dlss5.html" 'Use ForgePlay-2.5.0-13-OpenSource.tar.gz attached to the 2.5.0 (Build 13) release.'
 require_snippet "$ROOT_DIR/site-assets/dlss5.html" 'data-i18n="home.sourceLink">Download 2.5.0 corresponding source ↗'
 require_snippet "$ROOT_DIR/index.html" 'href="why.html"'
 require_snippet "$ROOT_DIR/index.html" 'href="license.html"'
-require_snippet "$ROOT_DIR/index.html" 'CURRENT STABLE RELEASE'
-require_snippet "$ROOT_DIR/index.html" 'data-current-release-status-summary'
-require_snippet "$ROOT_DIR/index.html" 'data-current-release-label'
-require_snippet "$ROOT_DIR/index.html" 'data-current-release-status'
 require_snippet "$ROOT_DIR/index.html" 'data-current-release-download'
-require_snippet "$ROOT_DIR/index.html" 'data-current-release-download-label'
 require_snippet "$ROOT_DIR/index.html" 'data-current-release-link'
 require_snippet "$ROOT_DIR/index.html" 'src="site-assets/current-release.js?v=20260905-7"'
-require_snippet "$ROOT_DIR/index.html" 'src="site-assets/website-compatibility.js?v=20261024-note-links"'
-require_snippet "$ROOT_DIR/index.html" 'site-assets/home-experience.css?v=20261005-report'
-python3 - "$ROOT_DIR/index.html" <<'HOME_REPORT'
-from html.parser import HTMLParser
-from pathlib import Path
-import sys
-class ReportLink(HTMLParser):
-    in_library = False
-    found = 0
-    def handle_starttag(self, tag, attrs):
-        attrs = dict(attrs)
-        if tag == "section":
-            self.in_library = attrs.get("id") == "library"
-        if self.in_library and tag == "a" and attrs.get("data-i18n") == "compat.reportButton":
-            assert attrs.get("href") == "https://github.com/facta-leopard/ForgePlay/issues/new?template=compatibility-report.yml"
-            assert attrs.get("target") == "_blank"
-            assert {"noopener", "noreferrer"}.issubset(attrs.get("rel", "").split())
-            self.found += 1
-    def handle_endtag(self, tag):
-        if tag == "section":
-            self.in_library = False
-parser = ReportLink()
-parser.feed(Path(sys.argv[1]).read_text())
-assert parser.found == 1, "Homepage compatibility section must have one localized report-form link"
-HOME_REPORT
-require_snippet "$ROOT_DIR/index.html" 'src="site-assets/home-experience.js?v=20261019-game-groups"'
-require_snippet "$ROOT_DIR/index.html" 'data-release-download'
-require_snippet "$ROOT_DIR/index.html" 'data-i18n="home.releaseNotesButton"'
 for html in index.html why.html license.html privacy.html support.html compatibility.html updates.html site-assets/guide.html site-assets/dlss5.html site-assets/supporters.html; do
   require_snippet "$ROOT_DIR/$html" 'data-nav-page="dlss5"'
   require_snippet "$ROOT_DIR/$html" 'data-i18n="shared.navFirsts"'
@@ -2092,87 +2069,27 @@ image = Path(sys.argv[1]).read_bytes()
 assert image.startswith(b'\x89PNG\r\n\x1a\n'), 'Social preview must be a PNG'
 assert image[12:16] == b'IHDR' and struct.unpack('>II', image[16:24]) == (1254, 1254), 'Social image dimensions must match the metadata'
 SHARE_IMAGE
-require_snippet "$ROOT_DIR/index.html" 'site-assets/arcade/launcher/forge-banner.png'
-require_snippet "$ROOT_DIR/index.html" 'class="arcade-cabinet fp-wrap"'
-require_snippet "$ROOT_DIR/index.html" 'site-assets/arcade/launcher/gate-portrait.png'
-require_snippet "$ROOT_DIR/index.html" 'data-compatibility-count'
 require_snippet "$ROOT_DIR/index.html" 'href="compatibility.html"'
-require_snippet "$ROOT_DIR/index.html" 'data-i18n="refresh.playable"'
-require_snippet "$ROOT_DIR/index.html" 'data-home-search'
-require_snippet "$ROOT_DIR/index.html" 'data-compatibility-platform'
-require_snippet "$ROOT_DIR/index.html" 'data-home-games'
-require_snippet "$ROOT_DIR/index.html" '<strong data-compatibility-count aria-live="polite">—</strong>'
-require_snippet "$ROOT_DIR/index.html" 'href="https://github.com/sponsors/facta-leopard"'
-require_snippet "$ROOT_DIR/index.html" 'src="compatibility.js?v=20261019-game-groups"'
 require_snippet "$ROOT_DIR/index.html" 'src="announcements.js?v=20261101-release250"'
-require_snippet "$ROOT_DIR/index.html" 'src="developer-apps.js?v=20261004-badges"'
 require_snippet "$ROOT_DIR/index.html" 'data-latest-announcement'
-require_snippet "$ROOT_DIR/index.html" 'data-announcement-summary'
+for name in home.css home.js apps.js; do
+  require_snippet "$ROOT_DIR/index.html" "site-assets/glass/$name?v=20261212-glass1"
+done
+for id in island i-grid games apps-groups apps-dev strip game-mode; do
+  require_snippet "$ROOT_DIR/index.html" "id=\"$id\""
+done
+for poster in 1.0 1.1 1.2 1.3 2.0.0 2.1.0 2.2.0 2.3.0 2.4.0 2.5.0; do
+  require_regular_file "$ROOT_DIR/site-assets/glass/img/posters/$poster.webp"
+done
 require_snippet "$ROOT_DIR/index.html" 'data-announcement-date'
-require_snippet "$ROOT_DIR/index.html" 'id="other-apps"'
-require_snippet "$ROOT_DIR/index.html" 'data-developer-app-grid'
-require_snippet "$ROOT_DIR/index.html" 'data-developer-view="development"'
-require_snippet "$ROOT_DIR/index.html" 'class="release-evidence-copy"'
-require_snippet "$ROOT_DIR/index.html" 'DIRECTX'
-require_snippet "$ROOT_DIR/index.html" 'METAL'
-require_snippet "$ROOT_DIR/index.html" 'macOS GAME MODE'
-require_snippet "$ROOT_DIR/index.html" 'data-i18n="home.worldFirstRouteGameMode"'
-require_snippet "$ROOT_DIR/index.html" 'data-i18n="home.sponsorMark"'
 require_snippet "$ROOT_DIR/site-assets/dlss5.html" 'THE WORLD’S FIRST*'
-require_snippet "$ROOT_DIR/index.html" 'data-poster-version="2.0.0"'
-require_snippet "$ROOT_DIR/index.html" 'src="site-assets/version-posters/forgeplay-2.0.0.png"'
 if rg -q 'data-poster-version="DLSS5"' "$ROOT_DIR/index.html"; then
   fail "versioned posters must not retain the old DLSS5 preview label"
 fi
-require_snippet "$ROOT_DIR/index.html" 'data-poster-version="VR" aria-label="View ForgePlay VR poster"'
-require_snippet "$ROOT_DIR/index.html" 'src="site-assets/version-posters/forgeplay-vr-preview.jpg"'
-require_snippet "$ROOT_DIR/index.html" 'data-poster-version="VM" data-poster-preview'
-require_snippet "$ROOT_DIR/index.html" 'src="site-assets/version-posters/forgeplay-vm-preview.jpg"'
-require_snippet "$ROOT_DIR/index.html" 'src="site-assets/version-posters.js?v=20260929-vr1"'
-python3 - "$ROOT_DIR" <<'POSTERS'
-from pathlib import Path
-import re, sys
-root = Path(sys.argv[1])
-page = (root / 'index.html').read_text()
-cards = re.findall(r'<button\b[^>]*data-poster-version="([^"]+)"[^>]*>', page)
-previews = re.findall(r'<button\b[^>]*data-poster-preview[^>]*>', page)
-if cards != ['1.0','1.1','1.2','1.3','2.0.0','2.1.0','2.2.0','2.3.0','2.4.0','2.5.0','VR','Next Update','VM'] or len(previews) != 2 or any(f'data-poster-version="{name}"' not in previews[i] for i, name in enumerate(['Next Update','VM'])):
-    raise SystemExit('Release posters must remain versioned; the released VR poster follows 2.5.0, then next-update and VM previews')
-if 'src="site-assets/version-posters/forgeplay-2.5.0.png" width="1024" height="1536"' not in page:
-    raise SystemExit('2.5.0 must use the supplied Lower Ping poster')
-if not (root / 'site-assets/version-posters/forgeplay-2.5.0.png').read_bytes().startswith(b'\x89PNG\r\n\x1a\n'):
-    raise SystemExit('2.5.0 poster must be a valid PNG asset')
-if 'src="site-assets/version-posters/forgeplay-graphics-independence-preview-20261101.png" width="1024" height="1536"' not in page:
-    raise SystemExit('Next update must use the supplied Graphics Independence preview poster')
-if not (root / 'site-assets/version-posters/forgeplay-graphics-independence-preview-20261101.png').read_bytes().startswith(b'\x89PNG\r\n\x1a\n'):
-    raise SystemExit('Graphics Independence preview must be a valid PNG asset')
-if 'src="site-assets/announcements/forgeplay-2-4-0-poster.jpg" width="853" height="1280"' not in page:
-    raise SystemExit('2.4.0 must use the supplied Make It Yours release poster')
-preview = (root / 'site-assets/announcements/forgeplay-2-4-0-poster.jpg').read_bytes()
-if not preview.startswith(b'\xff\xd8\xff'):
-    raise SystemExit('The Make It Yours preview must use the replacement JPEG')
-if 'src="site-assets/announcements/forgeplay-2-1-0-poster.png"' not in page:
-    raise SystemExit('2.1.0 must use the approved release poster')
-if 'src="site-assets/version-posters/forgeplay-2.2.0.jpg" width="853" height="1280"' not in page:
-    raise SystemExit('2.2.0 must use the user-provided versioned poster')
-if not (root / 'site-assets/version-posters/forgeplay-2.2.0.jpg').read_bytes().startswith(b'\xff\xd8\xff'):
-    raise SystemExit('2.2.0 poster must be a valid JPEG asset')
-if 'src="site-assets/version-posters/forgeplay-2.3.0.png" width="1024" height="1536"' not in page:
-    raise SystemExit('2.3.0 must retain the supplied release poster dimensions')
-if not (root / 'site-assets/version-posters/forgeplay-2.3.0.png').read_bytes().startswith(b'\x89PNG\r\n\x1a\n'):
-    raise SystemExit('2.3.0 must use the corrected user-provided PNG')
-if 'src="site-assets/announcements/forgeplay-2-3-0-preview-poster.png"' in page:
-    raise SystemExit('The old 2.3.0 preview must not remain in the poster shelf')
-if 'src="site-assets/version-posters/forgeplay-memory-control-preview.jpg"' in page:
-    raise SystemExit('The superseded keyboard preview must not remain in the poster shelf')
-for name in ['forgeplay-memory-control-preview.jpg','forgeplay-vr-preview.jpg','forgeplay-vm-preview.jpg','forgeplay-ai-coordinator-preview.jpg']:
-    if not (root / 'site-assets/version-posters' / name).read_bytes().startswith(b'\xff\xd8\xff'):
-        raise SystemExit('Preview poster must be a valid JPEG asset: '+name)
-POSTERS
 
 require_snippet "$ROOT_DIR/compatibility.html" 'data-compatibility-list'
 require_snippet "$ROOT_DIR/compatibility.html" 'data-compatibility-platform'
-for html in index.html compatibility.html; do
+for html in compatibility.html; do
   require_snippet "$ROOT_DIR/$html" 'site-assets/compatibility-platforms.css?v=20260929-1'
   for platform in steam battlenet epic stove exe vr unknown; do
     require_snippet "$ROOT_DIR/$html" "value=\"$platform\""
@@ -2215,7 +2132,7 @@ require_snippet "$ROOT_DIR/site-assets/home-experience.js" 'window.ForgePlayWebC
 require_snippet "$ROOT_DIR/site-assets/home-experience.js" ').sort(window.ForgePlayWebCatalog.compareGameGroups)'
 require_snippet "$ROOT_DIR/site-assets/home-experience.js" 'window.ForgePlayWebCatalog.describe('
 require_snippet "$ROOT_DIR/site-assets/home-experience.js" 'record.dataset.status = report.status'
-for html in index.html compatibility.html; do
+for html in compatibility.html; do
   require_snippet "$ROOT_DIR/$html" 'href="site-assets/compatibility-records.css?v=20261018-1"'
 done
 require_snippet "$ROOT_DIR/compatibility.js" 'catalog().renderNote(notesCell, reportNote(report, selectedLocale))'

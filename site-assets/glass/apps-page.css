@@ -1,0 +1,26 @@
+/* Apps page (site-assets/apps.html) */
+/* 앱: 플랫폼별로 유리 판 하나에 앱 카드. 마우스를 올리면 유리 렌즈가 카드 사이를 미끄러짐 */
+.ap-wrap{max-width:980px;margin:0 auto}
+.ap-jump{margin:28px auto 0;display:flex;justify-content:center}
+.ap-group{margin-top:48px;scroll-margin-top:96px}
+.ap-group:first-child{margin-top:8px}
+.ap-plat{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 0 16px;font-size:20px;font-weight:800;letter-spacing:-.02em;text-align:center}
+.ap-n{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:24px;padding:0 8px;box-sizing:border-box;border-radius:999px;font-size:13px;font-weight:700;color:var(--label-2);background:color-mix(in srgb,var(--label) 7%,transparent)}
+.ap-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:6px;padding:10px;border-radius:28px}
+.ap-item{position:relative;z-index:1;display:flex;align-items:center;gap:16px;padding:14px 16px;border-radius:20px;color:var(--label);text-decoration:none;min-width:0;outline:none}
+.ap-item:focus-visible{box-shadow:0 0 0 2px var(--accent)}
+.ap-ic{flex:none;width:64px;height:64px;border-radius:15px;background:var(--surface);border:1px solid var(--separator);box-shadow:0 4px 12px var(--g-shadow);transition:transform .25s cubic-bezier(.34,1.32,.52,1)}
+.ap-item.lens-lit .ap-ic{transform:scale(1.06) translateY(-1px)}
+.ap-dev .ap-ic{border-style:dashed}
+.ap-txt{display:flex;flex-direction:column;gap:3px;min-width:0}
+.ap-txt strong{font-size:17px;font-weight:700;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ap-txt span{font-size:14px;line-height:1.4;color:var(--label-2)}
+.ap-txt em{margin-top:2px;font-style:normal;font-size:13px;font-weight:600;color:var(--accent)}
+.ap-txt em.muted{color:var(--label-2);font-weight:500}
+.lens-card i{border-radius:20px}
+@media (max-width:700px){
+  .ap-grid{grid-template-columns:1fr;padding:6px;border-radius:22px}
+  .ap-item{padding:12px}
+  .ap-ic{width:54px;height:54px;border-radius:12px}
+  .ap-group{margin-top:36px}
+}

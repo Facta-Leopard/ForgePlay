@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <script src="site-assets/site-theme.js?v=20261002-1"></script>
-  <meta name="theme-color" content="#000000">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cut">
+  <meta name="theme-color" content="#fefeff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141618" media="(prefers-color-scheme: dark)">
   <title>ForgePlay — Windows games inside macOS Game Mode</title>
   <meta name="description" content="An open-source Windows gaming platform built around a native macOS Game Mode-capable host on Apple Silicon.">
   <meta property="og:type" content="website">
@@ -24,279 +24,135 @@
   <meta name="twitter:image:alt" content="Fopl standing on the ForgePlay emblem">
   <link rel="icon" type="image/png" href="site-assets/forgeplay-favicon.png">
   <script src="locale-bootstrap.js?v=20260729-14"></script>
-  <link rel="stylesheet" href="site.css?v=20260821-2">
-  <link rel="stylesheet" href="site-assets/site-shell.css?v=20260905-7">
-  <link rel="stylesheet" href="site-assets/home-experience.css?v=20261005-report">
-  <link rel="stylesheet" href="site-assets/version-posters.css?v=20260920-1">
-  <link rel="stylesheet" href="site-assets/guide.css?v=20260927-try1">
-  <link rel="stylesheet" href="site-assets/guide-app.css?v=20260913-1">
+  <link rel="stylesheet" href="site-assets/glass/glass.css?v=20261212-glass1">
+  <link rel="stylesheet" href="site-assets/glass/home.css?v=20261212-glass1">
   <script src="site.js?v=20261101-release250" defer></script>
-  <script src="site-assets/site-shell.js?v=20261001-fopl1" defer></script>
-  <link rel="stylesheet" href="site-assets/supporters-nav.css?v=20260928-1">
-  <script src="site-assets/supporters-nav.js?v=20260928-1" defer></script>
+  <script src="site-assets/glass/glass-shell.js?v=20261212-glass1" defer></script>
   <script src="site-assets/current-release.js?v=20260905-7" defer></script>
-  <script src="site-assets/website-compatibility.js?v=20261024-note-links" defer></script>
-  <script src="compatibility.js?v=20261019-game-groups" defer></script>
   <script src="announcements.js?v=20261101-release250" defer></script>
-  <script src="developer-apps.js?v=20261004-badges" defer></script>
-  <script src="site-assets/home-experience.js?v=20261019-game-groups" defer></script>
-  <script src="site-assets/version-posters.js?v=20260929-vr1" defer></script>
-  <script src="site-assets/guide.js?v=20261002-light1" defer></script>
-  <script src="site-assets/guide-app.js?v=20260913-2" defer></script>
-  <link rel="stylesheet" href="site-assets/forge-motion.css?v=20260927-try1">
-  <link rel="stylesheet" href="site-assets/firsts.css?v=20261004-firsts3">
-  <script src="site-assets/firsts.js?v=20260928-2" defer></script>
-  <link rel="stylesheet" href="site-assets/arcade/art.css?v=20260928-2">
-  <link rel="stylesheet" href="site-assets/arcade/arcade.css?v=20260928-firsts2">
-  <script src="site-assets/arcade/art.js?v=20261002-light1" defer></script>
-  <script src="site-assets/arcade/arcade.js?v=20260928-firsts2" defer></script>
-  <link rel="stylesheet" href="site-assets/compatibility-platforms.css?v=20260929-1">
-  <link rel="stylesheet" href="site-assets/site-theme.css?v=20261002-1">
-  <link rel="stylesheet" href="site-assets/compatibility-records.css?v=20261018-1">
+  <script src="site-assets/glass/apps.js?v=20261212-glass1" defer></script>
+  <script src="site-assets/glass/home.js?v=20261212-glass1" defer></script>
 </head>
-<body class="fp-site fp-home fp-motion fp-pixel fp-retro" data-page="home">
+<body class="fp-home" data-page="home">
   <a class="skip-link" href="#main" data-i18n="shared.skip">Skip to content</a>
-  <header class="fp-header">
-    <nav class="fp-nav fp-wrap" aria-label="Primary navigation" data-i18n-aria-label="shared.primaryNav">
-      <a class="fp-brand" href="index.html" data-locale-link><img src="site-assets/forgeplay-icon.png?v=20260821-dark-1" width="36" height="36" alt=""><span>ForgePlay</span></a>
-      <div class="nav-links fp-links" id="fp-navigation">
-        <a href="site-assets/dlss5.html" data-locale-link data-nav-page="dlss5" data-i18n="shared.navFirsts">World firsts</a>
-        <a href="site-assets/guide.html" data-locale-link data-nav-page="guide" data-i18n="shared.navGuide" data-guide-nav>User guide</a>
-        <a href="compatibility.html" data-locale-link data-nav-page="compatibility" data-i18n="shared.navCompatibility">Compatibility</a>
-        <a href="updates.html" data-locale-link data-nav-page="updates" data-i18n="shared.navUpdates">Updates</a>
-        <a href="why.html" data-locale-link data-nav-page="why" data-i18n="shared.navWhy">Why</a>
-        <a href="license.html" data-locale-link data-nav-page="license" data-i18n="shared.navLicense">License</a>
-        <a href="site-assets/supporters.html" data-locale-link data-nav-page="supporters" data-supporter-nav>Supporters</a>
-        <a href="support.html" data-locale-link data-nav-page="support" data-i18n="shared.navSupport">Support</a>
+  <div class="navwrap">
+    <nav class="navbar" aria-label="Primary navigation" data-i18n-aria-label="shared.primaryNav">
+      <a class="brand" href="index.html" data-locale-link><img class="logo-l" src="site-assets/glass/img/logo-light.webp" width="26" height="26" alt=""><img class="logo-d" src="site-assets/glass/img/logo-dark.webp" width="26" height="26" alt=""><span>ForgePlay</span></a>
+      <div class="navlinks" id="fp-navigation">
+        <span class="nl-glass" aria-hidden="true"><i></i></span>
+        <a class="pill" href="site-assets/dlss5.html" data-locale-link data-nav-page="dlss5" data-i18n="shared.navFirsts">World firsts</a>
+        <a class="pill" href="site-assets/guide.html" data-locale-link data-nav-page="guide" data-i18n="shared.navGuide" data-guide-nav>User guide</a>
+        <a class="pill" href="compatibility.html" data-locale-link data-nav-page="compatibility" data-i18n="shared.navCompatibility">Compatibility</a>
+        <a class="pill" href="updates.html" data-locale-link data-nav-page="updates" data-i18n="shared.navUpdates">Updates</a>
+        <a class="pill" href="why.html" data-locale-link data-nav-page="why" data-i18n="shared.navWhy">Why</a>
+        <a class="pill" href="site-assets/apps.html" data-locale-link data-nav-page="apps" data-i18n="glass.navApps">Apps</a>
+        <a class="pill" href="license.html" data-locale-link data-nav-page="license" data-i18n="shared.navLicense">License</a>
+        <a class="pill" href="site-assets/supporters.html" data-locale-link data-nav-page="supporters" data-i18n="glass.navSupporters">Supporters</a>
+        <a class="pill" href="support.html" data-locale-link data-nav-page="support" data-i18n="shared.navSupport">Support</a>
       </div>
-      <div class="fp-nav-tools">
-        <label class="fp-language"><span class="visually-hidden" data-i18n="shared.language">Language</span><select data-language-select aria-label="Language"><option value="ko">한국어</option><option value="en">English</option><option value="de">Deutsch</option><option value="es">Español</option><option value="fr">Français</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option></select></label>
-        <button class="fp-menu" type="button" aria-expanded="false" aria-controls="fp-navigation" data-i18n-aria-label="refresh.menu" aria-label="Menu"><span></span><span></span></button>
-      </div>
+      <button class="pill lang-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="fp-lang-menu" data-i18n-aria-label="shared.language" aria-label="Language"><svg class="lang-ic" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.3" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M1.9 8h12.2M8 1.7c1.8 1.9 2.6 4 2.6 6.3S9.8 12.4 8 14.3M8 1.7C6.2 3.6 5.4 5.7 5.4 8s.8 4.4 2.6 6.3" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span class="lang-cur">English</span><svg class="lang-chev" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.8 5 6.8 8 3.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <label class="fp-lang-native"><span data-i18n="shared.language">Language</span><select data-language-select tabindex="-1" aria-hidden="true"><option value="ko">한국어</option><option value="en">English</option><option value="de">Deutsch</option><option value="es">Español</option><option value="fr">Français</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option></select></label>
+      <a class="btn nav-ask" href="https://github.com/Facta-Leopard/ForgePlay/issues" target="_blank" rel="noopener noreferrer" data-i18n="glass.navFeedback">Feedback</a>
+      <div class="keyring"><button class="kr-tap" type="button" data-i18n-aria-label="glass.keyringSwing" aria-label="Swing Fopl's keyring"><span class="kr-string" aria-hidden="true"></span><img src="site-assets/glass/img/keyring.webp" width="144" height="162" alt=""></button></div>
     </nav>
-  </header>
+    <div class="lang-menu" id="fp-lang-menu" role="listbox" data-i18n-aria-label="shared.language" aria-label="Language" data-open="false">
+    <button class="lang-opt" type="button" role="option" data-lang="ko" lang="ko" aria-selected="false"><span>한국어</span><svg class="lang-check" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.4 5.6 10.4 11.5 3.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="lang-opt" type="button" role="option" data-lang="en" lang="en" aria-selected="false"><span>English</span><svg class="lang-check" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.4 5.6 10.4 11.5 3.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="lang-opt" type="button" role="option" data-lang="de" lang="de" aria-selected="false"><span>Deutsch</span><svg class="lang-check" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.4 5.6 10.4 11.5 3.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="lang-opt" type="button" role="option" data-lang="es" lang="es" aria-selected="false"><span>Español</span><svg class="lang-check" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.4 5.6 10.4 11.5 3.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="lang-opt" type="button" role="option" data-lang="fr" lang="fr" aria-selected="false"><span>Français</span><svg class="lang-check" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.4 5.6 10.4 11.5 3.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="lang-opt" type="button" role="option" data-lang="ja" lang="ja" aria-selected="false"><span>日本語</span><svg class="lang-check" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.4 5.6 10.4 11.5 3.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="lang-opt" type="button" role="option" data-lang="zh-Hans" lang="zh-Hans" aria-selected="false"><span>简体中文</span><svg class="lang-check" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.4 5.6 10.4 11.5 3.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="lang-opt" type="button" role="option" data-lang="zh-Hant" lang="zh-Hant" aria-selected="false"><span>繁體中文</span><svg class="lang-check" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.4 5.6 10.4 11.5 3.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+  </div>
 
-  <main id="main">
-    <!-- Old shared links remain valid; firsts.js forwards them to the new page. -->
-    <span id="game-mode" hidden></span><span id="difference" hidden></span>
-<aside class="fp-news-preview arcade-newsboard fp-wrap" data-latest-announcement aria-labelledby="fp-news-title">
-        <div class="fp-news-meta"><span class="fp-eyebrow" data-i18n="home.latestLabel">LATEST</span><span data-announcement-date></span></div>
-        <h2 id="fp-news-title" data-announcement-title data-i18n="shared.navUpdates">Updates</h2>
-        <p class="fp-news-summary" data-announcement-summary data-i18n="updates.lead">Release notes, important notices, and development news.</p>
-        <div class="fp-news-links"><a class="fp-text-link" href="updates.html" data-announcement-link data-i18n="updates.openLink">Open update ↗</a><a class="fp-text-link" href="updates.html" data-locale-link data-i18n="home.latestAll">All updates ↗</a></div>
-      </aside>
-    <section class="arcade-cabinet fp-wrap" id="arcade-start" aria-labelledby="hero-title">
-      <div class="arcade-marquee" aria-hidden="true"><span class="arcade-marquee-brand">FORGEPLAY</span><span class="arcade-marquee-spec">WINDOWS GAMES / APPLE SILICON</span><span class="arcade-marquee-mark">✦</span></div>
-      <div class="arcade-cabinet-body">
-        <div class="arcade-intro"><div class="fp-hero-heading">
-      <p class="fp-first-flag"><span class="fp-live-dot" aria-hidden="true"></span><strong data-i18n="firsts.badge">THREE WORLD FIRSTS*</strong><span><span data-i18n="refresh.featureTab1">Game Mode</span> <span aria-hidden="true">/</span> <span data-i18n="firsts.title">DLSS5 Emulation</span> <span aria-hidden="true">/</span> AI Coordinator</span></p>
-      <h1 id="hero-title"><span data-i18n="home.heroLine1">Run Windows games</span><span data-i18n="home.heroLine2">on your Mac.</span></h1>
+<main id="main">
+
+<section class="hero" id="game-mode">
+  <div class="wrap center">
+    <div class="notice-slot" data-latest-announcement>
+      <a class="notice" href="updates.html" data-locale-link data-announcement-link><span class="notice-tag" data-announcement-type></span><span class="notice-txt" data-announcement-title></span><span class="notice-date" data-announcement-date></span><span class="notice-go" aria-hidden="true">›</span></a>
+    </div>
+    <h1 class="h-hero" data-i18n="glass.heroTitle">Windows games, on your Mac.</h1>
+    <p class="hero-sub" data-i18n="glass.heroSub">Run Windows games on an Apple Silicon Mac in macOS Game Mode.</p>
+    <div class="hero-cta">
+      <a class="btn btn-l" href="https://github.com/Facta-Leopard/ForgePlay/releases/download/v2.5.0/ForgePlay-2.5.0-13.dmg" data-current-release-download data-i18n="glass.download">Download</a>
+      <a class="gbtn" href="compatibility.html" data-locale-link data-i18n="glass.checkCompat">Check compatibility</a>
+      <a class="gbtn" href="https://github.com/Facta-Leopard/ForgePlay" target="_blank" rel="noopener noreferrer" data-i18n="glass.sourceCode">Source code</a>
+    </div>
+    <p class="hero-meta"><span data-i18n="glass.versionLabel">Version</span> <span data-current-release-version>2.5.0</span> · <span data-i18n="glass.heroMeta">macOS 27 or later · DMG notarized by Apple</span> · <a class="lnk" href="https://github.com/Facta-Leopard/ForgePlay/releases/tag/v2.5.0" target="_blank" rel="noopener noreferrer" data-current-release-link data-i18n="glass.releaseNotes">Release notes</a></p>
+
+    <div class="island" id="island" role="group" data-i18n-aria-label="glass.islandLabel" aria-label="Try the ForgePlay app">
+      <span class="i-grab" aria-hidden="true"></span>
+      <div class="i-head">
+        <span class="i-lights" aria-hidden="true"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i></span>
+        <strong class="i-title" id="i-title">ForgePlay</strong>
+        <span class="i-tools">
+          <button type="button" class="i-tool" id="i-fold" aria-label="Fold" aria-expanded="true"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 7l4-4 4 4M3 11.5l4-4 4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <a class="i-tool" href="site-assets/guide.html#app" data-guide="app" data-i18n-aria-label="glass.expandFull" aria-label="Open the full window"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 5.5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="i-tool" href="site-assets/guide.html#app" data-guide="app" data-i18n-aria-label="glass.keyringOptions" aria-label="Fopl keyring options">···</a>
+          <button type="button" class="i-tool" id="i-home" data-i18n-aria-label="glass.backToLauncher" aria-label="Back to the launcher"><img class="i-icon logo-l" src="site-assets/glass/img/logo-light.webp" alt=""><img class="i-icon logo-d" src="site-assets/glass/img/logo-dark.webp" alt=""></button>
+        </span>
       </div>
-<div class="fp-hero-details">
-      <p class="fp-hero-lead fp-first-lead" data-i18n="firsts.lead">Windows games on Mac, with macOS Game Mode, DLSS5 Emulation, and Fopl’s scene-based text and voice guidance.</p>
-
-      <div class="fp-actions">
-        <a class="fp-button fp-primary" href="https://github.com/Facta-Leopard/ForgePlay/releases/latest" data-current-release-download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span data-current-release-download-label data-i18n="home.releaseButton">Download Apple-notarized DMG</span></a>
-        <a class="fp-button fp-secondary" href="#library"><span data-i18n="refresh.explore">Check game compatibility</span><span aria-hidden="true">→</span></a>
-      </div>
-      <p class="fp-requirements" data-i18n="refresh.requirements">Apple Silicon · macOS 27 or later · Rosetta required</p>
-      <a class="guide-home-link" href="site-assets/guide.html" data-locale-link><span data-guide-text="teaserLink">Read the guide</span> ↗</a>
-
-      </div></div>
-        <div class="arcade-scene-bay">
-          <div class="arcade-scene-title"><span data-retro-text="stage">The forge</span><span class="arcade-status-lamp"></span></div>
-          <div class="fp-stage"><figure class="fp-panorama">
-        <img src="site-assets/arcade/launcher/forge-banner.png" alt="" width="2172" height="724" fetchpriority="high">
-        <div class="fp-panorama-shade"></div>
-        <figcaption><span class="fp-stage-caption" data-i18n="refresh.artCaption">Windows games on Mac.</span><span class="fp-stage-route" aria-hidden="true">DIRECTX <i>→</i> METAL <i>→</i> macOS</span></figcaption>
-        <span class="fp-art-brand" aria-hidden="true">ForgePlay<span> SILICON</span></span>
-      </figure></div>
-          <div class="arcade-scene-controls"><button type="button" class="arcade-light-switch" aria-pressed="true" data-retro-text="light">Lights</button></div>
+      <div class="i-body" id="i-body" data-on="true">
+        <div class="i-ticker" id="i-ticker" data-paused="false">
+          <div class="i-track"><span class="i-belt"><span><span data-i18n="glass.tickerThanks">Thanks to everyone who keeps cheering us on! Sponsors:</span> spelllechuck-commits · 9lapislazuli · 아기황제펭귄 · donda-craft · 츄르따개 · WCD</span><span aria-hidden="true"><span data-i18n="glass.tickerThanks">Thanks to everyone who keeps cheering us on! Sponsors:</span> spelllechuck-commits · 9lapislazuli · 아기황제펭귄 · donda-craft · 츄르따개 · WCD</span></span></div>
+          <button type="button" class="i-tool" id="i-pause" data-i18n-aria-label="glass.pauseTicker" aria-label="Pause the moving sponsor note" aria-pressed="false"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path id="i-pause-ic" d="M2.5 1.5h2.5v9H2.5zM7 1.5h2.5v9H7z" fill="currentColor"/></svg></button>
+        </div>
+        <div class="i-grid" id="i-grid" data-on="true"></div>
+        <div id="i-mac" data-on="false">
+          <nav class="i-nav" id="i-nav" data-i18n-aria-label="glass.macScreens" aria-label="Mac app screens"></nav>
+          <div class="i-row">
+            <div class="i-row-text"><strong id="p-title">Launch Steam</strong><p id="p-desc"></p></div>
+            <a class="i-act" id="p-launch" data-on="true" aria-disabled="false" href="site-assets/guide.html#app"><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z" fill="currentColor"/></svg><span id="p-launch-t">Launch Steam</span></a>
+            <a class="i-act" href="site-assets/guide.html#app" data-guide="app" data-i18n="glass.viewSettings">View settings</a>
+            <a class="i-act" href="site-assets/guide.html#app" data-guide="app" data-i18n="glass.forceQuitWine">Force quit Wine</a>
+          </div>
         </div>
       </div>
-      <div class="fp-first-links arcade-firsts">
-        <a href="site-assets/dlss5.html" data-locale-link><span aria-hidden="true">✦</span><span><b data-i18n="firsts.homeLink">World-first claims: evidence ↗</b><span><span data-i18n="home.worldFirstRouteGameMode">macOS GAME MODE</span> · <span data-i18n="firsts.title">DLSS5 Emulation</span> · AI Coordinator</span></span></a>
-        <p class="fp-first-scope" data-i18n="coordinatorFirst.homeClaim">For AI Coordinator, the claim is limited to Windows games on Mac combining continued GPU rendering, CPU/Neural Engine-configured OWLv2, 2D region highlights and same-frame Apple on-device explanations/dialogue, without external AI inference APIs. It is the developer’s claim from the 2 October 2026 review and key-source recheck on 4 October.</p>
+      <div class="i-sheet" id="i-sheet" data-on="false" role="dialog" aria-label="">
+        <div class="i-sheet-card"><strong id="i-sheet-t"></strong><p data-i18n="glass.inDevelopment">This is still in development.</p><button type="button" class="i-act primary" id="i-sheet-ok" data-i18n="glass.ok">OK</button></div>
       </div>
-    </section>
-    <section class="arcade-release-shelf fp-wrap">
-      <div class="arcade-shelf-title"><h2 data-retro-text="shelf">Release posters</h2><p data-retro-text="shelfNote">Select a poster to see it full size.</p></div>
-      <div class="fp-poster-strip" role="group" aria-label="Version posters" data-i18n-aria-label="posters.title">
-        <span class="visually-hidden" data-i18n="posters.hint">Select a poster to view it full size.</span>
-        <button class="fp-poster-card" type="button" data-poster-version="1.0" aria-label="View ForgePlay 1.0 poster" aria-haspopup="dialog" aria-controls="fp-poster-dialog">
-          <span class="fp-poster-frame"><img src="site-assets/version-posters/forgeplay-1.0.png" width="1024" height="1536" alt="ForgePlay 1.0 poster" decoding="async"></span>
-          <span class="fp-poster-version">1.0<span aria-hidden="true">↗</span></span>
-        </button>
-        <button class="fp-poster-card" type="button" data-poster-version="1.1" aria-label="View ForgePlay 1.1 poster" aria-haspopup="dialog" aria-controls="fp-poster-dialog">
-          <span class="fp-poster-frame"><img src="site-assets/version-posters/forgeplay-1.1.png" width="1003" height="1568" alt="ForgePlay 1.1 poster" decoding="async"></span>
-          <span class="fp-poster-version">1.1<span aria-hidden="true">↗</span></span>
-        </button>
-        <button class="fp-poster-card" type="button" data-poster-version="1.2" aria-label="View ForgePlay 1.2 poster" aria-haspopup="dialog" aria-controls="fp-poster-dialog">
-          <span class="fp-poster-frame"><img src="site-assets/version-posters/forgeplay-1.2.png" width="1122" height="1402" alt="ForgePlay 1.2 poster" decoding="async"></span>
-          <span class="fp-poster-version">1.2<span aria-hidden="true">↗</span></span>
-        </button>
-        <button class="fp-poster-card" type="button" data-poster-version="1.3" aria-label="View ForgePlay 1.3 poster" aria-haspopup="dialog" aria-controls="fp-poster-dialog">
-          <span class="fp-poster-frame"><img src="site-assets/version-posters/forgeplay-1.3.jpg" width="853" height="1280" alt="ForgePlay 1.3 poster" decoding="async"></span>
-          <span class="fp-poster-version">1.3<span aria-hidden="true">↗</span></span>
-        </button>
-        <button class="fp-poster-card" type="button" data-poster-version="2.0.0" aria-label="View ForgePlay 2.0.0 poster" aria-haspopup="dialog" aria-controls="fp-poster-dialog">
-          <span class="fp-poster-frame"><img src="site-assets/version-posters/forgeplay-2.0.0.png" width="1024" height="1536" alt="ForgePlay 2.0.0 poster" decoding="async"></span>
-          <span class="fp-poster-version">2.0.0<span aria-hidden="true">↗</span></span>
-        </button>
-        <button class="fp-poster-card" type="button" data-poster-version="2.1.0" aria-label="View ForgePlay 2.1.0 poster" aria-haspopup="dialog" aria-controls="fp-poster-dialog">
-          <span class="fp-poster-frame"><img src="site-assets/announcements/forgeplay-2-1-0-poster.png" width="1024" height="1536" alt="ForgePlay 2.1.0 poster" decoding="async"></span>
-          <span class="fp-poster-version">2.1.0<span aria-hidden="true">↗</span></span>
-        </button>
-        <button class="fp-poster-card" type="button" data-poster-version="2.2.0" aria-label="View ForgePlay 2.2.0 poster" aria-haspopup="dialog" aria-controls="fp-poster-dialog">
-          <span class="fp-poster-frame"><img src="site-assets/version-posters/forgeplay-2.2.0.jpg" width="853" height="1280" alt="ForgePlay 2.2.0 poster" decoding="async"></span>
-          <span class="fp-poster-version">2.2.0<span aria-hidden="true">↗</span></span>
-        </button>
-        <button class="fp-poster-card" type="button" data-poster-version="2.3.0" aria-label="View ForgePlay 2.3.0 poster" aria-haspopup="dialog" aria-controls="fp-poster-dialog">
-          <span class="fp-poster-frame"><img src="site-assets/version-posters/forgeplay-2.3.0.png" width="1024" height="1536" alt="ForgePlay 2.3.0 poster" loading="lazy" decoding="async"></span>
-          <span class="fp-poster-version">2.3.0<span aria-hidden="true">↗</span></span>
-        </button>
-        <button class="fp-poster-card" type="button" data-poster-version="2.4.0" aria-label="View ForgePlay 2.4.0 poster" aria-haspopup="dialog" aria-controls="fp-poster-dialog">
-          <span class="fp-poster-frame"><img src="site-assets/announcements/forgeplay-2-4-0-poster.jpg" width="853" height="1280" alt="ForgePlay 2.4.0 poster — Make It Yours" loading="lazy" decoding="async"></span>
-          <span class="fp-poster-version">2.4.0<span aria-hidden="true">↗</span></span>
-        </button>
-        <button class="fp-poster-card" type="button" data-poster-version="2.5.0" aria-label="View ForgePlay 2.5.0 poster" aria-haspopup="dialog" aria-controls="fp-poster-dialog">
-          <span class="fp-poster-frame"><img src="site-assets/version-posters/forgeplay-2.5.0.png" width="1024" height="1536" alt="ForgePlay 2.5.0 poster — Lower Ping. Stay Ahead." loading="lazy" decoding="async"></span>
-          <span class="fp-poster-version">2.5.0<span aria-hidden="true">↗</span></span>
-        </button>
-        <button class="fp-poster-card" type="button" data-poster-version="VR" aria-label="View ForgePlay VR poster" aria-haspopup="dialog" aria-controls="fp-poster-dialog">
-          <span class="fp-poster-frame"><img src="site-assets/version-posters/forgeplay-vr-preview.jpg" width="853" height="1280" alt="ForgePlay VR poster" loading="lazy" decoding="async"></span>
-          <span class="fp-poster-version">VR<span aria-hidden="true">↗</span></span>
-        </button>
-        <button class="fp-poster-card" type="button" data-poster-version="Next Update" data-poster-preview aria-label="View ForgePlay preview poster" aria-haspopup="dialog" aria-controls="fp-poster-dialog">
-          <span class="fp-poster-frame"><img src="site-assets/version-posters/forgeplay-graphics-independence-preview-20261101.png" width="1024" height="1536" alt="ForgePlay preview poster — Graphics Independence" loading="lazy" decoding="async"></span>
-          <span class="fp-poster-version" data-i18n="posters.preview">Preview</span>
-        </button>
-        <button class="fp-poster-card" type="button" data-poster-version="VM" data-poster-preview aria-label="View ForgePlay VM preview poster" aria-haspopup="dialog" aria-controls="fp-poster-dialog">
-          <span class="fp-poster-frame"><img src="site-assets/version-posters/forgeplay-vm-preview.jpg" width="853" height="1280" alt="ForgePlay VM preview poster" decoding="async"></span>
-          <span class="fp-poster-version" data-i18n="posters.preview">Preview</span>
-        </button>
-      </div>
-      <div class="fp-proofbar">
-        <div><span class="fp-live-dot"></span><strong data-current-release-status-summary data-i18n="home.statusRelease">Current release available</strong></div>
-        <a href="https://github.com/Facta-Leopard/ForgePlay/tree/main" target="_blank" rel="noopener noreferrer"><span data-i18n="shared.navSource">Source</span><span aria-hidden="true"> ↗</span></a>
-        <a href="license.html" data-locale-link><span>GPLv3</span><span aria-hidden="true"> ↗</span></a>
-      </div>
-    </section>
-    <div class="fp-community-hero arcade-support-row fp-wrap">
-        <p data-i18n="community.hero">Support independent development and source disclosure with a GitHub Star or sponsorship.</p>
-        <div class="fp-community-actions">
-          <a href="https://github.com/Facta-Leopard/ForgePlay" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">☆</span><span data-i18n="community.star">Star on GitHub</span></a>
-          <a class="fp-community-sponsor" href="https://github.com/sponsors/facta-leopard" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">♡</span><span data-i18n="community.sponsor">Sponsor development</span></a>
-        </div>
-      </div>
-    <nav class="arcade-shortcuts fp-wrap" aria-label="Explore sections" data-retro-aria="jump">
-      <a href="#guide"><span class="arcade-shortcut-number">01</span><strong data-retro-text="guide">User guide</strong><span class="arcade-shortcut-mark" aria-hidden="true">✚</span></a>
-      <a href="#library"><span class="arcade-shortcut-number">02</span><strong data-retro-text="games">Compatibility</strong><span class="arcade-shortcut-mark" aria-hidden="true">▦</span></a>
-      <a href="site-assets/dlss5.html" data-locale-link><span class="arcade-shortcut-number">03</span><strong data-i18n="shared.navFirsts">World firsts</strong><span class="arcade-shortcut-mark" aria-hidden="true">✦</span></a>
-      <a href="#purpose"><span class="arcade-shortcut-number">04</span><strong data-retro-text="why">Why ForgePlay</strong><span class="arcade-shortcut-mark" aria-hidden="true">↗</span></a>
-    </nav>
-
-
-
-    <section class="guide-teaser fp-wrap" id="guide" aria-labelledby="guide-teaser-title">
-      <div><p class="fp-eyebrow" data-guide-text="eyebrow">FORGEPLAY USER GUIDE</p><h2 id="guide-teaser-title" data-guide-text="teaserTitle">Get started with ForgePlay</h2><p data-guide-text="teaserBody">Learn how to open the Mac app from the launcher and adjust game settings. Try the controls in your browser without installing ForgePlay.</p><a class="fp-text-link" href="site-assets/guide.html" data-locale-link><span data-guide-text="teaserLink">Read the guide</span> ↗</a></div>
-      <a href="site-assets/guide.html" data-locale-link data-guide-image-link aria-label="ForgePlay interactive guide"><img src="site-assets/arcade/launcher/forge-banner.png" width="2172" height="724" data-guide-teaser-image alt="The ForgePlay rabbit trying app controls on a computer" loading="lazy"></a>
-    </section>
-
-    <section class="fp-library fp-wrap fp-section" id="library" aria-labelledby="compatibility-teaser-title">
-      <header class="fp-section-head">
-        <div><p class="fp-eyebrow" data-i18n="refresh.libraryLabel">GAME COMPATIBILITY</p><h2 id="compatibility-teaser-title" data-i18n="refresh.libraryTitle">Find out which games you can play.</h2><p class="fp-section-lead" data-i18n="refresh.libraryLead">Check which games are playable and what issues have been reported. Each report includes the tested ForgePlay version and Mac specifications when available.</p></div>
-        <div class="fp-count"><strong data-compatibility-count aria-live="polite">—</strong><span data-i18n="refresh.playable">Playable</span></div>
-      </header>
-      <div class="fp-library-toolbar">
-        <label class="fp-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg><input type="search" data-home-search data-i18n-placeholder="refresh.search" data-i18n-aria-label="refresh.search" placeholder="Search by game name" aria-label="Search by game name"></label>
-        <label class="fp-platform-control"><span data-i18n="compat.platformLabel">Launch platform</span>
-          <select data-compatibility-platform>
-            <option value="all" data-i18n="compat.platformAll">All platforms</option>
-            <option value="steam">Steam</option>
-            <option value="battlenet">Battle.net</option>
-            <option value="epic">Epic Games</option>
-            <option value="stove">STOVE</option>
-            <option value="exe" data-i18n="compat.platformEXE">Direct EXE</option>
-            <option value="vr">VR</option>
-            <option value="unknown" data-i18n="compat.platformUnknown">Unknown platform</option>
-          </select>
-        </label>
-        <div class="fp-filters" role="group" data-i18n-aria-label="shared.navCompatibility" aria-label="Compatibility">
-          <button type="button" data-home-filter="all" aria-pressed="true" data-i18n="refresh.all">All</button>
-          <button type="button" data-home-filter="playable" aria-pressed="false" data-i18n="refresh.playable">Playable</button>
-          <button type="button" data-home-filter="blocked" aria-pressed="false" data-i18n="refresh.blocked">Not playable</button>
-        </div>
-      </div>
-      <div class="fp-library-report">
-        <a class="fp-button fp-secondary" href="https://github.com/facta-leopard/ForgePlay/issues/new?template=compatibility-report.yml" target="_blank" rel="noopener noreferrer" data-i18n="compat.reportButton">Open a compatibility report on GitHub ↗</a>
-      </div>
-      <p class="fp-catalog-scope" data-website-reports-scope data-i18n="compat.webReportsScope">Some reports appear on the website first and are not yet included in the app’s compatibility database.</p>
-      <p class="fp-platform-scope" data-i18n="compat.platformScope">Compatibility can differ between launch platforms, even for the same game.</p>
-      <div class="fp-game-grid" data-home-games aria-busy="true"><p data-i18n="refresh.loading">Loading game compatibility…</p></div>
-      <div class="fp-library-footer"><span data-home-result-count role="status"></span><button type="button" class="fp-text-button" data-home-more hidden data-i18n="refresh.more">Show more games</button><a class="fp-text-link" href="compatibility.html" data-locale-link><span data-i18n="home.compatibilityButton">Explore compatibility</span> <span aria-hidden="true">↗</span></a></div>
-    </section>
-
-
-    <section class="fp-community fp-wrap" id="support-project" aria-labelledby="fp-community-title">
-      <div>
-        <p class="fp-eyebrow" data-i18n="community.label">WHY SUPPORT FORGEPLAY</p>
-        <h2 id="fp-community-title" data-i18n="community.title">Support independent development and open source.</h2>
-        <p class="fp-community-copy" data-i18n="community.body">ForgePlay goes beyond criticizing CodeWeavers for stagnation and opaque source disclosure. Through independently developed technology and published source code, it aims to show that better implementations are possible and to drive change through competition. Help others discover the project with a GitHub Star, or sponsor its independent development.</p>
-      </div>
-      <div class="fp-community-actions">
-        <a href="https://github.com/Facta-Leopard/ForgePlay" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">☆</span><span data-i18n="community.star">Star on GitHub</span></a>
-        <a class="fp-community-sponsor" href="https://github.com/sponsors/facta-leopard" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">♡</span><span data-i18n="community.sponsor">Sponsor development</span></a>
-      </div>
-    </section>
-
-    <section id="other-apps" class="fp-apps fp-wrap fp-section" aria-labelledby="developer-apps-title">
-      <header class="fp-section-head"><div><p class="fp-eyebrow" data-i18n="refresh.otherAppsLabel">OTHER PROJECTS</p><h2 id="developer-apps-title" data-i18n="refresh.otherApps">More apps and games by the same developer</h2></div><p data-i18n="developerApps.lead">Explore released apps and projects in development.</p></header>
-      <div class="fp-app-controls">
-        <div class="fp-segments" role="tablist" data-i18n-aria-label="developerApps.viewLabel" aria-label="Developer app view"><button type="button" role="tab" aria-selected="true" aria-controls="developer-app-grid" data-developer-view="catalog" data-i18n="developerApps.catalog">App Catalog</button><button type="button" role="tab" aria-selected="false" aria-controls="developer-app-grid" data-developer-view="development" data-i18n="developerApps.inDevelopment">In Development</button></div>
-        <div class="fp-segments fp-platforms" role="tablist" data-i18n-aria-label="developerApps.platformLabel" aria-label="App platform"><button type="button" role="tab" aria-selected="true" aria-controls="developer-app-grid" data-developer-platform="mac">Mac</button><button type="button" role="tab" aria-selected="false" aria-controls="developer-app-grid" data-developer-platform="ipad">iPad</button><button type="button" role="tab" aria-selected="false" aria-controls="developer-app-grid" data-developer-platform="iphone">iPhone</button><button type="button" role="tab" aria-selected="false" aria-controls="developer-app-grid" data-developer-platform="vision">Vision Pro</button></div>
-        <span class="fp-muted" data-developer-app-count></span>
-      </div>
-      <div id="developer-app-grid" class="developer-app-grid" role="tabpanel" data-developer-app-grid aria-live="polite" aria-busy="true"><p data-i18n="developerApps.loading">Loading the app catalog…</p></div>
-      <p data-developer-app-error hidden></p>
-    </section>
-
-    <section class="fp-download" id="release" aria-labelledby="fp-download-title">
-      <div class="fp-wrap fp-download-grid">
-        <div><p class="fp-eyebrow" data-current-release-label data-i18n="home.releaseLabel">CURRENT STABLE RELEASE</p><h2 id="fp-download-title" data-i18n="refresh.downloadTitle">Download ForgePlay</h2><p data-i18n="refresh.downloadLead">Download the latest stable release to run Windows games on your Mac.</p><div class="fp-actions"><a class="fp-button fp-primary" href="https://github.com/Facta-Leopard/ForgePlay/releases/latest" data-release-download data-current-release-download data-current-release-download-label data-i18n="home.releaseButton">Download Apple-notarized DMG</a><a class="fp-text-link" href="https://github.com/Facta-Leopard/ForgePlay/releases/latest" data-current-release-link target="_blank" rel="noopener noreferrer" data-i18n="home.releaseNotesButton">Release notes &amp; verification ↗</a></div><p class="fp-release-status"><i class="fp-live-dot"></i><span data-current-release-status data-i18n="home.releaseStatus">AVAILABLE NOW</span></p></div>
-        <aside class="fp-trust"><img src="site-assets/forgeplay-icon.png" width="64" height="64" alt=""><p class="release-evidence-copy" data-i18n="home.releaseBody">Download the Apple-notarized DMG. Source code, checksums, and signing and notarization records for the same release are available on GitHub.</p><a class="fp-text-link" href="license.html" data-locale-link data-i18n="home.licensePageLink">Read the license guide</a></aside>
-      </div>
-    </section>
-    <section class="fp-purpose fp-wrap" id="purpose" aria-labelledby="fp-purpose-title">
-      <div class="fp-purpose-art"><img src="site-assets/arcade/launcher/gate-portrait.png" width="836" height="1881" alt="" loading="lazy"><span aria-hidden="true">ForgePlay<br><small data-i18n="home.sponsorMark">OPEN</small></span></div>
-      <div class="fp-purpose-copy"><p class="fp-eyebrow" data-i18n="refresh.purposeLabel">WHY FORGEPLAY WAS CREATED</p><h2 id="fp-purpose-title" data-i18n="refresh.purposeTitle">Open source belongs to no one exclusively.</h2><p data-i18n="refresh.purposeBody">ForgePlay was created to confront CodeWeavers’ complacency and de facto privatization of open-source Wine in the public interest. CodeWeavers builds its business on the community’s work, yet keeps some improvements and compatibility knowledge as advantages exclusive to its own products and does not clearly explain its authorization for commercial distribution. It nevertheless touts its contributions to Wine, but that credit is no absolution for these problems.
-
-Moreover, why has a company with years of experience and resources not made improvements that an individual developer can conceive and implement? With so much room for progress, has it not simply grown complacent in the absence of real competition? That is why ForgePlay does not stop at criticism. By implementing improvements they have not made, it demonstrates that an individual developer can build technology and features better than what already exists.
-
-And to keep those results from being fenced off yet again, ForgePlay publishes all the source code it develops or modifies. For changes not incorporated upstream, it also provides the reasons, complete patch sets, and build materials. It does not hide critical exceptions behind claims that ‘most of the source is public’; anyone can examine, modify, and build on the work.
-
-Creating competition through better implementations and public results, so that existing products can no longer coast on their current position—that is why ForgePlay is developed and made public.</p><blockquote data-i18n="home.whyQuote">“If progress stalled because no one could challenge it, we’ll build the challenger ourselves!”</blockquote><a class="fp-text-link" href="why.html" data-locale-link data-i18n="refresh.purposeLink">Read the developer’s statement and supporting evidence</a></div>
-    </section>
-
-  </main>
-  <dialog class="fp-poster-dialog" id="fp-poster-dialog" aria-labelledby="fp-poster-dialog-title">
-    <div class="fp-poster-toolbar">
-      <div><h2 id="fp-poster-dialog-title">ForgePlay 1.0</h2><span data-poster-development hidden data-i18n="posters.preview">Preview</span></div>
-      <button type="button" class="fp-poster-control" data-poster-close autofocus data-i18n-aria-label="refresh.close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
     </div>
-    <div class="fp-poster-stage"><img data-poster-full src="site-assets/version-posters/forgeplay-1.0.png" width="1024" height="1536" alt="ForgePlay 1.0 poster" decoding="async"></div>
-    <div class="fp-poster-controls">
-      <button type="button" class="fp-poster-control" data-poster-previous data-i18n-aria-label="posters.previous" aria-label="Previous poster"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
-      <span class="fp-poster-position" data-poster-position role="status">1 / 8</span>
-      <button type="button" class="fp-poster-control" data-poster-next data-i18n-aria-label="posters.next" aria-label="Next poster"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+    <p class="note" style="margin:12px 0 0" data-i18n="glass.colorNote">You can change the app’s colors however you like.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <h2 class="h-l center" data-i18n="glass.gamesTitle">Games confirmed to run.</h2>
+    <p class="sec-sub" data-i18n="glass.gamesSub">Based on user reports and our own tests, most recent first.</p>
+    <div class="gcard games" id="games"></div>
+    <p class="sec-more"><a class="lnk" href="compatibility.html" data-locale-link id="games-more">Check compatibility for every game ›</a></p>
+  </div>
+</section>
+
+<section class="sec sec-apps" id="apps">
+  <div class="wrap">
+    <h2 class="h-l center" data-i18n="glass.appsTitle">Apps by the same maker.</h2>
+    <p class="sec-sub" data-i18n="glass.appsSub">Point at or tap an icon to see what it does and where to get it.</p>
+    <div class="apps" id="apps-groups"></div>
+    <div class="apps-dev gcard">
+      <h3 class="app-plat" data-i18n="developerApps.inDevelopment">In development</h3>
+      <div class="app-grid" id="apps-dev"></div>
     </div>
-  </dialog>
-  <footer class="fp-footer fp-wrap">
-    <div class="fp-footer-top">
-      <a class="fp-brand" href="index.html" data-locale-link><img src="site-assets/forgeplay-icon.png?v=20260821-dark-1" width="30" height="30" alt=""><span>ForgePlay</span></a>
-      <div class="fp-footer-links"><a href="compatibility.html" data-locale-link data-i18n="shared.navCompatibility">Compatibility</a><a href="updates.html" data-locale-link data-i18n="shared.navUpdates">Updates</a><a href="why.html" data-locale-link data-i18n="shared.navWhy">Why</a><a href="license.html" data-locale-link data-i18n="shared.navLicense">License</a><a href="privacy.html" data-locale-link data-i18n="shared.navPrivacy">Privacy</a><a href="support.html" data-locale-link data-i18n="shared.navSupport">Support</a><a href="https://github.com/Facta-Leopard/ForgePlay/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="shared.navRelease">Release</a><a href="https://github.com/Facta-Leopard/ForgePlay/tree/main" target="_blank" rel="noopener noreferrer" data-i18n="shared.navSource">Source</a></div>
+    <p class="sec-more"><a class="lnk" href="site-assets/apps.html" data-locale-link data-i18n="glass.appsMore">See every app with descriptions ›</a></p>
+  </div>
+</section>
+
+<section class="sec sec-strip">
+  <h2 class="visually-hidden" data-i18n="posters.title">Posters by version</h2>
+  <div class="strip gcard" id="strip" data-i18n-aria-label="posters.title" aria-label="Posters by version"></div>
+</section>
+
+</main>
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-links"><a href="compatibility.html" data-locale-link data-i18n="shared.navCompatibility">Compatibility</a><a href="updates.html" data-locale-link data-i18n="shared.navUpdates">Updates</a><a href="why.html" data-locale-link data-i18n="shared.navWhy">Why</a><a href="site-assets/apps.html" data-locale-link data-i18n="glass.navApps">Apps</a><a href="license.html" data-locale-link data-i18n="shared.navLicense">License</a><a href="privacy.html" data-locale-link data-i18n="shared.navPrivacy">Privacy</a><a href="support.html" data-locale-link data-i18n="shared.navSupport">Support</a><a href="site-assets/supporters.html" data-locale-link data-i18n="glass.navSupporters">Supporters</a><a href="https://github.com/Facta-Leopard/ForgePlay/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="shared.navRelease">Release</a><a href="https://github.com/Facta-Leopard/ForgePlay/tree/main" target="_blank" rel="noopener noreferrer" data-i18n="shared.navSource">Source</a></div>
+      <p data-i18n="shared.footerTagline">Windows games on your Mac.</p>
+      <p data-i18n="shared.footerNote">Apple, macOS, Game Mode, Steam, Windows, Wine, and renderer names belong to their respective owners. ForgePlay is not affiliated with them.</p>
     </div>
-    <p data-i18n="shared.footerNote">Apple, macOS, Game Mode, Steam, Windows, Wine, and renderer names belong to their respective owners. ForgePlay is not affiliated with them.</p>
   </footer>
 </body>
 </html>
