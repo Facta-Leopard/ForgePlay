@@ -464,3 +464,5 @@ html.locale-pending body{visibility:hidden}
 /* Older pages: soften the pixel-style jump cards */
 .fp-firsts-jump a{border-radius:14px;box-shadow:none}
 .fp-firsts-jump a:hover{border-color:color-mix(in srgb,var(--accent) 45%,transparent)}
+/* Japanese: break lines at phrase boundaries */
+:lang(ja) :is(h1,h2,h3,.lead){word-break:auto-phrase}
