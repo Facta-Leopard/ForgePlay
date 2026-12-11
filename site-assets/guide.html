@@ -5,7 +5,8 @@
   <base href="../">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <script src="site-assets/site-theme.js?v=20261002-1"></script>
-  <meta name="theme-color" content="#0e1013">
+  <meta name="theme-color" content="#fefeff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141618" media="(prefers-color-scheme: dark)">
   <title>ForgePlay — Interactive guide</title>
   <meta name="description" content="Explore ForgePlay 2.5.0 (build 13): customize colors and Fopl, and try Lupain, diagnostics, game profiles, graphics, AI Coordinator and VR controls.">
   <meta property="og:type" content="website">
@@ -40,9 +41,6 @@
   <link rel="stylesheet" href="site-assets/video-card.css?v=20261013-1">
   <script src="site-assets/video-card.js?v=20261013-1" defer></script>
   <script src="site.js?v=20261101-release250" defer></script>
-  <script src="site-assets/site-shell.js?v=20261001-fopl1" defer></script>
-  <link rel="stylesheet" href="site-assets/supporters-nav.css?v=20260928-1">
-  <script src="site-assets/supporters-nav.js?v=20260928-1" defer></script>
   <script src="site-assets/current-release.js?v=20260905-7" defer></script>
   <script src="site-assets/website-compatibility.js?v=20261019-game-groups" defer></script>
   <script src="site-assets/guide.js?v=20261002-light1" defer></script>
@@ -54,35 +52,43 @@
   <script src="site-assets/guide-keyboard.js?v=20261018-230" defer></script>
   <script src="site-assets/guide-release240.js?v=20261101-250" defer></script>
   <script src="site-assets/guide-v2.js?v=20261101-250" defer></script>
-  <link rel="stylesheet" href="site-assets/forge-motion.css?v=20260923-copy1">
-  <link rel="stylesheet" href="site-assets/arcade/art.css?v=20260928-2">
-  <link rel="stylesheet" href="site-assets/arcade/arcade.css?v=20260928-firsts2">
-  <script src="site-assets/arcade/art.js?v=20261002-light1" defer></script>
-  <script src="site-assets/arcade/arcade.js?v=20260928-firsts2" defer></script>
   <link rel="stylesheet" href="site-assets/compatibility-platforms.css?v=20260929-1">
-  <link rel="stylesheet" href="site-assets/site-theme.css?v=20261002-1">
+  <link rel="stylesheet" href="site-assets/glass/glass.css?v=20261212-glass1">
+  <script src="site-assets/glass/glass-shell.js?v=20261212-glass1" defer></script>
 </head>
-<body class="fp-site guide-page fp-motion fp-pixel fp-retro" data-page="guide">
+<body class="fp-site guide-page" data-page="guide">
   <a class="skip-link" href="site-assets/guide.html#main" data-locale-link data-i18n="shared.skip">Skip to content</a>
-  <header class="fp-header">
-    <nav class="fp-nav fp-wrap" aria-label="Primary navigation" data-i18n-aria-label="shared.primaryNav">
-      <a class="fp-brand" href="index.html" data-locale-link><img src="site-assets/forgeplay-icon.png" width="36" height="36" alt=""><span>ForgePlay</span></a>
-      <div class="nav-links fp-links" id="fp-navigation">
-        <a href="site-assets/dlss5.html" data-locale-link data-nav-page="dlss5" data-i18n="shared.navFirsts">World firsts</a>
-        <a href="site-assets/guide.html" data-locale-link data-nav-page="guide" data-i18n="shared.navGuide" data-guide-nav>User guide</a>
-        <a href="compatibility.html" data-locale-link data-nav-page="compatibility" data-i18n="shared.navCompatibility">Compatibility</a>
-        <a href="updates.html" data-locale-link data-nav-page="updates" data-i18n="shared.navUpdates">Updates</a>
-        <a href="why.html" data-locale-link data-nav-page="why" data-i18n="shared.navWhy">Why</a>
-        <a href="license.html" data-locale-link data-nav-page="license" data-i18n="shared.navLicense">License</a>
-        <a href="site-assets/supporters.html" data-locale-link data-nav-page="supporters" data-supporter-nav>Supporters</a>
-        <a href="support.html" data-locale-link data-nav-page="support" data-i18n="shared.navSupport">Support</a>
+  <div class="navwrap">
+    <nav class="navbar" aria-label="Primary navigation" data-i18n-aria-label="shared.primaryNav">
+      <a class="brand" href="index.html" data-locale-link><img class="logo-l" src="site-assets/glass/img/logo-light.webp" width="26" height="26" alt=""><img class="logo-d" src="site-assets/glass/img/logo-dark.webp" width="26" height="26" alt=""><span>ForgePlay</span></a>
+      <div class="navlinks" id="fp-navigation">
+        <span class="nl-glass" aria-hidden="true"><i></i></span>
+        <a class="pill" href="site-assets/dlss5.html" data-locale-link data-nav-page="dlss5" data-i18n="shared.navFirsts">World firsts</a>
+        <a class="pill" href="site-assets/guide.html" data-locale-link data-nav-page="guide" data-i18n="shared.navGuide" data-guide-nav>User guide</a>
+        <a class="pill" href="compatibility.html" data-locale-link data-nav-page="compatibility" data-i18n="shared.navCompatibility">Compatibility</a>
+        <a class="pill" href="updates.html" data-locale-link data-nav-page="updates" data-i18n="shared.navUpdates">Updates</a>
+        <a class="pill" href="why.html" data-locale-link data-nav-page="why" data-i18n="shared.navWhy">Why</a>
+        <a class="pill" href="site-assets/apps.html" data-locale-link data-nav-page="apps" data-i18n="glass.navApps">Apps</a>
+        <a class="pill" href="license.html" data-locale-link data-nav-page="license" data-i18n="shared.navLicense">License</a>
+        <a class="pill" href="site-assets/supporters.html" data-locale-link data-nav-page="supporters" data-i18n="glass.navSupporters">Supporters</a>
+        <a class="pill" href="support.html" data-locale-link data-nav-page="support" data-i18n="shared.navSupport">Support</a>
       </div>
-      <div class="fp-nav-tools">
-        <label class="fp-language"><span class="visually-hidden" data-i18n="shared.language">Language</span><select data-language-select aria-label="Language"><option value="ko">한국어</option><option value="en">English</option><option value="de">Deutsch</option><option value="es">Español</option><option value="fr">Français</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option></select></label>
-        <button class="fp-menu" type="button" aria-expanded="false" aria-controls="fp-navigation" data-i18n-aria-label="refresh.menu" aria-label="Menu"><span></span><span></span></button>
-      </div>
+      <button class="pill lang-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="fp-lang-menu" data-i18n-aria-label="shared.language" aria-label="Language"><svg class="lang-ic" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.3" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M1.9 8h12.2M8 1.7c1.8 1.9 2.6 4 2.6 6.3S9.8 12.4 8 14.3M8 1.7C6.2 3.6 5.4 5.7 5.4 8s.8 4.4 2.6 6.3" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span class="lang-cur">English</span><svg class="lang-chev" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.8 5 6.8 8 3.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <label class="fp-lang-native"><span data-i18n="shared.language">Language</span><select data-language-select tabindex="-1" aria-hidden="true"><option value="ko">한국어</option><option value="en">English</option><option value="de">Deutsch</option><option value="es">Español</option><option value="fr">Français</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option></select></label>
+      <a class="btn nav-ask" href="https://github.com/Facta-Leopard/ForgePlay/issues" target="_blank" rel="noopener noreferrer" data-i18n="glass.navFeedback">Feedback</a>
+      <div class="keyring"><button class="kr-tap" type="button" data-i18n-aria-label="glass.keyringSwing" aria-label="Swing Fopl's keyring"><span class="kr-string" aria-hidden="true"></span><img src="site-assets/glass/img/keyring.webp" width="144" height="162" alt=""></button></div>
     </nav>
-  </header>
+    <div class="lang-menu" id="fp-lang-menu" role="listbox" data-i18n-aria-label="shared.language" aria-label="Language" data-open="false">
+    <button class="lang-opt" type="button" role="option" data-lang="ko" lang="ko" aria-selected="false"><span>한국어</span><svg class="lang-check" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.4 5.6 10.4 11.5 3.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="lang-opt" type="button" role="option" data-lang="en" lang="en" aria-selected="false"><span>English</span><svg class="lang-check" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.4 5.6 10.4 11.5 3.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="lang-opt" type="button" role="option" data-lang="de" lang="de" aria-selected="false"><span>Deutsch</span><svg class="lang-check" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.4 5.6 10.4 11.5 3.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="lang-opt" type="button" role="option" data-lang="es" lang="es" aria-selected="false"><span>Español</span><svg class="lang-check" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.4 5.6 10.4 11.5 3.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="lang-opt" type="button" role="option" data-lang="fr" lang="fr" aria-selected="false"><span>Français</span><svg class="lang-check" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.4 5.6 10.4 11.5 3.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="lang-opt" type="button" role="option" data-lang="ja" lang="ja" aria-selected="false"><span>日本語</span><svg class="lang-check" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.4 5.6 10.4 11.5 3.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="lang-opt" type="button" role="option" data-lang="zh-Hans" lang="zh-Hans" aria-selected="false"><span>简体中文</span><svg class="lang-check" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.4 5.6 10.4 11.5 3.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="lang-opt" type="button" role="option" data-lang="zh-Hant" lang="zh-Hant" aria-selected="false"><span>繁體中文</span><svg class="lang-check" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.4 5.6 10.4 11.5 3.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+  </div>
   <main id="main" class="fp-wrap guide-main">
     <header class="guide-hero">
       <div>
@@ -131,6 +137,12 @@
       <a class="guide-download" href="https://github.com/Facta-Leopard/ForgePlay/releases/latest" data-current-release-download><span data-current-release-download-label>Download ForgePlay</span><span aria-hidden="true">↗</span></a>
     </section>
   </main>
-  <footer class="fp-footer fp-wrap"><div class="fp-footer-top"><a class="fp-brand" href="index.html" data-locale-link>ForgePlay</a><div class="fp-footer-links"><a href="compatibility.html" data-locale-link data-i18n="shared.navCompatibility">Compatibility</a><a href="updates.html" data-locale-link data-i18n="shared.navUpdates">Updates</a><a href="license.html" data-locale-link data-i18n="shared.navLicense">License</a><a href="support.html" data-locale-link data-i18n="shared.navSupport">Support</a></div></div><p data-i18n="shared.footerNote">Apple, macOS, Game Mode, Steam, Windows, Wine, and renderer names belong to their respective owners. ForgePlay is not affiliated with them.</p></footer>
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-links"><a href="compatibility.html" data-locale-link data-i18n="shared.navCompatibility">Compatibility</a><a href="updates.html" data-locale-link data-i18n="shared.navUpdates">Updates</a><a href="why.html" data-locale-link data-i18n="shared.navWhy">Why</a><a href="site-assets/apps.html" data-locale-link data-i18n="glass.navApps">Apps</a><a href="license.html" data-locale-link data-i18n="shared.navLicense">License</a><a href="privacy.html" data-locale-link data-i18n="shared.navPrivacy">Privacy</a><a href="support.html" data-locale-link data-i18n="shared.navSupport">Support</a><a href="site-assets/supporters.html" data-locale-link data-i18n="glass.navSupporters">Supporters</a><a href="https://github.com/Facta-Leopard/ForgePlay/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="shared.navRelease">Release</a><a href="https://github.com/Facta-Leopard/ForgePlay/tree/main" target="_blank" rel="noopener noreferrer" data-i18n="shared.navSource">Source</a></div>
+      <p data-i18n="shared.footerTagline">Windows games on your Mac.</p>
+      <p data-i18n="shared.footerNote">Apple, macOS, Game Mode, Steam, Windows, Wine, and renderer names belong to their respective owners. ForgePlay is not affiliated with them.</p>
+    </div>
+  </footer>
 </body>
 </html>
