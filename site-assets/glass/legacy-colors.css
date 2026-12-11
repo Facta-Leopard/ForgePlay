@@ -299,56 +299,6 @@
   .guide-pin{box-shadow:0 0 0 3px color-mix(in srgb,var(--g-shadow) 55.0%,transparent)}
 }
 
-/* from site-assets/guide-app.css */
-.sim-window{--sim-bg:color-mix(in srgb,var(--surface) 70%,transparent);--sim-panel:color-mix(in srgb,var(--surface) 70%,transparent);--sim-control:var(--surface);--sim-line:var(--separator);--sim-ink:var(--label);--sim-muted:var(--label-2);border:1px solid var(--separator)}
-.sim-titlebar{background:color-mix(in srgb,var(--surface) 70%,transparent)}
-.sim-traffic{color:var(--accent)}
-.sim-demo-badge{border:1px solid var(--separator);color:var(--accent)}
-.sim-sidebar{background:color-mix(in srgb,var(--surface) 70%,transparent)}
-.sim-nav-item{color:var(--label)!important}
-.sim-nav-item:hover{background:var(--surface)}
-.sim-nav-item[aria-pressed=true]{background:var(--info);color:var(--label)!important}
-.sim-nav-icon{color:var(--label)}
-.sim-sidebar>small{color:var(--label-2)}
-.sim-update{background:var(--surface);border:1px solid var(--separator)}
-.sim-toolbar button[aria-pressed=true],.sim-subnav button[aria-pressed=true]{background:var(--accent);border-color:var(--accent)}
-.sim-important{color:var(--accent)!important;border-left:2px solid var(--accent)}
-.sim-card button,.sim-choices button{border:1px solid var(--separator)}
-.sim-card button:hover{border-color:var(--accent)}
-.sim-card .sim-primary{background:var(--accent);border-color:var(--accent)}
-.sim-card .sim-selected{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 14.0%,transparent);color:var(--accent)}
-.sim-toggle-row .sim-switch{border:1px solid var(--separator);background:var(--control)}
-.sim-switch>span{background:var(--surface)}
-.sim-switch[aria-checked=true]{background:var(--accent);border-color:var(--accent)}
-.sim-field select,.sim-card input{border:1px solid var(--separator)}
-.sim-fps-legend span{background:var(--surface)}
-.sim-file{color:var(--accent);background:color-mix(in srgb,var(--surface) 70%,transparent)}
-.sim-result{border:1px solid var(--separator);background:var(--surface)}
-.sim-result .sim-note{color:var(--label)}
-.sim-setup-row>span{color:var(--ok)}
-.sim-status-grid>div{border:1px solid var(--separator);background:var(--surface)}
-.sim-status-grid strong{color:var(--ok)}
-.sim-catalog details{border:1px solid var(--separator)}
-.sim-catalog details[data-tone=green]{border-left:3px solid var(--ok)}
-.sim-catalog details[data-tone=red]{border-left:3px solid var(--accent)}
-.sim-catalog details[data-tone=yellow]{border-left:3px solid var(--warn)}
-.sim-help{background:color-mix(in srgb,var(--surface) 70%,transparent)}
-.sim-link{color:var(--accent)}
-.sim-dialog{background:color-mix(in srgb,var(--surface) 70%,transparent);color:var(--label);border:1px solid var(--separator)}
-.sim-dialog::backdrop{background:color-mix(in srgb,var(--label) 8.0%,transparent)}
-.sim-dialog-head button{border:1px solid var(--separator);background:var(--surface);color:var(--label)}
-.sim-dialog>p{color:var(--label)}
-.sim-choices button{background:var(--surface);color:var(--label)}
-.sim-light{--sim-bg:var(--surface);--sim-panel:var(--surface);--sim-control:var(--label);--sim-line:var(--separator)}
-.sim-light .sim-titlebar,.sim-light .sim-sidebar{color:var(--label)}
-.sim-light .sim-important{color:var(--accent)!important}
-.sim-light .sim-result,.sim-light .sim-status-grid>div{background:var(--surface);border-color:var(--separator)}
-.sim-light .sim-result .sim-note,.sim-light .sim-status-grid strong{color:var(--ok)}
-.sim-light .sim-fps-legend span{background:var(--surface)}
-.sim-light .sim-link{color:var(--accent)}
-.guide-vision-media img{border:1px solid var(--separator)}
-.guide-vision-warning{color:var(--accent)!important}
-
 /* from site-assets/guide-v2.css */
 [data-guide-v2]{--v2-copper:var(--accent)}
 .v2-lessons button{border:1px solid var(--separator);background:color-mix(in srgb,var(--surface) 70%,transparent);color:var(--accent)}
@@ -401,71 +351,6 @@
 .v2-info-popover{border:1px solid var(--separator);background:color-mix(in srgb,var(--surface) 70%,transparent);color:var(--accent);box-shadow:0 15px 45px color-mix(in srgb,var(--g-shadow) 46.7%,transparent)}
 .v2-info-popover>p{color:var(--label-2)}
 .v2-light-popover{background:var(--surface);border-color:var(--separator)}
-
-/* from site-assets/guide-launcher.css */
-.v2-launcher,.v2-launcher-dialog,.v2-utility{--launch-bg:color-mix(in srgb,var(--surface) 70%,transparent);--launch-surface:color-mix(in srgb,var(--surface) 70%,transparent);--launch-raised:color-mix(in srgb,var(--surface) 70%,transparent);--launch-hover:var(--surface);--launch-text:var(--accent);--launch-muted:var(--label-2);--launch-accent:var(--accent);--launch-line:var(--separator);--launch-led:color-mix(in srgb,var(--surface) 70%,transparent)}
-.v2-launcher.sim-light,.v2-launcher-dialog.sim-light,.v2-utility.sim-light{--launch-bg:color-mix(in srgb,var(--accent) 14.0%,transparent);--launch-surface:color-mix(in srgb,var(--accent) 14.0%,transparent);--launch-raised:color-mix(in srgb,var(--accent) 14.0%,transparent);--launch-hover:var(--accent);--launch-accent:var(--accent);--launch-line:var(--accent);--launch-led:var(--accent)}
-.v2-launcher .v2-ticker{background-image:radial-gradient(circle,color-mix(in srgb,var(--accent) 12.9%,transparent) .35px,transparent .6px)}
-.v2-launcher.sim-light .v2-ticker{background-image:radial-gradient(circle,color-mix(in srgb,var(--label) 0.8%,transparent) .35px,transparent .6px)}
-.v2-launcher-tile[data-v2-tile=mac]{--scene-accent:var(--accent)}
-.v2-launcher-tile[data-v2-tile=vr]{--scene-accent:var(--info)}
-.v2-launcher-tile[data-v2-tile=retro]{--scene-accent:var(--accent)}
-.v2-launcher-tile[data-v2-tile=console]{--scene-accent:var(--ok)}
-.v2-launcher-tile[data-v2-tile=catalog]{--scene-accent:var(--accent)}
-.v2-launcher-tile[data-v2-tile=like]{--scene-accent:var(--accent)}
-.v2-launcher-tile[data-v2-tile=sponsor]{--scene-accent:var(--accent)}
-.v2-launcher-tile[data-v2-tile=diagnostics]{--scene-accent:var(--violet)}
-.v2-launcher-tile[data-v2-tile=license]{--scene-accent:var(--accent)}
-.v2-launcher-tile[data-v2-tile=updates]{--scene-accent:var(--ok)}
-.v2-launcher .v2-launcher-tile{box-shadow:0 2px 5px color-mix(in srgb,var(--g-shadow) 6.7%,transparent)}
-.v2-launcher:not(.sim-light) .v2-launcher-tile::after{background:linear-gradient(color-mix(in srgb,var(--label) 1.2%,transparent) 25%,color-mix(in srgb,var(--label) 8.0%,transparent))}
-
-/* from site-assets/guide-desktop.css */
-.v2-mac:not(.v2-utility).sim-light,.v2-dialog.sim-light:not(.v2-launcher-dialog){--sim-bg:color-mix(in srgb,var(--accent) 14.0%,transparent);--sim-sidebar:var(--accent);--sim-panel:color-mix(in srgb,var(--accent) 14.0%,transparent);--sim-control:var(--accent);--sim-line:var(--accent);--sim-primary:var(--accent);--sim-on-primary:var(--label);--sim-success:color-mix(in srgb,var(--ok) 14.0%,transparent);--sim-warning:color-mix(in srgb,var(--accent) 14.0%,transparent);--sim-danger:var(--accent)}
-.v2-bubble-sample{background:color-mix(in srgb,var(--surface) 70%,transparent);color:var(--label)}
-.v2-bubble-sample[data-color=charcoal]{background:color-mix(in srgb,var(--surface) 70%,transparent)}
-.v2-bubble-sample[data-color=copper]{background:color-mix(in srgb,var(--accent) 14.0%,transparent)}
-.v2-bubble-sample[data-color=teal]{background:color-mix(in srgb,var(--surface) 70%,transparent)}
-.v2-bubble-sample[data-color=plum]{background:color-mix(in srgb,var(--violet) 14.0%,transparent)}
-.v2-light-popover{background:color-mix(in srgb,var(--accent) 14.0%,transparent);border-color:var(--accent)}
-
-/* from site-assets/guide-vr.css */
-.v2-vr,.vr-dialog{--vr-bg:color-mix(in srgb,var(--surface) 70%,transparent);--vr-surface:color-mix(in srgb,var(--surface) 70%,transparent);--vr-raised:color-mix(in srgb,var(--surface) 70%,transparent);--vr-border:var(--separator);--vr-text:var(--accent);--vr-muted:var(--label-2);--vr-accent:var(--accent);--vr-on:color-mix(in srgb,var(--surface) 70%,transparent);--vr-good:var(--label)}
-.v2-vr.vr-light,.vr-dialog.vr-light{--vr-bg:color-mix(in srgb,var(--accent) 14.0%,transparent);--vr-surface:color-mix(in srgb,var(--accent) 14.0%,transparent);--vr-raised:color-mix(in srgb,var(--accent) 14.0%,transparent);--vr-border:var(--accent);--vr-accent:var(--accent);--vr-on:var(--label);--vr-good:var(--ok)}
-.vr-hero{background:linear-gradient(130deg,color-mix(in srgb,var(--accent) 14.0%,transparent),color-mix(in srgb,var(--surface) 70%,transparent));border:1px solid color-mix(in srgb,var(--accent) 40.0%,transparent);color:var(--accent)}
-.vr-eyebrow{color:var(--accent)}
-.vr-hero h3{color:var(--accent)}
-.vr-hero p{color:var(--accent)}
-.vr-hero .vr-button{--vr-accent:var(--accent);--vr-on:color-mix(in srgb,var(--surface) 70%,transparent);--vr-raised:color-mix(in srgb,var(--surface) 70%,transparent);--vr-text:var(--accent);--vr-border:var(--separator)}
-.vr-portal{background:radial-gradient(ellipse at 50% 50%,color-mix(in srgb,var(--accent) 9.4%,transparent),transparent 65%)}
-.vr-portal>.v2-symbol{color:var(--accent)}
-.vr-orbit{border:1.5px solid color-mix(in srgb,var(--accent) 53.3%,transparent);border-bottom-color:color-mix(in srgb,var(--accent) 8.2%,transparent)}
-.vr-floor{background:repeating-linear-gradient(0deg,color-mix(in srgb,var(--accent) 12.5%,transparent) 0 1px,transparent 1px 16px),repeating-linear-gradient(90deg,color-mix(in srgb,var(--accent) 12.5%,transparent) 0 1px,transparent 1px 25px)}
-.vr-star{background:color-mix(in srgb,var(--accent) 14.0%,transparent)}
-.vr-dialog{box-shadow:0 30px 100px color-mix(in srgb,var(--g-shadow) 53.3%,transparent)}
-.vr-dialog::backdrop{background:color-mix(in srgb,var(--label) 8.0%,transparent)}
-.vr-vision-window{box-shadow:0 18px 50px color-mix(in srgb,var(--g-shadow) 13.3%,transparent)}
-
-/* from site-assets/guide-island.css */
-.island-stage{--island-bg:color-mix(in srgb,var(--surface) 70%,transparent);--island-panel:color-mix(in srgb,var(--surface) 70%,transparent);--island-ink:var(--accent);--island-muted:var(--label-2);--island-line:var(--separator);--island-accent:var(--accent);background:radial-gradient(ellipse at 50% 0,var(--surface),transparent 70%),color-mix(in srgb,var(--surface) 70%,transparent)}
-.island-stage.island-light{--island-bg:color-mix(in srgb,var(--accent) 14.0%,transparent);--island-panel:color-mix(in srgb,var(--accent) 14.0%,transparent);--island-line:var(--accent);--island-accent:var(--accent);background:radial-gradient(ellipse at 50% 0,var(--surface),transparent 70%),color-mix(in srgb,var(--accent) 14.0%,transparent)}
-.island-panel{box-shadow:0 18px 45px color-mix(in srgb,var(--g-shadow) 26.7%,transparent)}
-.island-lights button{color:var(--accent)}
-.island-lights button+button{color:var(--warn)}
-.island-bubble{box-shadow:0 5px 20px color-mix(in srgb,var(--g-shadow) 6.7%,transparent)}
-.island-menu{box-shadow:0 14px 45px color-mix(in srgb,var(--g-shadow) 33.3%,transparent)}
-
-/* from site-assets/guide-keyboard.css */
-.guide-keyboard-scroll{border:1px solid var(--separator);background:color-mix(in srgb,var(--surface) 70%,transparent)}
-.guide-keyboard .guide-key{border:1px solid var(--separator);background:color-mix(in srgb,var(--surface) 70%,transparent);color:var(--accent);box-shadow:0 2px 0 color-mix(in srgb,var(--g-shadow) 33.3%,transparent)}
-.guide-keyboard .guide-key[aria-pressed=true]{border:2px solid var(--accent);background:color-mix(in srgb,var(--accent) 14.0%,transparent)}
-.guide-keyboard .guide-key[data-changed=true] small{color:var(--accent)}
-.guide-keyboard-result{border-left:3px solid var(--accent);background:color-mix(in srgb,var(--accent) 10.2%,transparent)}
-.guide-keyboard :focus-visible{outline:2px solid var(--accent)}
-.sim-light .guide-keyboard-scroll{background:color-mix(in srgb,var(--accent) 14.0%,transparent);border-color:var(--accent)}
-.sim-light .guide-keyboard .guide-key{background:color-mix(in srgb,var(--accent) 14.0%,transparent);border-color:var(--separator);box-shadow:0 2px 0 color-mix(in srgb,var(--g-shadow) 20.0%,transparent)}
-.sim-light .guide-keyboard .guide-key[aria-pressed=true]{background:color-mix(in srgb,var(--accent) 14.0%,transparent);border-color:var(--accent)}
-.sim-light .guide-keyboard .guide-key[data-changed=true] small{color:var(--accent)}
 
 /* from site-assets/guide-release240.css */
 .r240-dialog>input[type=search]{border:1px solid var(--separator)}
