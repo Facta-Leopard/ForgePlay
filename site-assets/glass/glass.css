@@ -460,3 +460,7 @@ a.app-btn{text-decoration:none}
 html.locale-pending body{visibility:hidden}
 
 /* ════════ Page restyles: older page markup in the new look ════════ */
+
+/* Older pages: soften the pixel-style jump cards */
+.fp-firsts-jump a{border-radius:14px;box-shadow:none}
+.fp-firsts-jump a:hover{border-color:color-mix(in srgb,var(--accent) 45%,transparent)}
