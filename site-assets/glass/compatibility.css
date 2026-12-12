@@ -131,3 +131,8 @@ body.c-modal-open{overflow:hidden}
 .c-modal p.c-note{margin:10px 0 0}
 .c-modal p.c-panel-title{margin:0}
 .c-stat strong{font-size:26px}
+.c-modal .compatibility-blocked-button{height:32px;min-height:32px;padding:0 14px;font-family:inherit;font-size:14px;font-weight:600;letter-spacing:0;text-transform:none;line-height:1}
+.c-m-card{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--label) 28%,transparent) transparent}
+.c-m-card::-webkit-scrollbar{width:8px}
+.c-m-card::-webkit-scrollbar-track{background:transparent;margin:26px 0}
+.c-m-card::-webkit-scrollbar-thumb{border-radius:8px;background:color-mix(in srgb,var(--label) 28%,transparent)}
