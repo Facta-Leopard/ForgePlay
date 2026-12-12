@@ -117,3 +117,17 @@ body.c-modal-open{overflow:hidden}
   .c-m-card h3{font-size:21px}
   .c-note{font-size:16px}
 }
+
+/* The older shared sheets reset paragraph margins and restyle .eyebrow; keep the glass spacing here. */
+.compat-glass .eyebrow{display:block;margin:0 0 12px;font-family:inherit;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:none;color:var(--accent)}
+.compat-glass p.lead{margin:16px auto 0}
+.compat-glass p.c-scope{margin:16px auto 0}
+.compat-glass p.c-hint{margin:-4px 0 16px}
+.compat-glass .c-notes p{margin:4px 0 0}
+.compat-glass .c-report p.body{margin:14px 0 0}
+.compat-glass .c-log p{margin:10px 0 0}
+.c-modal p.c-sum{margin:10px 0 0}
+.c-modal p.c-warn{margin:12px 0 0}
+.c-modal p.c-note{margin:10px 0 0}
+.c-modal p.c-panel-title{margin:0}
+.c-stat strong{font-size:26px}
