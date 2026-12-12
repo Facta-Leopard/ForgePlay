@@ -10,7 +10,7 @@
   };
   const lang = () => (site() && site().getLocale && site().getLocale()) || document.documentElement.lang || 'en';
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const S = { surface: 'launcher', view: 'steam', folded: false, paused: false, sheet: '', poster: -1 };
+  const S = { surface: 'launcher', view: 'steam', folded: false, paused: false, sheet: '' };
 
   /* ── Launcher demo ── */
   // [id, label key, fallback, link]
@@ -112,11 +112,32 @@
 
   /* ── Version posters ── */
   const P = ['1.0', '1.1', '1.2', '1.3', '2.0.0', '2.1.0', '2.2.0', '2.3.0', '2.4.0', '2.5.0'];
-  $('strip').innerHTML = P.map((v, k) => '<button type="button" class="pt" data-k="' + k + '" data-open="false" aria-pressed="false" aria-label="ForgePlay ' + v + '"><span class="pt-box"><img src="site-assets/glass/img/posters/' + v + '.webp" alt="" loading="lazy"></span><span class="pt-lab">' + v + '</span></button>').join('');
+  $('strip').innerHTML = P.map((v, k) => '<button type="button" class="pt" data-k="' + k + '" aria-haspopup="dialog" aria-label="ForgePlay ' + v + '"><span class="pt-box"><img src="site-assets/glass/img/posters/' + v + '.webp" alt="" loading="lazy"></span><span class="pt-lab">' + v + '</span></button>').join('');
+  const FULL = {
+    '1.0': 'version-posters/forgeplay-1.0.png', '1.1': 'version-posters/forgeplay-1.1.png', '1.2': 'version-posters/forgeplay-1.2.png',
+    '1.3': 'version-posters/forgeplay-1.3.jpg', '2.0.0': 'version-posters/forgeplay-2.0.0.png', '2.1.0': 'announcements/forgeplay-2-1-0-poster.png',
+    '2.2.0': 'version-posters/forgeplay-2.2.0.jpg', '2.3.0': 'version-posters/forgeplay-2.3.0.png', '2.4.0': 'announcements/forgeplay-2-4-0-poster.jpg',
+    '2.5.0': 'version-posters/forgeplay-2.5.0.png'
+  };
+  const box = document.createElement('dialog');
+  box.className = 'pt-view';
+  box.innerHTML = '<button type="button" class="pt-x"><span aria-hidden="true">\u2715</span></button><img alt=""><p class="pt-cap"></p>';
+  document.body.appendChild(box);
+  const boxImg = box.querySelector('img');
+  const boxX = box.querySelector('.pt-x');
+  const openPoster = (v) => {
+    boxImg.src = 'site-assets/' + FULL[v];
+    boxImg.alt = 'ForgePlay ' + v;
+    box.querySelector('.pt-cap').textContent = 'ForgePlay ' + v;
+    boxX.setAttribute('aria-label', M('refresh.close', 'Close'));
+    box.showModal();
+  };
+  boxX.addEventListener('click', () => box.close());
+  box.addEventListener('click', (e) => { if (e.target === box) box.close(); });
+  box.addEventListener('close', () => { boxImg.removeAttribute('src'); });
   $('strip').addEventListener('click', (e) => {
-    const b = e.target.closest('.pt'); if (!b) return; const k = +b.dataset.k;
-    S.poster = S.poster === k ? -1 : k;
-    Array.from($('strip').children).forEach((x, i) => { const on = i === S.poster; x.dataset.open = on ? 'true' : 'false'; x.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+    const b = e.target.closest('.pt'); if (!b) return;
+    openPoster(P[+b.dataset.k]);
   });
 
   document.addEventListener('forgeplay:localechange', () => { drawLauncher(); render(); drawGames(); });
