@@ -1,0 +1,119 @@
+/* ForgePlay · compatibility page in the Liquid Glass look (site-assets/glass/compatibility.css)
+   Short game cards in a grid; a card opens a details window with every record. */
+
+.compat-glass{display:block;padding-bottom:24px}
+
+/* Summary figures */
+.c-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.c-stat{padding:20px 22px;border-radius:22px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.c-stat > span{font-size:14px;font-weight:700;letter-spacing:.02em;color:var(--label-2)}
+.c-stat strong{font-size:30px;line-height:1.15;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.c-stat small{font-size:15px;color:var(--label-2)}
+.c-stat .lnk{font-size:15px;margin-top:2px;white-space:nowrap;color:var(--accent);text-decoration:none}
+.c-stat[data-release-state="error"] strong{color:var(--label-2)}
+.c-scope{margin:16px auto 0;max-width:720px;text-align:center}
+.compat-glass .note{font-size:15px;line-height:1.6}
+
+/* Search and filters */
+.c-tools{display:flex;flex-direction:column;gap:14px}
+.c-tools .field{max-width:520px;width:100%}
+.c-tools .field svg{flex:none;color:var(--label-2)}
+.c-filter{display:flex;flex-direction:column;gap:6px;min-width:0}
+.c-filter > span{font-size:14px;font-weight:700;letter-spacing:.02em;color:var(--label-2);padding-left:6px}
+.c-filter .seg{align-self:flex-start}
+.compat-glass .seg button{font-size:15px;height:38px}
+.c-notes{margin:2px 0 0;padding-left:6px}
+.c-notes p{margin:4px 0 0}
+
+/* Results */
+.c-results{padding-top:36px}
+.c-head{display:flex;align-items:center;gap:10px;margin:0 0 14px}
+.c-head .chip{font-variant-numeric:tabular-nums}
+.compat-glass .chip{height:32px;padding:0 14px;font-size:14.5px}
+.c-hint{margin:-4px 0 16px;font-size:15px;line-height:1.5;color:var(--label-2)}
+.c-msg{margin:0;padding:28px 0;text-align:center;color:var(--label-2);font-size:15px}
+.c-ver{display:inline-block;padding:3px 10px;border-radius:8px;font-size:15px;font-weight:600;background:color-mix(in srgb,var(--label) 6%,transparent);border:1px solid color-mix(in srgb,var(--label) 9%,transparent)}
+
+.c-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.c-grid > .c-msg{grid-column:1/-1}
+.c-card{position:relative;display:flex;flex-direction:column;gap:12px;min-width:0;padding:18px 20px;border-radius:22px;font:inherit;color:var(--label);text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;
+  transition:transform .22s cubic-bezier(.2,.8,.2,1),box-shadow .22s,background .22s,border-color .22s}
+.c-card h3{margin:0;font-size:18px;line-height:1.35;font-weight:700;letter-spacing:-.01em;overflow-wrap:anywhere}
+.c-card .c-en{display:block;margin-top:3px;font-size:14px;font-weight:400;color:var(--label-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.c-plats{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.c-plat{display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:8px;font-size:13.5px;font-weight:600;color:var(--label-2);background:color-mix(in srgb,var(--label) 5%,transparent);border:1px solid color-mix(in srgb,var(--label) 10%,transparent)}
+.c-card .c-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.c-card .c-ver{font-size:14.5px}
+.compat-glass .c-card .chip{height:30px;font-size:14px}
+.c-card:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (hover:hover) and (pointer:fine){
+  .c-card:hover{transform:scale(1.03);z-index:2;
+    background:linear-gradient(180deg,var(--glass-sheen),transparent 40%),color-mix(in srgb,var(--accent) 14%,var(--glass-tint));
+    border-color:color-mix(in srgb,var(--accent) 45%,transparent);
+    box-shadow:inset 0 1px 0 var(--glass-hi),0 22px 50px var(--g-shadow)}
+}
+.c-card:active{background:linear-gradient(180deg,var(--glass-sheen),transparent 40%),color-mix(in srgb,var(--accent) 14%,var(--glass-tint))}
+@media (prefers-reduced-motion:reduce){.c-card{transition:none}.c-card:hover{transform:none}}
+
+/* Details window */
+.c-modal{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:24px;box-sizing:border-box;border:0;background:transparent;color:var(--label);display:none;align-items:center;justify-content:center;overflow:hidden}
+.c-modal[open]{display:flex}
+.c-modal::backdrop{background:rgba(10,12,18,.45);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.c-m-card{position:relative;width:min(720px,100%);max-height:100%;overflow:auto;overscroll-behavior:contain;box-sizing:border-box;padding:30px 32px 28px;border-radius:30px}
+.c-m-x{position:sticky;top:0;float:right;margin:-12px -14px 0 12px;width:40px;height:40px;border:0;border-radius:50%;background:color-mix(in srgb,var(--label) 9%,transparent);color:var(--label);font-size:17px;cursor:pointer;z-index:2}
+.c-m-x:hover{background:color-mix(in srgb,var(--label) 15%,transparent)}
+.c-m-x:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.c-m-card h3{margin:0;font-size:24px;line-height:1.3;font-weight:800;letter-spacing:-.02em}
+.c-m-card .c-en{display:block;margin-top:4px;font-size:15px;color:var(--label-2)}
+.c-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.c-chips .chip{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.c-sum{margin:10px 0 0;font-size:15px;line-height:1.55;color:var(--label-2)}
+.c-facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:12px 0 0}
+.c-facts div{min-width:0}
+.c-facts dt,.c-rec dt{font-size:14px;font-weight:600;color:var(--label-2)}
+.c-facts dd,.c-rec dd{margin:3px 0 0;display:flex;flex-wrap:wrap;gap:4px;font-size:16px;font-weight:600}
+.c-warn{margin:12px 0 0;font-size:16px;line-height:1.55;font-weight:600;color:color-mix(in srgb,#c27c0e 85%,var(--label))}
+.c-note{margin:10px 0 0;max-width:720px;font-size:16.5px;line-height:1.7;white-space:pre-line;overflow-wrap:anywhere}
+.c-note a,.c-rec-note a{color:var(--accent);font-weight:600;text-underline-offset:3px}
+.c-recs{margin-top:20px;border-top:1px solid color-mix(in srgb,var(--label) 12%,transparent)}
+.c-recs-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:14px 0 0}
+.c-panel-title{margin:0;font-size:15px;font-weight:700;color:var(--label-2)}
+.compatibility-blocked-button{height:32px;padding:0 14px;border-radius:999px;font:inherit;font-size:14px;font-weight:600;cursor:pointer;color:color-mix(in srgb,#d0342c 85%,var(--label));background:color-mix(in srgb,#d0342c 10%,transparent);border:1px solid color-mix(in srgb,#d0342c 26%,transparent)}
+.compatibility-blocked-button[aria-pressed="true"]{background:color-mix(in srgb,#d0342c 20%,transparent)}
+.compatibility-blocked-button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.c-rec{padding:16px 0;border-bottom:1px dashed color-mix(in srgb,var(--label) 14%,transparent)}
+.c-rec:last-child{border-bottom:0;padding-bottom:0}
+.c-rec dl{margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px 18px}
+.c-rec dd{font-weight:500}
+.c-rec dd span.sub{display:block;width:100%;font-size:14.5px;color:var(--label-2);font-weight:400}
+.c-rec .wide{grid-column:1/-1}
+.c-rec-note{display:block;white-space:pre-line;line-height:1.6;overflow-wrap:anywhere;font-weight:400}
+body.c-modal-open{overflow:hidden}
+
+/* Report section */
+.c-report{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;align-items:start}
+.c-report .h-m{margin-top:0}
+.c-report p.body{margin:14px 0 0;font-size:17px;line-height:1.6;color:var(--label-2)}
+.c-report .cta-row{justify-content:flex-start}
+.c-log span{font-size:14px;font-weight:700;letter-spacing:.06em;color:var(--accent)}
+.c-log h3{margin:8px 0 0;font-size:19px;line-height:1.35}
+.c-log p{margin:10px 0 0;font-size:16px;line-height:1.6;color:var(--label-2)}
+
+@media (max-width:700px){
+  .c-stats{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+  .c-stat{padding:16px 18px}
+  .c-stat strong{font-size:22px}
+  .c-facts{gap:10px 20px}
+  .c-rec dl{grid-template-columns:1fr 1fr}
+  .c-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .c-card{padding:14px;border-radius:18px;gap:10px}
+  .c-card h3{font-size:16px}
+  .c-card .c-en{font-size:13px}
+  .compat-glass .c-card .chip{height:28px;font-size:13px;padding:0 10px}
+  .c-card .c-ver{font-size:13.5px}
+  .c-plat{height:24px;font-size:12.5px;padding:0 8px}
+  .c-modal{padding:0;align-items:flex-end}
+  .c-m-card{width:100%;max-height:88%;padding:24px 20px calc(24px + env(safe-area-inset-bottom));border-radius:26px 26px 0 0}
+  .c-m-card h3{font-size:21px}
+  .c-note{font-size:16px}
+}

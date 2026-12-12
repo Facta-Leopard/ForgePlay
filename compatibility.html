@@ -36,6 +36,7 @@
   <link rel="stylesheet" href="site-assets/compatibility-records.css?v=20261018-1">
   <link rel="stylesheet" href="site-assets/glass/legacy-colors.css?v=20261212-glass1">
   <link rel="stylesheet" href="site-assets/glass/glass.css?v=20261212-glass1">
+  <link rel="stylesheet" href="site-assets/glass/compatibility.css?v=20261212-cards1">
   <script src="site-assets/glass/glass-shell.js?v=20261212-glass1" defer></script>
 </head>
 <body class="fp-site compatibility-page" data-page="compatibility">
@@ -72,51 +73,59 @@
     </div>
   </div>
 
-  <main id="main" class="page-main">
-    <section class="compatibility-hero">
-      <div class="compatibility-hero-grid">
-        <div class="compatibility-hero-copy" data-reveal>
-          <p class="section-label" data-i18n="compat.eyebrow">FORGEPLAY GAME MODE COMPATIBILITY</p>
-          <h1 data-i18n="compat.title">Game compatibility</h1>
-          <p data-i18n="compat.lead">Find playable games and known compatibility issues. Developer tests and community reports include the ForgePlay version, Mac specifications, and required settings when available.</p>
-        </div>
-        <div class="compatibility-count-card" data-reveal>
+  <main id="main" class="compat-glass">
+    <header class="page-head"><div class="wrap">
+      <p class="eyebrow" data-i18n="compat.eyebrow">FORGEPLAY GAME MODE COMPATIBILITY</p>
+      <h1 class="h-l" data-i18n="compat.title">Game compatibility</h1>
+      <p class="lead" data-i18n="compat.lead">Find playable games and known compatibility issues. Developer tests and community reports include the ForgePlay version, Mac specifications, and required settings when available.</p>
+    </div></header>
+
+    <section class="sec-tight"><div class="wrap">
+      <div class="c-stats">
+        <div class="c-stat gcard">
           <span data-i18n="compat.countLabel">PLAYABLE IN GAME MODE</span>
           <strong data-compatibility-count aria-live="polite">—</strong>
           <small data-i18n="compat.countNote">and growing</small>
         </div>
-      </div>
-    </section>
-
-    <section class="compatibility-shell" aria-labelledby="compatibility-list-title">
-      <div class="compatibility-summary" data-reveal>
-        <div class="compatibility-release-summary" data-current-release-card data-release-state="loading">
+        <div class="c-stat gcard" data-current-release-card data-release-state="loading">
           <span data-i18n="compat.currentReleaseLabel">CURRENT RELEASE</span>
           <strong data-current-release-tag aria-live="polite">—</strong>
           <small data-current-release-meta data-i18n="compat.currentReleaseLoading">Loading release information…</small>
-          <a href="https://github.com/Facta-Leopard/ForgePlay/releases/latest"
+          <a class="lnk" href="https://github.com/Facta-Leopard/ForgePlay/releases/latest"
              target="_blank" rel="noopener noreferrer"
              data-current-release-link data-i18n="compat.currentReleaseLink">View release ↗</a>
         </div>
-        <div>
+        <div class="c-stat gcard">
           <span data-i18n="compat.deviceLabel">Example test device</span>
           <strong data-compatibility-device>M4 Pro · 24GB</strong>
         </div>
-        <div>
+        <div class="c-stat gcard">
           <span data-i18n="compat.updatedLabel">DATABASE UPDATED</span>
           <strong data-compatibility-updated>28 Jul 2026</strong>
         </div>
-        <p data-i18n="compat.scopeNote">Results apply to the device and setup in each report. Game, macOS or runtime updates may change compatibility and performance.</p>
       </div>
+      <p class="note c-scope" data-i18n="compat.scopeNote">Results apply to the device and setup in each report. Game, macOS or runtime updates may change compatibility and performance.</p>
+    </div></section>
 
-      <div class="compatibility-toolbar" data-reveal>
-        <label>
-          <span data-i18n="compat.searchLabel">Find a game</span>
+    <section class="sec-tight" aria-labelledby="compatibility-list-title"><div class="wrap">
+      <div class="c-tools">
+        <label class="field">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+          <span class="visually-hidden" data-i18n="compat.searchLabel">Find a game</span>
           <input type="search" autocomplete="off" data-compatibility-search
                  data-i18n-placeholder="compat.searchPlaceholder" placeholder="Game title">
         </label>
-        <label><span data-i18n="compat.platformLabel">Launch platform</span>
-          <select data-compatibility-platform>
+        <div class="c-filter">
+          <span id="c-plat-label" data-i18n="compat.platformLabel">Launch platform</span>
+          <div class="seg" role="group" aria-labelledby="c-plat-label" data-compatibility-seg="platform"></div>
+        </div>
+        <div class="c-filter">
+          <span id="c-status-label" data-i18n="compat.filterLabel">Game Mode status</span>
+          <div class="seg" role="group" aria-labelledby="c-status-label" data-compatibility-seg="status"></div>
+        </div>
+        <!-- The buttons above are built from these lists; they keep the filter values and their translated labels. -->
+        <div class="c-filter-source" hidden>
+          <select data-compatibility-platform tabindex="-1" aria-hidden="true">
             <option value="all" data-i18n="compat.platformAll">All platforms</option>
             <option value="steam">Steam</option>
             <option value="battlenet">Battle.net</option>
@@ -126,59 +135,68 @@
             <option value="vr">VR</option>
             <option value="unknown" data-i18n="compat.platformUnknown">Unknown platform</option>
           </select>
-        </label>
-        <label>
-          <span data-i18n="compat.filterLabel">Game Mode status</span>
-          <select data-compatibility-status>
+          <select data-compatibility-status tabindex="-1" aria-hidden="true">
             <option value="all" data-i18n="compat.filterAll">All results</option>
             <option value="playable" data-i18n="compat.statusPlayable">Playable in Game Mode</option>
             <option value="testing" data-i18n="compat.statusTesting">Testing</option>
             <option value="blocked" data-i18n="compat.statusBlocked">Blocked</option>
           </select>
-        </label>
+        </div>
+        <div class="c-notes note">
+          <p data-i18n="compat.platformScope">Compatibility can differ between launch platforms, even for the same game.</p>
+          <p data-website-reports-scope data-i18n="compat.webReportsScope">Some reports appear on the website first and are not yet included in the app’s compatibility database.</p>
+        </div>
       </div>
 
-      <div class="compatibility-ledger">
-        <p class="fp-platform-scope" data-i18n="compat.platformScope">Compatibility can differ between launch platforms, even for the same game.</p>
-        <p class="fp-catalog-scope" data-website-reports-scope data-i18n="compat.webReportsScope">Some reports appear on the website first and are not yet included in the app’s compatibility database.</p>
-        <div class="compatibility-ledger-head" aria-hidden="true">
-          <span data-i18n="compat.columnGame">Game</span>
-          <span data-i18n="compat.columnStatus">Status</span>
+      <div class="c-results">
+        <div class="c-head">
+          <h2 class="h-s" id="compatibility-list-title" data-i18n="compat.listTitle">Compatibility results</h2>
+          <span class="chip" data-compatibility-results aria-live="polite">—</span>
+        </div>
+        <p class="c-hint" data-i18n="compat.cardHint">Select a game card to see the tested devices, the records for each version, and notes.</p>
+        <!-- Labels for the details window, translated with the rest of the page. -->
+        <div class="c-labels" hidden>
           <span data-i18n="compat.columnTestedForgePlayVersions">Tested ForgePlay versions</span>
           <span data-i18n="compat.columnMacOSVersion">macOS version</span>
           <span data-i18n="compat.columnRecords">Records</span>
-          <span data-i18n="compat.columnNotes">Notes</span>
-          <span></span>
         </div>
-        <h2 id="compatibility-list-title" class="visually-hidden" data-i18n="compat.listTitle">Compatibility results</h2>
-        <div class="compatibility-list" data-compatibility-list aria-live="polite" aria-busy="true">
-          <p class="compatibility-loading" data-i18n="compat.loading">Loading compatibility records…</p>
+        <div class="c-grid" data-compatibility-list aria-busy="true">
+          <p class="c-msg" data-i18n="compat.loading">Loading compatibility records…</p>
         </div>
-        <p class="compatibility-empty" data-compatibility-empty hidden data-i18n="compat.empty">No games match these filters.</p>
-        <p class="compatibility-empty" data-compatibility-error hidden></p>
+        <p class="c-msg" data-compatibility-empty hidden data-i18n="compat.empty">No games match these filters.</p>
+        <p class="c-msg" data-compatibility-error hidden></p>
       </div>
-    </section>
+    </div></section>
 
-    <section class="compatibility-report">
-      <div class="compatibility-report-copy" data-reveal>
-        <p class="section-label" data-i18n="compat.reportLabel">BUILD THE DATABASE WITH US</p>
-        <h2 data-i18n="compat.reportTitle">Report games that work—and games with problems.</h2>
-        <p data-i18n="compat.reportLead">Games confirmed playable in macOS Game Mode will be added as evidence arrives. Reports of failed launches and changes in playability are equally valuable.</p>
-        <div class="compatibility-report-actions">
-          <a class="button primary"
-             href="https://github.com/facta-leopard/ForgePlay/issues/new?template=compatibility-report.yml"
-             target="_blank" rel="noreferrer"
-             data-i18n="compat.reportButton">Open a compatibility report on GitHub ↗</a>
-          <a class="button ghost" href="support.html" data-locale-link data-i18n="compat.supportLink">Read the support guide</a>
+    <section class="sec" aria-labelledby="compatibility-report-title"><div class="wrap">
+      <div class="c-report">
+        <div>
+          <p class="eyebrow" data-i18n="compat.reportLabel">BUILD THE DATABASE WITH US</p>
+          <h2 class="h-m" id="compatibility-report-title" data-i18n="compat.reportTitle">Report games that work—and games with problems.</h2>
+          <p class="body" data-i18n="compat.reportLead">Games confirmed playable in macOS Game Mode will be added as evidence arrives. Reports of failed launches and changes in playability are equally valuable.</p>
+          <div class="cta-row">
+            <a class="btn"
+               href="https://github.com/facta-leopard/ForgePlay/issues/new?template=compatibility-report.yml"
+               target="_blank" rel="noreferrer"
+               data-i18n="compat.reportButton">Open a compatibility report on GitHub ↗</a>
+            <a class="gbtn" href="support.html" data-locale-link data-i18n="compat.supportLink">Read the support guide</a>
+          </div>
         </div>
+        <aside class="gcard pad c-log">
+          <span data-i18n="compat.logLabel">LOG / DIAGNOSTICS</span>
+          <h3 data-i18n="compat.logTitle">Diagnostic logs help us investigate.</h3>
+          <p data-i18n="compat.logBody">ForgePlay records launch diagnostics. A reviewed, redacted support bundle can make a report much faster to understand—never attach passwords, Steam Guard codes, or unrelated personal files.</p>
+        </aside>
       </div>
-      <aside class="compatibility-log-card" data-reveal>
-        <span data-i18n="compat.logLabel">LOG / DIAGNOSTICS</span>
-        <h3 data-i18n="compat.logTitle">Diagnostic logs help us investigate.</h3>
-        <p data-i18n="compat.logBody">ForgePlay records launch diagnostics. A reviewed, redacted support bundle can make a report much faster to understand—never attach passwords, Steam Guard codes, or unrelated personal files.</p>
-      </aside>
-    </section>
+    </div></section>
   </main>
+
+  <dialog class="c-modal" data-compatibility-modal aria-labelledby="compatibility-detail-title">
+    <div class="c-m-card gcard">
+      <button type="button" class="c-m-x" data-compatibility-modal-close data-i18n-aria-label="compat.close" aria-label="Close"><span aria-hidden="true">✕</span></button>
+      <div data-compatibility-modal-body></div>
+    </div>
+  </dialog>
 
   <footer class="foot">
     <div class="wrap">
