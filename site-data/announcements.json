@@ -1,13 +1,40 @@
 {
   "$schema": "./announcements.schema.json",
   "schemaVersion": 2,
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-15",
   "announcements": [
+    {
+      "id": "forgeplay-fopla-final-stretch-20261215",
+      "type": "project",
+      "publishedAt": "2026-12-15",
+      "featured": true,
+      "titles": {
+        "ko": "포플라(Fopla)가 막바지에 다다랐습니다.",
+        "en": "Fopla has reached the final stretch",
+        "de": "Fopla ist auf der Zielgeraden",
+        "es": "Fopla entra en la recta final",
+        "fr": "Fopla entre dans la dernière ligne droite",
+        "ja": "Foplaが最終段階に入りました。",
+        "zh-Hans": "Fopla 已进入最后冲刺阶段",
+        "zh-Hant": "Fopla 已進入最後衝刺階段"
+      },
+      "summaries": {
+        "ko": "지난 소식 이후 이어 온 포플라 최적화가 이제 막바지에 다다랐습니다. DirectX 11 게임은 킹덤컴으로 테스트한 결과 D3DMetal에 버금가는 수준까지 올라왔고, DirectX 12 게임도 얼추 플레이할 수 있는 수준이 됐습니다. 남은 DLSS4 문제와 마무리 최적화를 거쳐 12월 안에 선보일 수 있을 것으로 예상합니다.",
+        "en": "The Fopla optimization work I’ve continued since the last update has reached the final stretch. Testing DirectX 11 with Kingdom Come shows performance on par with D3DMetal, and DirectX 12 games are now roughly playable. After fixing the remaining DLSS4 issues and finishing optimization, I expect to release it within December.",
+        "de": "Die Optimierung von Fopla, an der ich seit dem letzten Update weitergearbeitet habe, ist auf der Zielgeraden. Tests mit Kingdom Come zeigen, dass DirectX 11 inzwischen mit D3DMetal mithalten kann, und DirectX-12-Spiele sind jetzt halbwegs spielbar. Nach den verbleibenden DLSS4-Problemen und der letzten Optimierung rechne ich mit einer Veröffentlichung noch im Dezember.",
+        "es": "La optimización de Fopla que he seguido haciendo desde la última novedad ya está en la recta final. Las pruebas de DirectX 11 con Kingdom Come muestran un rendimiento a la altura de D3DMetal, y los juegos DirectX 12 ya son más o menos jugables. Tras resolver los problemas pendientes de DLSS4 y terminar la optimización, espero lanzarlo dentro de diciembre.",
+        "fr": "L’optimisation de Fopla, poursuivie depuis la dernière actualité, entre dans la dernière ligne droite. Les tests DirectX 11 sur Kingdom Come montrent des performances au niveau de D3DMetal, et les jeux DirectX 12 sont désormais à peu près jouables. Une fois les derniers problèmes de DLSS4 réglés et l’optimisation terminée, je pense pouvoir le sortir en décembre.",
+        "ja": "前回のお知らせ以降続けてきたFoplaの最適化が、最終段階に入りました。DirectX 11はキングダムカムでテストした結果、D3DMetalに匹敵する水準まで上がり、DirectX 12のゲームもおおむねプレイできる水準になりました。残るDLSS4の問題と仕上げの最適化を経て、12月中にお届けできる見込みです。",
+        "zh-Hans": "上次分享之后持续进行的 Fopla 优化，已进入最后冲刺阶段。用《天国：拯救》测试 DirectX 11 的结果已可媲美 D3DMetal，DirectX 12 游戏也已基本达到可玩水平。解决剩余的 DLSS4 问题并完成最后的优化后，预计可在 12 月内推出。",
+        "zh-Hant": "上次分享之後持續進行的 Fopla 最佳化，已進入最後衝刺階段。用《天國：拯救》測試 DirectX 11 的結果已可媲美 D3DMetal，DirectX 12 遊戲也已大致達到可玩水準。解決剩餘的 DLSS4 問題並完成最後的最佳化後，預計可在 12 月內推出。"
+      },
+      "href": "updates.html#update-forgeplay-fopla-final-stretch-20261215"
+    },
     {
       "id": "forgeplayvp-app-store-release-20261201",
       "type": "release",
       "publishedAt": "2026-12-01",
-      "featured": true,
+      "featured": false,
       "titles": {
         "ko": "Vision Pro용 ForgePlayVP가 App Store에 출시되었습니다.",
         "en": "ForgePlayVP for Vision Pro is now on the App Store",

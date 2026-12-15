@@ -1,13 +1,436 @@
 {
   "$schema": "./announcements.schema.json",
   "schemaVersion": 2,
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-15",
   "announcements": [
+    {
+      "id": "forgeplay-fopla-final-stretch-20261215",
+      "type": "project",
+      "publishedAt": "2026-12-15",
+      "featured": true,
+      "titles": {
+        "ko": "포플라(Fopla)가 막바지에 다다랐습니다.",
+        "en": "Fopla has reached the final stretch",
+        "de": "Fopla ist auf der Zielgeraden",
+        "es": "Fopla entra en la recta final",
+        "fr": "Fopla entre dans la dernière ligne droite",
+        "ja": "Foplaが最終段階に入りました。",
+        "zh-Hans": "Fopla 已进入最后冲刺阶段",
+        "zh-Hant": "Fopla 已進入最後衝刺階段"
+      },
+      "summaries": {
+        "ko": "지난 소식 이후 이어 온 포플라 최적화가 이제 막바지에 다다랐습니다. DirectX 11 게임은 킹덤컴으로 테스트한 결과 D3DMetal에 버금가는 수준까지 올라왔고, DirectX 12 게임도 얼추 플레이할 수 있는 수준이 됐습니다. 남은 DLSS4 문제와 마무리 최적화를 거쳐 12월 안에 선보일 수 있을 것으로 예상합니다.",
+        "en": "The Fopla optimization work I’ve continued since the last update has reached the final stretch. Testing DirectX 11 with Kingdom Come shows performance on par with D3DMetal, and DirectX 12 games are now roughly playable. After fixing the remaining DLSS4 issues and finishing optimization, I expect to release it within December.",
+        "de": "Die Optimierung von Fopla, an der ich seit dem letzten Update weitergearbeitet habe, ist auf der Zielgeraden. Tests mit Kingdom Come zeigen, dass DirectX 11 inzwischen mit D3DMetal mithalten kann, und DirectX-12-Spiele sind jetzt halbwegs spielbar. Nach den verbleibenden DLSS4-Problemen und der letzten Optimierung rechne ich mit einer Veröffentlichung noch im Dezember.",
+        "es": "La optimización de Fopla que he seguido haciendo desde la última novedad ya está en la recta final. Las pruebas de DirectX 11 con Kingdom Come muestran un rendimiento a la altura de D3DMetal, y los juegos DirectX 12 ya son más o menos jugables. Tras resolver los problemas pendientes de DLSS4 y terminar la optimización, espero lanzarlo dentro de diciembre.",
+        "fr": "L’optimisation de Fopla, poursuivie depuis la dernière actualité, entre dans la dernière ligne droite. Les tests DirectX 11 sur Kingdom Come montrent des performances au niveau de D3DMetal, et les jeux DirectX 12 sont désormais à peu près jouables. Une fois les derniers problèmes de DLSS4 réglés et l’optimisation terminée, je pense pouvoir le sortir en décembre.",
+        "ja": "前回のお知らせ以降続けてきたFoplaの最適化が、最終段階に入りました。DirectX 11はキングダムカムでテストした結果、D3DMetalに匹敵する水準まで上がり、DirectX 12のゲームもおおむねプレイできる水準になりました。残るDLSS4の問題と仕上げの最適化を経て、12月中にお届けできる見込みです。",
+        "zh-Hans": "上次分享之后持续进行的 Fopla 优化，已进入最后冲刺阶段。用《天国：拯救》测试 DirectX 11 的结果已可媲美 D3DMetal，DirectX 12 游戏也已基本达到可玩水平。解决剩余的 DLSS4 问题并完成最后的优化后，预计可在 12 月内推出。",
+        "zh-Hant": "上次分享之後持續進行的 Fopla 最佳化，已進入最後衝刺階段。用《天國：拯救》測試 DirectX 11 的結果已可媲美 D3DMetal，DirectX 12 遊戲也已大致達到可玩水準。解決剩餘的 DLSS4 問題並完成最後的最佳化後，預計可在 12 月內推出。"
+      },
+      "paragraphs": {
+        "ko": [
+          "지난 소식에 이어, 포플라의 막바지 소식을 전해 드립니다.",
+          "지난번에는 같은 메인 메뉴 화면이 약 **0.9 FPS**에서 **50 FPS** 수준까지, 킹덤컴 게임 플레이 화면이 50 FPS 안팎까지 올라왔다는 소식을 전해 드렸습니다. 그 뒤로도 최적화를 쉬지 않고 이어 왔습니다. 지금까지 **설계를 수십 번 바꿨고, 테스트도 500번 넘게 했습니다.** 그 결과 **이제 포플라는 마무리만 남겨 두고 있습니다.**",
+          "이번 소식의 수치와 사진은 모두 **M4 Pro 컷칩 MacBook**에서 테스트한 결과입니다.",
+          "## DirectX 11: D3DMetal에 버금가는 수준",
+          "DirectX 11 게임은 킹덤컴으로 테스트했습니다. 지난 소식 때 50 FPS 안팎이던 게임 플레이 화면이 지금은 **90 FPS** 안팎으로 나오면서, **D3DMetal에 버금가는 수준까지 올라왔습니다.**",
+          "## DirectX 12: 얼추 플레이 가능한 수준",
+          "DirectX 12 게임은 **PSO 처리 방식을 비롯한 여러 구조를 개선하면서** 성능을 끌어올리고 있습니다. 지난 소식 때는 실행되는 데 의의가 있는 수준이었다면, 지금은 **얼추 플레이할 수 있는 수준까지 올라왔습니다.** 프라그마타와 스텔라 블레이드로 테스트했고, 프라그마타는 20~30 FPS 안팎, 스텔라 블레이드는 50 FPS 안팎으로 플레이할 수 있습니다.",
+          "## 남은 과제: DLSS4",
+          "남은 과제는 DLSS4입니다. 게임마다 나타나는 증상이 조금씩 다릅니다.",
+          "프라그마타에서는 DLSS4를 켜면 **오히려 프레임이 떨어집니다.** 메인 메뉴는 약 12.5 FPS, 게임 플레이 화면은 약 13.8 FPS까지 내려가고, 메인 메뉴에서는 **머리카락 같은 효과에 스텐실 문제**도 보입니다.",
+          "스텔라 블레이드는 DLSS4를 켜면 **90 FPS 가까이** 나올 만큼 효과를 보고 있지만, 머리카락이나 풀처럼 촘촘한 부분이 깨져 보이는 **화면 아티팩트가 일부 남아 있습니다.**",
+          "## Wine 업데이트와 앱 디자인 변경도 함께",
+          "포플라 마무리와 함께 **Wine 업데이트와 앱 디자인 변경**도 같이 진행하고 있습니다.",
+          "## 12월 안에 선보일 예정입니다",
+          "**DLSS4 문제와 남은 최적화를 조금만 더 다듬으면, 12월 안에는 포플라를 선보일 수 있을 것으로 예상합니다.** 마무리되는 대로 다시 소식 전해 드리겠습니다.",
+          "기다려 주시고 응원해 주셔서 감사합니다.",
+          "그리고 별도로 개발 중인 게임 **Bonnie&Clyde: GrayLine**의 뮤직비디오입니다. 감상해 주세요!"
+        ],
+        "en": [
+          "Following the last update, here is news on Fopla’s final stretch.",
+          "Last time, I shared that the same main menu scene had gone from about **0.9 FPS** to around **50 FPS**, and that Kingdom Come gameplay was running at around 50 FPS. I’ve kept optimizing nonstop since then. So far, **I’ve changed the design dozens of times and run more than 500 tests.** As a result, **only the finishing work on Fopla remains.**",
+          "All numbers and screenshots in this update were tested on **a MacBook with a binned M4 Pro chip.**",
+          "## DirectX 11: on par with D3DMetal",
+          "I tested DirectX 11 with Kingdom Come. Gameplay that ran at around 50 FPS at the last update now runs at around **90 FPS**, bringing it **on par with D3DMetal.**",
+          "## DirectX 12: roughly playable",
+          "For DirectX 12, I’m raising performance **by improving the PSO handling and several other parts of the architecture.** At the last update, it was notable just that games ran. Now they are **roughly playable.** I tested with Pragmata and Stellar Blade: Pragmata plays at around 20 to 30 FPS, and Stellar Blade at around 50 FPS.",
+          "## What remains: DLSS4",
+          "What remains is DLSS4. The symptoms differ a little from game to game.",
+          "In Pragmata, turning on DLSS4 **actually lowers the frame rate.** The main menu drops to about 12.5 FPS and gameplay to about 13.8 FPS, and the main menu also shows **a stencil problem with effects such as hair.**",
+          "In Stellar Blade, DLSS4 helps enough to reach **close to 90 FPS**, but **some rendering artifacts remain**, with fine detail such as hair and grass looking broken.",
+          "## Wine update and app redesign underway",
+          "Alongside finishing Fopla, I’m also working on **a Wine update and an app design change.**",
+          "## Expected within December",
+          "**With a little more work on the DLSS4 issues and the remaining optimization, I expect to release Fopla within December.** I’ll share more as soon as it’s done.",
+          "Thank you for waiting and for your support.",
+          "And here is the music video for **Bonnie&Clyde: GrayLine**, a game I’m developing separately. I hope you enjoy it!"
+        ],
+        "de": [
+          "Nach dem letzten Update gibt es nun Neuigkeiten zur Zielgeraden von Fopla.",
+          "Beim letzten Mal habe ich berichtet, dass dieselbe Hauptmenü-Szene von etwa **0,9 FPS** auf rund **50 FPS** gestiegen ist und das Gameplay von Kingdom Come bei rund 50 FPS lag. Seitdem habe ich ohne Pause weiter optimiert. Bisher **habe ich das Design dutzende Male geändert und über 500 Tests durchgeführt.** Das Ergebnis: **Bei Fopla fehlt jetzt nur noch der Feinschliff.**",
+          "Alle Werte und Screenshots in diesem Update stammen von **einem MacBook mit einem beschnittenen M4-Pro-Chip.**",
+          "## DirectX 11: auf Augenhöhe mit D3DMetal",
+          "DirectX 11 habe ich mit Kingdom Come getestet. Das Gameplay, das beim letzten Update bei rund 50 FPS lag, läuft jetzt mit rund **90 FPS** und ist damit **auf Augenhöhe mit D3DMetal.**",
+          "## DirectX 12: halbwegs spielbar",
+          "Bei DirectX 12 steigere ich die Leistung, **indem ich die PSO-Verarbeitung und weitere Teile der Architektur verbessere.** Beim letzten Update war es schon bemerkenswert, dass die Spiele überhaupt liefen. Jetzt sind sie **halbwegs spielbar.** Getestet habe ich mit Pragmata und Stellar Blade: Pragmata läuft mit rund 20 bis 30 FPS, Stellar Blade mit rund 50 FPS.",
+          "## Was noch fehlt: DLSS4",
+          "Was noch fehlt, ist DLSS4. Die Symptome unterscheiden sich von Spiel zu Spiel etwas.",
+          "In Pragmata **sinkt die Bildrate mit DLSS4 sogar.** Das Hauptmenü fällt auf etwa 12,5 FPS und das Gameplay auf etwa 13,8 FPS, und im Hauptmenü zeigt sich außerdem **ein Stencil-Problem bei Effekten wie Haaren.**",
+          "In Stellar Blade bringt DLSS4 so viel, dass **fast 90 FPS** erreicht werden, aber **einige Bildfehler bleiben**: Feine Details wie Haare und Gras wirken zerbrochen.",
+          "## Wine-Update und neues App-Design in Arbeit",
+          "Neben dem Abschluss von Fopla arbeite ich auch an **einem Wine-Update und einer Änderung des App-Designs.**",
+          "## Voraussichtlich noch im Dezember",
+          "**Mit etwas mehr Arbeit an den DLSS4-Problemen und der restlichen Optimierung rechne ich damit, Fopla noch im Dezember zu veröffentlichen.** Sobald es fertig ist, melde ich mich wieder.",
+          "Danke fürs Warten und für eure Unterstützung.",
+          "Und hier ist das Musikvideo zu **Bonnie&Clyde: GrayLine**, einem Spiel, das ich separat entwickle. Viel Spaß beim Anschauen!"
+        ],
+        "es": [
+          "Tras la última novedad, os traigo noticias de la recta final de Fopla.",
+          "La última vez conté que la misma escena del menú principal había pasado de unos **0,9 FPS** a unos **50 FPS**, y que el juego en Kingdom Come rondaba los 50 FPS. Desde entonces he seguido optimizando sin parar. Hasta ahora **he cambiado el diseño decenas de veces y he hecho más de 500 pruebas.** Como resultado, **a Fopla solo le faltan los últimos retoques.**",
+          "Todas las cifras y capturas de esta novedad se han probado en **un MacBook con un chip M4 Pro recortado.**",
+          "## DirectX 11: a la altura de D3DMetal",
+          "He probado DirectX 11 con Kingdom Come. El juego, que en la última novedad rondaba los 50 FPS, ahora va a unos **90 FPS**, lo que lo pone **a la altura de D3DMetal.**",
+          "## DirectX 12: más o menos jugable",
+          "En DirectX 12 estoy subiendo el rendimiento **mejorando la gestión de PSO y otras partes de la arquitectura.** En la última novedad ya era destacable que los juegos arrancaran. Ahora son **más o menos jugables.** Lo he probado con Pragmata y Stellar Blade: Pragmata se juega a unos 20 o 30 FPS y Stellar Blade a unos 50 FPS.",
+          "## Lo que queda: DLSS4",
+          "Lo que queda es DLSS4. Los síntomas varían un poco según el juego.",
+          "En Pragmata, activar DLSS4 **en realidad baja la tasa de fotogramas.** El menú principal cae a unos 12,5 FPS y el juego a unos 13,8 FPS, y en el menú principal también aparece **un problema de stencil en efectos como el pelo.**",
+          "En Stellar Blade, DLSS4 ayuda lo suficiente para llegar **cerca de los 90 FPS**, pero **quedan algunos artefactos visuales**: los detalles finos como el pelo y la hierba se ven rotos.",
+          "## Actualización de Wine y nuevo diseño de la app en marcha",
+          "Además de terminar Fopla, también estoy trabajando en **una actualización de Wine y un cambio en el diseño de la app.**",
+          "## Previsto para diciembre",
+          "**Con un poco más de trabajo en los problemas de DLSS4 y en la optimización pendiente, espero lanzar Fopla dentro de diciembre.** Os contaré más en cuanto esté listo.",
+          "Gracias por esperar y por vuestro apoyo.",
+          "Y aquí tenéis el videoclip de **Bonnie&Clyde: GrayLine**, un juego que estoy desarrollando por separado. ¡Espero que os guste!"
+        ],
+        "fr": [
+          "Après la dernière actualité, voici des nouvelles de la dernière ligne droite de Fopla.",
+          "La dernière fois, je vous annonçais que la même scène du menu principal était passée d’environ **0,9 FPS** à environ **50 FPS**, et que le jeu dans Kingdom Come tournait autour de 50 FPS. Depuis, j’ai continué à optimiser sans relâche. À ce jour, **j’ai modifié la conception des dizaines de fois et mené plus de 500 tests.** Résultat : **il ne reste plus que les finitions sur Fopla.**",
+          "Tous les chiffres et captures de cette actualité ont été obtenus sur **un MacBook équipé d’une puce M4 Pro d’entrée de gamme.**",
+          "## DirectX 11 : au niveau de D3DMetal",
+          "J’ai testé DirectX 11 avec Kingdom Come. Le jeu, qui tournait autour de 50 FPS lors de la dernière actualité, atteint maintenant environ **90 FPS**, ce qui le place **au niveau de D3DMetal.**",
+          "## DirectX 12 : à peu près jouable",
+          "Pour DirectX 12, j’améliore les performances **en revoyant la gestion des PSO et plusieurs autres parties de l’architecture.** Lors de la dernière actualité, le simple fait que les jeux se lancent était déjà notable. Ils sont désormais **à peu près jouables.** J’ai testé avec Pragmata et Stellar Blade : Pragmata tourne autour de 20 à 30 FPS, et Stellar Blade autour de 50 FPS.",
+          "## Ce qu’il reste : DLSS4",
+          "Ce qu’il reste, c’est DLSS4. Les symptômes varient un peu selon les jeux.",
+          "Dans Pragmata, activer DLSS4 **fait en réalité baisser la fréquence d’images.** Le menu principal tombe à environ 12,5 FPS et le jeu à environ 13,8 FPS, et le menu principal présente aussi **un problème de stencil sur des effets comme les cheveux.**",
+          "Dans Stellar Blade, DLSS4 aide assez pour approcher **les 90 FPS**, mais **quelques artefacts visuels subsistent** : les détails fins comme les cheveux et l’herbe paraissent cassés.",
+          "## Mise à jour de Wine et nouveau design de l’app en cours",
+          "En parallèle de la finalisation de Fopla, je travaille aussi sur **une mise à jour de Wine et un changement du design de l’app.**",
+          "## Prévu pour décembre",
+          "**Avec encore un peu de travail sur les problèmes de DLSS4 et l’optimisation restante, je pense pouvoir sortir Fopla en décembre.** Je vous tiens au courant dès que c’est prêt.",
+          "Merci de votre patience et de votre soutien.",
+          "Et voici le clip de **Bonnie&Clyde: GrayLine**, un jeu que je développe à côté. Bon visionnage !"
+        ],
+        "ja": [
+          "前回のお知らせに続き、Foplaの最終段階についてお伝えします。",
+          "前回は、同じメインメニュー画面が約**0.9 FPS**から**50 FPS**程度まで、キングダムカムのゲームプレイ画面が50 FPS前後まで上がったことをお伝えしました。その後も休まず最適化を続けてきました。これまでに**設計を数十回見直し、テストも500回以上行いました。** その結果、**Foplaは仕上げを残すのみとなりました。**",
+          "今回の数値とスクリーンショットは、すべて**M4 Proの下位チップを搭載したMacBook**でテストした結果です。",
+          "## DirectX 11：D3DMetalに匹敵する水準",
+          "DirectX 11はキングダムカムでテストしました。前回50 FPS前後だったゲームプレイ画面が今では**90 FPS**前後で動き、**D3DMetalに匹敵する水準まで上がりました。**",
+          "## DirectX 12：おおむねプレイ可能な水準",
+          "DirectX 12は、**PSOの処理方式をはじめとする複数の構造を改善しながら**性能を引き上げています。前回は動くこと自体に意味がある段階でしたが、今では**おおむねプレイできる水準まで上がりました。** プラグマタとステラーブレイドでテストし、プラグマタは20〜30 FPS前後、ステラーブレイドは50 FPS前後でプレイできます。",
+          "## 残る課題：DLSS4",
+          "残る課題はDLSS4です。ゲームによって症状が少しずつ異なります。",
+          "プラグマタでは、DLSS4をオンにすると**かえってフレームレートが下がります。** メインメニューは約12.5 FPS、ゲームプレイ画面は約13.8 FPSまで落ち、メインメニューでは**髪の毛のようなエフェクトにステンシルの問題**も見られます。",
+          "ステラーブレイドでは、DLSS4をオンにすると**90 FPS近く**出るほど効果が出ていますが、髪の毛や草のような細かい部分が崩れて見える**描画アーティファクトが一部残っています。**",
+          "## Wineのアップデートとアプリのデザイン変更も並行して",
+          "Foplaの仕上げと並行して、**Wineのアップデートとアプリのデザイン変更**も進めています。",
+          "## 12月中にお届けする予定です",
+          "**DLSS4の問題と残りの最適化をもう少し詰めれば、12月中にはFoplaをお届けできる見込みです。** 完成し次第、改めてお知らせします。",
+          "お待ちいただき、応援してくださりありがとうございます。",
+          "そして、別途開発中のゲーム**Bonnie&Clyde: GrayLine**のミュージックビデオです。ぜひご覧ください！"
+        ],
+        "zh-Hans": [
+          "继上次分享之后，这次带来 Fopla 最后冲刺阶段的消息。",
+          "上次我分享过，同一个主菜单画面从约 **0.9 FPS** 提升到约 **50 FPS**，《天国：拯救》的游戏画面也达到 50 FPS 左右。此后我一直没有停下优化。到目前为止，**我已经修改设计几十次，测试也超过 500 次。** 因此，**Fopla 现在只剩最后的收尾工作。**",
+          "本次分享中的数据和截图，全部是在**搭载 M4 Pro 低配版芯片的 MacBook** 上测试的结果。",
+          "## DirectX 11：媲美 D3DMetal",
+          "DirectX 11 用《天国：拯救》进行了测试。上次 50 FPS 左右的游戏画面，现在可以跑到 **90 FPS** 左右，**已达到可媲美 D3DMetal 的水平。**",
+          "## DirectX 12：基本可玩",
+          "DirectX 12 方面，我正在**改进 PSO 处理方式等多处架构**来提升性能。上次还处于能运行就有意义的阶段，现在已经**基本达到可玩水平。** 我用《识质存在》和《剑星》进行了测试，《识质存在》约 20 到 30 FPS，《剑星》约 50 FPS 即可游玩。",
+          "## 剩余课题：DLSS4",
+          "剩下的课题是 DLSS4。不同游戏出现的症状略有不同。",
+          "在《识质存在》中，开启 DLSS4 后**帧率反而下降。** 主菜单降到约 12.5 FPS，游戏画面降到约 13.8 FPS，主菜单中还出现了**头发等效果的模板缓冲问题。**",
+          "在《剑星》中，开启 DLSS4 后效果明显，可以达到**接近 90 FPS**，但头发、草丛等细密部分看起来破碎，**仍残留部分画面瑕疵。**",
+          "## Wine 更新与 App 设计调整同步进行",
+          "在收尾 Fopla 的同时，我也在进行 **Wine 更新和 App 设计调整。**",
+          "## 预计 12 月内推出",
+          "**只要再稍微打磨 DLSS4 问题和剩余的优化，预计 12 月内就能推出 Fopla。** 完成后会再告诉大家。",
+          "感谢大家的耐心等待与支持。",
+          "另外，这是我另行开发的游戏 **Bonnie&Clyde: GrayLine** 的音乐视频。欢迎观看！"
+        ],
+        "zh-Hant": [
+          "繼上次分享之後，這次帶來 Fopla 最後衝刺階段的消息。",
+          "上次我分享過，同一個主選單畫面從約 **0.9 FPS** 提升到約 **50 FPS**，《天國：拯救》的遊戲畫面也達到 50 FPS 左右。此後我一直沒有停下最佳化。到目前為止，**我已經修改設計數十次，測試也超過 500 次。** 因此，**Fopla 現在只剩最後的收尾工作。**",
+          "本次分享中的數據和截圖，全部是在**搭載 M4 Pro 低階版晶片的 MacBook** 上測試的結果。",
+          "## DirectX 11：媲美 D3DMetal",
+          "DirectX 11 用《天國：拯救》進行了測試。上次 50 FPS 左右的遊戲畫面，現在可以跑到 **90 FPS** 左右，**已達到可媲美 D3DMetal 的水準。**",
+          "## DirectX 12：大致可玩",
+          "DirectX 12 方面，我正在**改進 PSO 處理方式等多處架構**來提升效能。上次還處於能執行就有意義的階段，現在已經**大致達到可玩水準。** 我用《識質存在》和《劍星》進行了測試，《識質存在》約 20 到 30 FPS，《劍星》約 50 FPS 即可遊玩。",
+          "## 剩餘課題：DLSS4",
+          "剩下的課題是 DLSS4。不同遊戲出現的症狀略有不同。",
+          "在《識質存在》中，開啟 DLSS4 後**影格率反而下降。** 主選單降到約 12.5 FPS，遊戲畫面降到約 13.8 FPS，主選單中還出現了**頭髮等效果的模板緩衝問題。**",
+          "在《劍星》中，開啟 DLSS4 後效果明顯，可以達到**接近 90 FPS**，但頭髮、草叢等細密部分看起來破碎，**仍殘留部分畫面瑕疵。**",
+          "## Wine 更新與 App 設計調整同步進行",
+          "在收尾 Fopla 的同時，我也在進行 **Wine 更新和 App 設計調整。**",
+          "## 預計 12 月內推出",
+          "**只要再稍微打磨 DLSS4 問題和剩餘的最佳化，預計 12 月內就能推出 Fopla。** 完成後會再告訴大家。",
+          "感謝大家的耐心等候與支持。",
+          "另外，這是我另行開發的遊戲 **Bonnie&Clyde: GrayLine** 的音樂影片。歡迎觀看！"
+        ]
+      },
+      "images": [
+        {
+          "src": "site-assets/announcements/fopla-final-stretch-20261215-kingdom-come-90-fps.jpg",
+          "width": 1920,
+          "height": 1200,
+          "afterParagraph": 4,
+          "caption": {
+            "ko": "킹덤컴 — 약 90.4 FPS",
+            "en": "Kingdom Come — about 90.4 FPS",
+            "de": "Kingdom Come — etwa 90,4 FPS",
+            "es": "Kingdom Come — unos 90,4 FPS",
+            "fr": "Kingdom Come — environ 90,4 FPS",
+            "ja": "キングダムカム — 約90.4 FPS",
+            "zh-Hans": "《天国：拯救》 — 约 90.4 FPS",
+            "zh-Hant": "《天國：拯救》 — 約 90.4 FPS"
+          },
+          "alt": {
+            "ko": "Fopla Frame Check: 킹덤컴 — 약 90.4 FPS",
+            "en": "Fopla Frame Check: Kingdom Come — about 90.4 FPS",
+            "de": "Fopla Frame Check: Kingdom Come — etwa 90,4 FPS",
+            "es": "Fopla Frame Check: Kingdom Come — unos 90,4 FPS",
+            "fr": "Fopla Frame Check: Kingdom Come — environ 90,4 FPS",
+            "ja": "Fopla Frame Check: キングダムカム — 約90.4 FPS",
+            "zh-Hans": "Fopla Frame Check: 《天国：拯救》 — 约 90.4 FPS",
+            "zh-Hant": "Fopla Frame Check: 《天國：拯救》 — 約 90.4 FPS"
+          }
+        },
+        {
+          "src": "site-assets/announcements/fopla-final-stretch-20261215-pragmata-30-fps.jpg",
+          "width": 1920,
+          "height": 1247,
+          "afterParagraph": 6,
+          "caption": {
+            "ko": "프라그마타 — 약 30.2 FPS",
+            "en": "Pragmata — about 30.2 FPS",
+            "de": "Pragmata — etwa 30,2 FPS",
+            "es": "Pragmata — unos 30,2 FPS",
+            "fr": "Pragmata — environ 30,2 FPS",
+            "ja": "プラグマタ — 約30.2 FPS",
+            "zh-Hans": "《识质存在》 — 约 30.2 FPS",
+            "zh-Hant": "《識質存在》 — 約 30.2 FPS"
+          },
+          "alt": {
+            "ko": "Fopla Frame Check: 프라그마타 — 약 30.2 FPS",
+            "en": "Fopla Frame Check: Pragmata — about 30.2 FPS",
+            "de": "Fopla Frame Check: Pragmata — etwa 30,2 FPS",
+            "es": "Fopla Frame Check: Pragmata — unos 30,2 FPS",
+            "fr": "Fopla Frame Check: Pragmata — environ 30,2 FPS",
+            "ja": "Fopla Frame Check: プラグマタ — 約30.2 FPS",
+            "zh-Hans": "Fopla Frame Check: 《识质存在》 — 约 30.2 FPS",
+            "zh-Hant": "Fopla Frame Check: 《識質存在》 — 約 30.2 FPS"
+          }
+        },
+        {
+          "src": "site-assets/announcements/fopla-final-stretch-20261215-pragmata-16-fps.jpg",
+          "width": 1920,
+          "height": 1247,
+          "afterParagraph": 6,
+          "caption": {
+            "ko": "프라그마타 — 약 16.3 FPS",
+            "en": "Pragmata — about 16.3 FPS",
+            "de": "Pragmata — etwa 16,3 FPS",
+            "es": "Pragmata — unos 16,3 FPS",
+            "fr": "Pragmata — environ 16,3 FPS",
+            "ja": "プラグマタ — 約16.3 FPS",
+            "zh-Hans": "《识质存在》 — 约 16.3 FPS",
+            "zh-Hant": "《識質存在》 — 約 16.3 FPS"
+          },
+          "alt": {
+            "ko": "Fopla Frame Check: 프라그마타 — 약 16.3 FPS",
+            "en": "Fopla Frame Check: Pragmata — about 16.3 FPS",
+            "de": "Fopla Frame Check: Pragmata — etwa 16,3 FPS",
+            "es": "Fopla Frame Check: Pragmata — unos 16,3 FPS",
+            "fr": "Fopla Frame Check: Pragmata — environ 16,3 FPS",
+            "ja": "Fopla Frame Check: プラグマタ — 約16.3 FPS",
+            "zh-Hans": "Fopla Frame Check: 《识质存在》 — 约 16.3 FPS",
+            "zh-Hant": "Fopla Frame Check: 《識質存在》 — 約 16.3 FPS"
+          }
+        },
+        {
+          "src": "site-assets/announcements/fopla-final-stretch-20261215-stellar-blade-51-fps.jpg",
+          "width": 1920,
+          "height": 1247,
+          "afterParagraph": 6,
+          "caption": {
+            "ko": "스텔라 블레이드 — 약 51.5 FPS",
+            "en": "Stellar Blade — about 51.5 FPS",
+            "de": "Stellar Blade — etwa 51,5 FPS",
+            "es": "Stellar Blade — unos 51,5 FPS",
+            "fr": "Stellar Blade — environ 51,5 FPS",
+            "ja": "ステラーブレイド — 約51.5 FPS",
+            "zh-Hans": "《剑星》 — 约 51.5 FPS",
+            "zh-Hant": "《劍星》 — 約 51.5 FPS"
+          },
+          "alt": {
+            "ko": "Fopla Frame Check: 스텔라 블레이드 — 약 51.5 FPS",
+            "en": "Fopla Frame Check: Stellar Blade — about 51.5 FPS",
+            "de": "Fopla Frame Check: Stellar Blade — etwa 51,5 FPS",
+            "es": "Fopla Frame Check: Stellar Blade — unos 51,5 FPS",
+            "fr": "Fopla Frame Check: Stellar Blade — environ 51,5 FPS",
+            "ja": "Fopla Frame Check: ステラーブレイド — 約51.5 FPS",
+            "zh-Hans": "Fopla Frame Check: 《剑星》 — 约 51.5 FPS",
+            "zh-Hant": "Fopla Frame Check: 《劍星》 — 約 51.5 FPS"
+          }
+        },
+        {
+          "src": "site-assets/announcements/fopla-final-stretch-20261215-pragmata-dlss4-menu-12-fps.jpg",
+          "width": 1920,
+          "height": 1247,
+          "afterParagraph": 9,
+          "caption": {
+            "ko": "프라그마타, DLSS4 켬, 메인 메뉴 — 약 12.5 FPS",
+            "en": "Pragmata, DLSS4 on, main menu — about 12.5 FPS",
+            "de": "Pragmata, DLSS4 an, Hauptmenü — etwa 12,5 FPS",
+            "es": "Pragmata, DLSS4 activado, menú principal — unos 12,5 FPS",
+            "fr": "Pragmata, DLSS4 activé, menu principal — environ 12,5 FPS",
+            "ja": "プラグマタ、DLSS4オン、メインメニュー — 約12.5 FPS",
+            "zh-Hans": "《识质存在》，开启 DLSS4，主菜单 — 约 12.5 FPS",
+            "zh-Hant": "《識質存在》，開啟 DLSS4，主選單 — 約 12.5 FPS"
+          },
+          "alt": {
+            "ko": "Fopla Frame Check: 프라그마타, DLSS4 켬, 메인 메뉴 — 약 12.5 FPS",
+            "en": "Fopla Frame Check: Pragmata, DLSS4 on, main menu — about 12.5 FPS",
+            "de": "Fopla Frame Check: Pragmata, DLSS4 an, Hauptmenü — etwa 12,5 FPS",
+            "es": "Fopla Frame Check: Pragmata, DLSS4 activado, menú principal — unos 12,5 FPS",
+            "fr": "Fopla Frame Check: Pragmata, DLSS4 activé, menu principal — environ 12,5 FPS",
+            "ja": "Fopla Frame Check: プラグマタ、DLSS4オン、メインメニュー — 約12.5 FPS",
+            "zh-Hans": "Fopla Frame Check: 《识质存在》，开启 DLSS4，主菜单 — 约 12.5 FPS",
+            "zh-Hant": "Fopla Frame Check: 《識質存在》，開啟 DLSS4，主選單 — 約 12.5 FPS"
+          }
+        },
+        {
+          "src": "site-assets/announcements/fopla-final-stretch-20261215-pragmata-dlss4-13-fps.jpg",
+          "width": 1920,
+          "height": 1247,
+          "afterParagraph": 9,
+          "caption": {
+            "ko": "프라그마타, DLSS4 켬, 게임 플레이 — 약 13.8 FPS",
+            "en": "Pragmata, DLSS4 on, gameplay — about 13.8 FPS",
+            "de": "Pragmata, DLSS4 an, Gameplay — etwa 13,8 FPS",
+            "es": "Pragmata, DLSS4 activado, juego — unos 13,8 FPS",
+            "fr": "Pragmata, DLSS4 activé, en jeu — environ 13,8 FPS",
+            "ja": "プラグマタ、DLSS4オン、ゲームプレイ — 約13.8 FPS",
+            "zh-Hans": "《识质存在》，开启 DLSS4，游戏画面 — 约 13.8 FPS",
+            "zh-Hant": "《識質存在》，開啟 DLSS4，遊戲畫面 — 約 13.8 FPS"
+          },
+          "alt": {
+            "ko": "Fopla Frame Check: 프라그마타, DLSS4 켬, 게임 플레이 — 약 13.8 FPS",
+            "en": "Fopla Frame Check: Pragmata, DLSS4 on, gameplay — about 13.8 FPS",
+            "de": "Fopla Frame Check: Pragmata, DLSS4 an, Gameplay — etwa 13,8 FPS",
+            "es": "Fopla Frame Check: Pragmata, DLSS4 activado, juego — unos 13,8 FPS",
+            "fr": "Fopla Frame Check: Pragmata, DLSS4 activé, en jeu — environ 13,8 FPS",
+            "ja": "Fopla Frame Check: プラグマタ、DLSS4オン、ゲームプレイ — 約13.8 FPS",
+            "zh-Hans": "Fopla Frame Check: 《识质存在》，开启 DLSS4，游戏画面 — 约 13.8 FPS",
+            "zh-Hant": "Fopla Frame Check: 《識質存在》，開啟 DLSS4，遊戲畫面 — 約 13.8 FPS"
+          }
+        },
+        {
+          "src": "site-assets/announcements/fopla-final-stretch-20261215-stellar-blade-dlss4-90-fps.jpg",
+          "width": 1920,
+          "height": 1247,
+          "afterParagraph": 10,
+          "caption": {
+            "ko": "스텔라 블레이드, DLSS4 켬 — 약 90.7 FPS",
+            "en": "Stellar Blade, DLSS4 on — about 90.7 FPS",
+            "de": "Stellar Blade, DLSS4 an — etwa 90,7 FPS",
+            "es": "Stellar Blade, DLSS4 activado — unos 90,7 FPS",
+            "fr": "Stellar Blade, DLSS4 activé — environ 90,7 FPS",
+            "ja": "ステラーブレイド、DLSS4オン — 約90.7 FPS",
+            "zh-Hans": "《剑星》，开启 DLSS4 — 约 90.7 FPS",
+            "zh-Hant": "《劍星》，開啟 DLSS4 — 約 90.7 FPS"
+          },
+          "alt": {
+            "ko": "Fopla Frame Check: 스텔라 블레이드, DLSS4 켬 — 약 90.7 FPS",
+            "en": "Fopla Frame Check: Stellar Blade, DLSS4 on — about 90.7 FPS",
+            "de": "Fopla Frame Check: Stellar Blade, DLSS4 an — etwa 90,7 FPS",
+            "es": "Fopla Frame Check: Stellar Blade, DLSS4 activado — unos 90,7 FPS",
+            "fr": "Fopla Frame Check: Stellar Blade, DLSS4 activé — environ 90,7 FPS",
+            "ja": "Fopla Frame Check: ステラーブレイド、DLSS4オン — 約90.7 FPS",
+            "zh-Hans": "Fopla Frame Check: 《剑星》，开启 DLSS4 — 约 90.7 FPS",
+            "zh-Hant": "Fopla Frame Check: 《劍星》，開啟 DLSS4 — 約 90.7 FPS"
+          }
+        },
+        {
+          "src": "site-assets/announcements/fopla-final-stretch-20261215-stellar-blade-dlss4-86-fps.jpg",
+          "width": 1920,
+          "height": 1247,
+          "afterParagraph": 10,
+          "caption": {
+            "ko": "스텔라 블레이드, DLSS4 켬 — 약 86.8 FPS",
+            "en": "Stellar Blade, DLSS4 on — about 86.8 FPS",
+            "de": "Stellar Blade, DLSS4 an — etwa 86,8 FPS",
+            "es": "Stellar Blade, DLSS4 activado — unos 86,8 FPS",
+            "fr": "Stellar Blade, DLSS4 activé — environ 86,8 FPS",
+            "ja": "ステラーブレイド、DLSS4オン — 約86.8 FPS",
+            "zh-Hans": "《剑星》，开启 DLSS4 — 约 86.8 FPS",
+            "zh-Hant": "《劍星》，開啟 DLSS4 — 約 86.8 FPS"
+          },
+          "alt": {
+            "ko": "Fopla Frame Check: 스텔라 블레이드, DLSS4 켬 — 약 86.8 FPS",
+            "en": "Fopla Frame Check: Stellar Blade, DLSS4 on — about 86.8 FPS",
+            "de": "Fopla Frame Check: Stellar Blade, DLSS4 an — etwa 86,8 FPS",
+            "es": "Fopla Frame Check: Stellar Blade, DLSS4 activado — unos 86,8 FPS",
+            "fr": "Fopla Frame Check: Stellar Blade, DLSS4 activé — environ 86,8 FPS",
+            "ja": "Fopla Frame Check: ステラーブレイド、DLSS4オン — 約86.8 FPS",
+            "zh-Hans": "Fopla Frame Check: 《剑星》，开启 DLSS4 — 约 86.8 FPS",
+            "zh-Hant": "Fopla Frame Check: 《劍星》，開啟 DLSS4 — 約 86.8 FPS"
+          }
+        },
+        {
+          "src": "site-assets/announcements/fopla-final-stretch-20261215-stellar-blade-dlss4-88-fps.jpg",
+          "width": 1920,
+          "height": 1247,
+          "afterParagraph": 10,
+          "caption": {
+            "ko": "스텔라 블레이드, DLSS4 켬 — 약 88.2 FPS",
+            "en": "Stellar Blade, DLSS4 on — about 88.2 FPS",
+            "de": "Stellar Blade, DLSS4 an — etwa 88,2 FPS",
+            "es": "Stellar Blade, DLSS4 activado — unos 88,2 FPS",
+            "fr": "Stellar Blade, DLSS4 activé — environ 88,2 FPS",
+            "ja": "ステラーブレイド、DLSS4オン — 約88.2 FPS",
+            "zh-Hans": "《剑星》，开启 DLSS4 — 约 88.2 FPS",
+            "zh-Hant": "《劍星》，開啟 DLSS4 — 約 88.2 FPS"
+          },
+          "alt": {
+            "ko": "Fopla Frame Check: 스텔라 블레이드, DLSS4 켬 — 약 88.2 FPS",
+            "en": "Fopla Frame Check: Stellar Blade, DLSS4 on — about 88.2 FPS",
+            "de": "Fopla Frame Check: Stellar Blade, DLSS4 an — etwa 88,2 FPS",
+            "es": "Fopla Frame Check: Stellar Blade, DLSS4 activado — unos 88,2 FPS",
+            "fr": "Fopla Frame Check: Stellar Blade, DLSS4 activé — environ 88,2 FPS",
+            "ja": "Fopla Frame Check: ステラーブレイド、DLSS4オン — 約88.2 FPS",
+            "zh-Hans": "Fopla Frame Check: 《剑星》，开启 DLSS4 — 约 88.2 FPS",
+            "zh-Hant": "Fopla Frame Check: 《劍星》，開啟 DLSS4 — 約 88.2 FPS"
+          }
+        }
+      ],
+      "video": {
+        "youtubeId": "0drpGj8dYcM",
+        "title": "Bonnie&Clyde: GrayLine Music Video",
+        "poster": "site-assets/announcements/fopla-final-stretch-20261215-grayline-mv-poster.jpg",
+        "afterParagraph": 16
+      },
+      "href": "updates.html#update-forgeplay-fopla-final-stretch-20261215"
+    },
     {
       "id": "forgeplayvp-app-store-release-20261201",
       "type": "release",
       "publishedAt": "2026-12-01",
-      "featured": true,
+      "featured": false,
       "titles": {
         "ko": "Vision Pro용 ForgePlayVP가 App Store에 출시되었습니다.",
         "en": "ForgePlayVP for Vision Pro is now on the App Store",
