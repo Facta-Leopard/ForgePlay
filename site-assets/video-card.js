@@ -3,7 +3,7 @@
   // Only a click creates the third-party player. No video files or remote thumbnails are hosted.
   const locales=['ko','en','de','es','fr','ja','zh-Hans','zh-Hant'];
   const copy={
-    play:['시연 영상 재생','Play demo','Demo abspielen','Reproducir demostración','Lire la démonstration','デモ動画を再生','播放演示','播放示範'],
+    play:['영상 재생','Play video','Video abspielen','Reproducir vídeo','Lire la vidéo','動画を再生','播放视频','播放影片'],
     youtube:['YouTube에서 보기','Watch on YouTube','Auf YouTube ansehen','Ver en YouTube','Voir sur YouTube','YouTubeで見る','在 YouTube 观看','在 YouTube 觀看'],
     privacy:['재생을 누르면 YouTube 플레이어가 로드됩니다.','The YouTube player loads only when you press play.','Der YouTube-Player wird erst beim Abspielen geladen.','El reproductor de YouTube se carga al pulsar reproducir.','Le lecteur YouTube ne se charge que lorsque vous lancez la lecture.','再生を押すとYouTubeプレーヤーを読み込みます。','点击播放后才会加载 YouTube 播放器。','按下播放後才會載入 YouTube 播放器。']
   };
