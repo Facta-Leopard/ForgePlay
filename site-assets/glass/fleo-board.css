@@ -1,0 +1,40 @@
+/* FLEO board window opened by the top bar Feedback button (glass-shell.js) */
+.fb-modal{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:24px;box-sizing:border-box;border:0;background:transparent;color:var(--label);display:none;align-items:center;justify-content:center;overflow:hidden}
+.fb-modal[open]{display:flex}
+.fb-modal::backdrop{background:rgba(10,12,18,.45);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.fb-card{display:flex;flex-direction:column;width:min(900px,100%);height:min(760px,100%);box-sizing:border-box;padding:14px 14px 14px;border-radius:30px}
+.fb-head{display:flex;align-items:center;gap:10px;padding:2px 2px 12px 12px}
+.fb-title{flex:1;min-width:0;font-size:18px;font-weight:800;letter-spacing:-.02em}
+.fb-gh{font-size:14px;font-weight:600;color:var(--label-2);text-decoration:none;padding:8px 12px;border-radius:999px}
+.fb-gh:hover{color:var(--label);background:color-mix(in srgb,var(--label) 7%,transparent)}
+.fb-x{width:40px;height:40px;flex:none;border:0;border-radius:50%;background:color-mix(in srgb,var(--label) 9%,transparent);color:var(--label);font-size:17px;cursor:pointer}
+.fb-x:hover{background:color-mix(in srgb,var(--label) 15%,transparent)}
+.fb-x:focus-visible,.fb-gh:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.fb-modal .fleo-board{position:relative;flex:1;min-height:0;border-radius:20px;overflow:hidden;background:var(--surface)}
+.fb-modal .fleo-board iframe{display:block;width:100%;height:100%;border:0}
+html.fb-open{overflow:hidden}
+
+/* Dial-up screen shown while the window opens, in the board's own blue screen colours and font */
+.fb-modal .fleo-board{background:#0000aa}
+.fb-dial{position:absolute;inset:0;z-index:1;background:#0000aa;color:#d8d8d8;cursor:pointer;overflow:hidden;font:15px/1.45 "D2Coding","NanumGothicCoding","Nanum Gothic Coding",Consolas,"Courier New",monospace}
+.fb-dial[hidden]{display:none}
+.fb-dial::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(to bottom,rgba(255,255,255,.045) 0 1px,transparent 1px 3px)}
+.fb-scr{max-width:820px;margin:0 auto;padding:8px 10px 12px}
+.fb-bar{display:flex;justify-content:space-between;gap:12px;background:#00aaaa;color:#000;padding:2px 8px;font-weight:700}
+.fb-term{margin:10px 0 0;padding:0 4px;font:inherit;white-space:pre-wrap;text-shadow:0 0 5px rgba(216,216,255,.35)}
+.fb-term .dim{color:#8f9fd8}
+.fb-term .hi{color:#ffff55}
+.fb-term .cy{color:#55ffff}
+.fb-term::after{content:"";display:inline-block;width:.6em;height:1.05em;margin-left:2px;vertical-align:-.15em;background:#ffff55;animation:fb-blink 1s steps(1) infinite}
+@keyframes fb-blink{50%{opacity:0}}
+.fb-dial.out{animation:fb-draw .5s steps(12) forwards}
+@keyframes fb-draw{from{clip-path:inset(0 0 0 0)}to{clip-path:inset(100% 0 0 0)}}
+.fleo-board.fb-crt{animation:fb-crt .3s cubic-bezier(.2,.8,.2,1)}
+@keyframes fb-crt{0%{transform:scale(1,.006);filter:brightness(3)}55%{transform:scale(1,1.015);filter:brightness(1.5)}100%{transform:none;filter:none}}
+@media (prefers-reduced-motion:reduce){.fb-dial{display:none}.fleo-board.fb-crt{animation:none}}
+@media (max-width:600px){
+  .fb-modal{padding:0;align-items:flex-end}
+  .fb-card{width:100%;height:88%;padding:12px 10px calc(10px + env(safe-area-inset-bottom));border-radius:26px 26px 0 0}
+  .fb-modal .fleo-board{border-radius:16px}
+  .fb-dial{font-size:14px}
+}

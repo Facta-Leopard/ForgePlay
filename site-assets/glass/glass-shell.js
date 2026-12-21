@@ -1,7 +1,8 @@
 /* ForgePlay Liquid Glass shell behaviour.
    The top bar and footer are plain HTML in every page (translated by site.js through data-i18n).
    This file adds: the sliding glass lens under the menu, the language list, Fopl's keyring,
-   the floating back-to-top button, and window.FPLens for other button groups and lists. */
+   the floating back-to-top button, the FLEO board window behind the Feedback button,
+   and window.FPLens for other button groups and lists. */
 (() => {
   'use strict';
   const doc = document.documentElement;
@@ -119,6 +120,103 @@
     }));
     document.addEventListener('forgeplay:localechange', sync);
     sync();
+  }
+
+  /* ── Feedback: the top bar button opens the FLEO board in a window.
+     The board is an old dial-up style BBS, so the window opens like a modem call: the screen powers on,
+     the modem dials and connects, then the board is drawn. Click or press a key to skip.
+     The link still goes to GitHub Issues if this script does not run or the visitor opens it in a new tab. ── */
+  const ask = document.querySelector('.navbar .nav-ask');
+  const shellSrc = document.currentScript && document.currentScript.src;
+  if (ask && shellSrc) {
+    const BOARD = 'https://board.129-225-142-139.sslip.io/';
+    const css = document.createElement('link');
+    css.rel = 'stylesheet'; css.href = new URL('fleo-board.css?v=20261221-board3', shellSrc).href;
+    document.head.appendChild(css);
+    const msg = (key, fallback) => (window.ForgePlaySite && window.ForgePlaySite.message(key)) || fallback;
+    // [text, ms per character (0 = all at once), pause after, colour class]
+    const FIRST_CALL = [['ATZ', 45, 220], ['\nOK', 0, 300], ['\nATDT 01410', 60, 260], ['\nDIALING', 0, 120, 'dim'], ['......', 190, 240, 'dim'],
+      ['\nCONNECT 14400/ARQ/V42BIS', 0, 420, 'hi'], ['\n\nFLEO 게시판에 연결되었습니다.', 45, 0, 'cy']];
+    const REDIAL = [['ATDT 01410', 30, 160], ['\nCONNECT 14400', 0, 260, 'hi']];
+    let dlg = null, frame = null, title = null, x = null, board = null, dial = null, term = null;
+    let calls = 0, loaded = false, waiting = false, timer = 0, run = 0;
+    const label = () => {
+      title.textContent = ask.textContent.trim() || msg('glass.navFeedback', 'Feedback');
+      x.setAttribute('aria-label', msg('compat.close', 'Close'));
+    };
+    const stop = () => { run++; clearTimeout(timer); waiting = false; };
+    const reveal = () => {
+      if (dial.hidden || dial.classList.contains('out')) return;
+      stop();
+      if (still) { dial.hidden = true; return; }
+      dial.classList.add('out');
+    };
+    const play = (steps, done) => {
+      const me = ++run;
+      let i = 0, j = 0, span = null;
+      const tick = () => {
+        if (me !== run) return;
+        const step = steps[i];
+        if (!step) { done(); return; }
+        const [line, per, pause, cls] = step;
+        if (!j) { span = document.createElement('span'); if (cls) span.className = cls; term.appendChild(span); }
+        if (!per) j = line.length; else j++;
+        span.textContent = line.slice(0, j);
+        if (j >= line.length) { i++; j = 0; timer = setTimeout(tick, pause); } else timer = setTimeout(tick, per);
+      };
+      tick();
+    };
+    const call = () => {
+      stop();
+      if (still) { dial.hidden = true; return; }
+      term.textContent = '';
+      dial.classList.remove('out');
+      dial.hidden = false;
+      board.classList.remove('fb-crt'); void board.offsetWidth; board.classList.add('fb-crt');
+      const first = calls === 0;
+      const me = run;
+      timer = setTimeout(() => {
+        if (me !== run) return;
+        play(first ? FIRST_CALL : REDIAL, () => {
+          if (loaded) { timer = setTimeout(reveal, 300); return; }
+          waiting = true; timer = setTimeout(reveal, 3000); // never hold the board back for long if it loads slowly
+        });
+      }, 280);
+    };
+    const build = () => {
+      dlg = document.createElement('dialog');
+      dlg.className = 'fb-modal';
+      dlg.setAttribute('aria-labelledby', 'fb-title');
+      dlg.innerHTML = '<div class="fb-card gcard"><div class="fb-head"><strong class="fb-title" id="fb-title"></strong>'
+        + '<a class="fb-gh" href="' + ask.href + '" target="_blank" rel="noopener noreferrer">GitHub ↗</a>'
+        + '<button type="button" class="fb-x"><span aria-hidden="true">✕</span></button></div>'
+        + '<div class="fleo-board"><iframe title="FLEO 게시판" referrerpolicy="no-referrer"></iframe>'
+        + '<div class="fb-dial" aria-hidden="true" hidden><div class="fb-scr"><div class="fb-bar"><span>FLEO 게시판</span><span>접속</span></div>'
+        + '<pre class="fb-term"></pre></div></div></div></div>';
+      document.body.appendChild(dlg);
+      frame = dlg.querySelector('iframe'); title = dlg.querySelector('.fb-title'); x = dlg.querySelector('.fb-x');
+      board = dlg.querySelector('.fleo-board'); dial = dlg.querySelector('.fb-dial'); term = dlg.querySelector('.fb-term');
+      label();
+      document.addEventListener('forgeplay:localechange', label);
+      frame.addEventListener('load', () => { loaded = true; if (waiting) reveal(); });
+      dial.addEventListener('click', reveal);
+      dial.addEventListener('animationend', () => { if (dial.classList.contains('out')) { dial.hidden = true; dial.classList.remove('out'); } });
+      dlg.addEventListener('keydown', (e) => { if (!dial.hidden && !['Tab', 'Escape', 'Shift'].includes(e.key)) reveal(); });
+      x.addEventListener('click', () => dlg.close());
+      dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+      dlg.addEventListener('close', () => { stop(); doc.classList.remove('fb-open'); ask.focus(); });
+    };
+    ask.addEventListener('click', (e) => {
+      if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || typeof HTMLDialogElement !== 'function') return;
+      e.preventDefault();
+      if (!dlg) build();
+      if (!frame.src) frame.src = BOARD; // loads on first open, then stays so a half-written post survives closing
+      doc.classList.add('fb-open');
+      dlg.showModal();
+      x.focus();
+      call();
+      calls++;
+    });
   }
 
   /* ── Back to top ── */
