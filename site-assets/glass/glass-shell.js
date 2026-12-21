@@ -125,6 +125,7 @@
   /* ── Feedback: the top bar button opens the FLEO board in a window.
      The board is an old dial-up style BBS, so the window opens like a modem call: the screen powers on,
      the modem dials and connects, then the board is drawn. Click or press a key to skip.
+     Opening a page at #board (the ForgePlay app's report button uses /ForgePlay/#board) opens the same window.
      The link still goes to GitHub Issues if this script does not run or the visitor opens it in a new tab. ── */
   const ask = document.querySelector('.navbar .nav-ask');
   const shellSrc = document.currentScript && document.currentScript.src;
@@ -204,19 +205,30 @@
       dlg.addEventListener('keydown', (e) => { if (!dial.hidden && !['Tab', 'Escape', 'Shift'].includes(e.key)) reveal(); });
       x.addEventListener('click', () => dlg.close());
       dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
-      dlg.addEventListener('close', () => { stop(); doc.classList.remove('fb-open'); ask.focus(); });
+      dlg.addEventListener('close', () => {
+        stop(); doc.classList.remove('fb-open'); ask.focus();
+        if (location.hash === '#board') history.replaceState(null, '', location.pathname + location.search);
+      });
     };
-    ask.addEventListener('click', (e) => {
-      if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || typeof HTMLDialogElement !== 'function') return;
-      e.preventDefault();
+    const openBoard = () => {
+      if (typeof HTMLDialogElement !== 'function') return false;
       if (!dlg) build();
+      if (dlg.open) return true;
       if (!frame.src) frame.src = BOARD; // loads on first open, then stays so a half-written post survives closing
       doc.classList.add('fb-open');
       dlg.showModal();
       x.focus();
       call();
       calls++;
+      return true;
+    };
+    ask.addEventListener('click', (e) => {
+      if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      if (openBoard()) e.preventDefault();
     });
+    const fromHash = () => { if (location.hash === '#board') openBoard(); };
+    window.addEventListener('hashchange', fromHash);
+    fromHash();
   }
 
   /* ── Back to top ── */
