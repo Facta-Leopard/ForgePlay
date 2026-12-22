@@ -126,24 +126,48 @@
      The board is an old dial-up style BBS, so the window opens like a modem call: the screen powers on,
      the modem dials and connects, then the board is drawn. Click or press a key to skip.
      Opening a page at #board (the ForgePlay app's report button uses /ForgePlay/#board) opens the same window.
+     The board follows the site language: ?lang= on first load, then a fleo-board-lang message on each change,
+     and a language picked in the board's own menu switches the site too.
      The link still goes to GitHub Issues if this script does not run or the visitor opens it in a new tab. ── */
   const ask = document.querySelector('.navbar .nav-ask');
   const shellSrc = document.currentScript && document.currentScript.src;
   if (ask && shellSrc) {
     const BOARD = 'https://board.129-225-142-139.sslip.io/';
+    const BOARD_ORIGIN = new URL(BOARD).origin;
+    const BOARD_LANG = { ko: 'ko', en: 'en', de: 'de', es: 'es', fr: 'fr', ja: 'ja', 'zh-Hans': 'zh', 'zh-Hant': 'zh-TW' };
+    // board title, status while dialling, connected line
+    const DIAL_TEXT = {
+      ko: ['FLEO 게시판', '접속', 'FLEO 게시판에 연결되었습니다.'],
+      en: ['FLEO board', 'Connecting', 'Connected to the FLEO board.'],
+      de: ['FLEO-Board', 'Verbinde', 'Mit dem FLEO-Board verbunden.'],
+      es: ['Tablón de FLEO', 'Conectando', 'Conectado al tablón de FLEO.'],
+      fr: ['Forum FLEO', 'Connexion', 'Connecté au forum FLEO.'],
+      ja: ['FLEO掲示板', '接続中', 'FLEO掲示板に接続しました。'],
+      'zh-Hans': ['FLEO 留言板', '连接中', '已连接到 FLEO 留言板。'],
+      'zh-Hant': ['FLEO 留言板', '連線中', '已連線到 FLEO 留言板。']
+    };
+    const dialText = () => DIAL_TEXT[currentLang()] || DIAL_TEXT.en;
     const css = document.createElement('link');
     css.rel = 'stylesheet'; css.href = new URL('fleo-board.css?v=20261221-board3', shellSrc).href;
     document.head.appendChild(css);
     const msg = (key, fallback) => (window.ForgePlaySite && window.ForgePlaySite.message(key)) || fallback;
     // [text, ms per character (0 = all at once), pause after, colour class]
     const FIRST_CALL = [['ATZ', 45, 220], ['\nOK', 0, 300], ['\nATDT 01410', 60, 260], ['\nDIALING', 0, 120, 'dim'], ['......', 190, 240, 'dim'],
-      ['\nCONNECT 14400/ARQ/V42BIS', 0, 420, 'hi'], ['\n\nFLEO 게시판에 연결되었습니다.', 45, 0, 'cy']];
+      ['\nCONNECT 14400/ARQ/V42BIS', 0, 420, 'hi'], ['\n\n', 0, 0], ['', 45, 0, 'cy']];
     const REDIAL = [['ATDT 01410', 30, 160], ['\nCONNECT 14400', 0, 260, 'hi']];
     let dlg = null, frame = null, title = null, x = null, board = null, dial = null, term = null;
     let calls = 0, loaded = false, waiting = false, timer = 0, run = 0;
     const label = () => {
+      const [name, status] = dialText();
       title.textContent = ask.textContent.trim() || msg('glass.navFeedback', 'Feedback');
       x.setAttribute('aria-label', msg('compat.close', 'Close'));
+      frame.title = name;
+      dial.querySelector('.fb-bar-name').textContent = name;
+      dial.querySelector('.fb-bar-status').textContent = status;
+    };
+    const boardSrc = () => BOARD + '?lang=' + encodeURIComponent(BOARD_LANG[currentLang()] || 'en');
+    const tellBoard = () => {
+      if (frame && frame.src && frame.contentWindow) frame.contentWindow.postMessage({ type: 'fleo-board-lang', lang: BOARD_LANG[currentLang()] || 'en' }, BOARD_ORIGIN);
     };
     const stop = () => { run++; clearTimeout(timer); waiting = false; };
     const reveal = () => {
@@ -178,6 +202,7 @@
       const me = run;
       timer = setTimeout(() => {
         if (me !== run) return;
+        if (first) FIRST_CALL[FIRST_CALL.length - 1][0] = dialText()[2];
         play(first ? FIRST_CALL : REDIAL, () => {
           if (loaded) { timer = setTimeout(reveal, 300); return; }
           waiting = true; timer = setTimeout(reveal, 3000); // never hold the board back for long if it loads slowly
@@ -192,13 +217,13 @@
         + '<a class="fb-gh" href="' + ask.href + '" target="_blank" rel="noopener noreferrer">GitHub ↗</a>'
         + '<button type="button" class="fb-x"><span aria-hidden="true">✕</span></button></div>'
         + '<div class="fleo-board"><iframe title="FLEO 게시판" referrerpolicy="no-referrer"></iframe>'
-        + '<div class="fb-dial" aria-hidden="true" hidden><div class="fb-scr"><div class="fb-bar"><span>FLEO 게시판</span><span>접속</span></div>'
+        + '<div class="fb-dial" aria-hidden="true" hidden><div class="fb-scr"><div class="fb-bar"><span class="fb-bar-name"></span><span class="fb-bar-status"></span></div>'
         + '<pre class="fb-term"></pre></div></div></div></div>';
       document.body.appendChild(dlg);
       frame = dlg.querySelector('iframe'); title = dlg.querySelector('.fb-title'); x = dlg.querySelector('.fb-x');
       board = dlg.querySelector('.fleo-board'); dial = dlg.querySelector('.fb-dial'); term = dlg.querySelector('.fb-term');
       label();
-      document.addEventListener('forgeplay:localechange', label);
+      document.addEventListener('forgeplay:localechange', () => { label(); tellBoard(); });
       frame.addEventListener('load', () => { loaded = true; if (waiting) reveal(); });
       dial.addEventListener('click', reveal);
       dial.addEventListener('animationend', () => { if (dial.classList.contains('out')) { dial.hidden = true; dial.classList.remove('out'); } });
@@ -214,7 +239,7 @@
       if (typeof HTMLDialogElement !== 'function') return false;
       if (!dlg) build();
       if (dlg.open) return true;
-      if (!frame.src) frame.src = BOARD; // loads on first open, then stays so a half-written post survives closing
+      if (!frame.src) frame.src = boardSrc(); // loads on first open, then stays so a half-written post survives closing
       doc.classList.add('fb-open');
       dlg.showModal();
       x.focus();
@@ -225,6 +250,14 @@
     ask.addEventListener('click', (e) => {
       if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
       if (openBoard()) e.preventDefault();
+    });
+    window.addEventListener('message', (e) => {
+      if (e.origin !== BOARD_ORIGIN || !e.data || e.data.type !== 'fleo-board-lang') return;
+      const code = Object.keys(BOARD_LANG).find((k) => BOARD_LANG[k] === e.data.lang);
+      const select = document.querySelector('.navbar [data-language-select]');
+      if (!code || code === currentLang() || !select) return;
+      select.value = code;
+      select.dispatchEvent(new Event('change', { bubbles: true }));
     });
     const fromHash = () => { if (location.hash === '#board') openBoard(); };
     window.addEventListener('hashchange', fromHash);
