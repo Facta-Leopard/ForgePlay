@@ -249,7 +249,7 @@ main{padding-bottom:112px}
 /* 투명도 줄이기 / 흐림 미지원 */
 @media (prefers-reduced-transparency:reduce){
   body::before{display:none}
-  .gcard,.glass,.glass-pop,.gbtn,.notice,.field,.seg,.fab-top,.navbar{background:var(--surface)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+  .gcard,.glass,.glass-pop,.notice,.field,.seg,.navbar{background:var(--surface)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
   .pill,.brand{background:var(--control)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
   .btn{background:var(--accent)}
 }
@@ -378,8 +378,7 @@ main{padding-bottom:112px}
 @keyframes fp-wob-y{0%{transform:scale(1,1)}28%{transform:scale(.985,1.1)}58%{transform:scale(1.006,.97)}100%{transform:scale(1,1)}}
 .has-lens.lens-down .lens i{transform:scale(.97);filter:brightness(1.08);transition:transform .08s}
 /* 렌즈 위에 글자가 오도록, 원래 칠하던 배경은 렌즈가 대신 */
-.seg.has-lens > button,.seg.has-lens > a{position:relative;z-index:1;background:transparent!important;box-shadow:none!important;transition:color .2s ease}
-.seg.has-lens > button:hover,.seg.has-lens > a:hover{background:transparent!important}
+.seg.has-lens > button,.seg.has-lens > a{position:relative;z-index:1}
 .seg.has-lens > [aria-pressed="true"]{color:var(--accent)}
 .has-lens > .row,.has-lens .c-entry{position:relative;z-index:1}
 @media (prefers-color-scheme:dark){
@@ -466,3 +465,100 @@ html.locale-pending body{visibility:hidden}
 .fp-firsts-jump a:hover{border-color:color-mix(in srgb,var(--accent) 45%,transparent)}
 /* Japanese: break lines at phrase boundaries */
 :lang(ja) :is(h1,h2,h3,.lead){word-break:auto-phrase}
+
+/* ════════ 다듬기 7: 볼록한 버튼 (앱 디자인 S안과 같은 모양·움직임) ════════
+   누를 수 있는 것만 볼록: 버튼, 칩, 탭, 아이콘 버튼. 카드·공지·입력칸·목록 줄·사용 안 되는 버튼은 평평.
+   빛은 라이트·다크 모두 위에서. 쉴 때 아래에 옆면 2.5px(작은 버튼 1.5px), 위 테두리는 밝고 아래는 살짝 그늘.
+   올리면 1px 뜨고 바닥은 그대로. 누르면 0.06초 만에 2px 가라앉고 97%로 줄며 빛이 뒤집힘, 놓으면 한 번 부드럽게 튀어 돌아옴.
+   선택된 것(지금 페이지 등)은 눌린 채로 강조색이 비침. 빛은 위아래 28%에만 있어 글자 바탕의 대비를 지킴.
+   상단 바는 문의·제보 버튼만 볼록, 메뉴 알약은 유리 렌즈 그대로.
+   홈과 가이드의 앱 미리보기 안 버튼은 앱 모양 그대로 둠 (3.0.0에서 앱과 함께 바뀜).
+   :root:not(#fp) 는 페이지마다 남아 있는 옛 버튼 규칙보다 앞서도록 우선순위를 한 번에 올린 것. */
+:root:not(#fp) :where(.btn,.gbtn,.button,.fab-top,.seg>button,.seg>a,.fb-x,.fb-gh,.c-m-x,.compatibility-blocked-button,.v2-lessons>button,.fp-feature-tabs>button,.fp-text-button,.guide-download,.guide-vr-showcase-actions>a,.sponsor-cta,.quiet-button,.supporter-invite>a,.update-feedback-button){
+  --face:transparent;
+  --edge:color-mix(in srgb,var(--label) 62%,var(--bg));
+  --side:color-mix(in srgb,var(--edge) 70%,#fff);
+  --lift:2.5px;
+  --k-top:rgb(255 255 255/.6); --k-bottom:rgb(0 0 0/.13); --k-body:rgb(255 255 255/.3);
+  --k-rim-top:rgb(255 255 255/.95); --k-rim-bottom:rgb(0 0 0/.16);
+  --k-inset:rgb(0 0 0/.3); --k-rim-pressed:rgb(0 0 0/.3); --k-rim-low:rgb(255 255 255/.52);
+  --k-lit:18%; --k-sunk:rgb(0 0 0/.05); --k-shadow:rgb(0 0 0/.2);
+  --k-y:0px; --k-s:1; --k-h:var(--lift);
+  box-sizing:border-box;
+  border:1.25px solid var(--edge);
+  background:
+    linear-gradient(to bottom,var(--k-top) 0,transparent 28%,transparent 72%,var(--k-bottom) 100%) padding-box,
+    linear-gradient(var(--k-body),var(--k-body)) padding-box,
+    linear-gradient(var(--face),var(--face)) border-box;
+  box-shadow:inset 0 1px 0 var(--k-rim-top),inset 0 -1px 0 var(--k-rim-bottom),0 var(--k-h) 0 var(--side),0 calc(var(--k-h) + 1.5px) 4px 1px var(--k-shadow);
+  transform:none;translate:0 var(--k-y);scale:var(--k-s);
+  /* 놓을 때: 한 번 튀는 스프링 (반응 .32초, 감쇠 .5) */
+  transition:translate .48s cubic-bezier(.3,1.6,.5,1),scale .48s cubic-bezier(.3,1.6,.5,1),box-shadow .2s ease-out,color .2s ease;
+  touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+@supports (transition-timing-function:linear(0,1)){
+  :root:not(#fp) :where(.btn,.gbtn,.button,.fab-top,.seg>button,.seg>a,.fb-x,.fb-gh,.c-m-x,.compatibility-blocked-button,.v2-lessons>button,.fp-feature-tabs>button,.fp-text-button,.guide-download,.guide-vr-showcase-actions>a,.sponsor-cta,.quiet-button,.supporter-invite>a,.update-feedback-button){
+    transition-timing-function:linear(0,.14,.437,.745,.981,1.117,1.162,1.146,1.1,1.049,1.008,.983,.974,.975,.982,.991,1),linear(0,.14,.437,.745,.981,1.117,1.162,1.146,1.1,1.049,1.008,.983,.974,.975,.982,.991,1),ease-out,ease}
+}
+@media (prefers-color-scheme:dark){
+  :root:not(#fp) :where(.btn,.gbtn,.button,.fab-top,.seg>button,.seg>a,.fb-x,.fb-gh,.c-m-x,.compatibility-blocked-button,.v2-lessons>button,.fp-feature-tabs>button,.fp-text-button,.guide-download,.guide-vr-showcase-actions>a,.sponsor-cta,.quiet-button,.supporter-invite>a,.update-feedback-button){
+    --side:color-mix(in srgb,var(--edge) 38%,#000);
+    --k-top:rgb(255 255 255/.26); --k-bottom:rgb(0 0 0/.3); --k-body:rgb(255 255 255/.09);
+    --k-rim-top:rgb(255 255 255/.6); --k-rim-bottom:rgb(0 0 0/.35);
+    --k-inset:rgb(0 0 0/.55); --k-rim-pressed:rgb(0 0 0/.6); --k-rim-low:rgb(255 255 255/.33);
+    --k-lit:42%; --k-sunk:rgb(0 0 0/.12); --k-shadow:rgb(0 0 0/.55)}
+}
+/* 색을 채운 버튼: 강조색 면, 옆면은 면보다 어둡게 */
+:root:not(#fp) :where(.btn,.button.primary,.guide-vr-primary){--face:var(--accent);--k-body:transparent;--side:color-mix(in srgb,var(--accent) 70%,#000);--edge:color-mix(in srgb,var(--accent) 82%,#000);color:var(--on-accent)}
+@media (prefers-color-scheme:dark){:root:not(#fp) :where(.btn,.button.primary,.guide-vr-primary){--side:color-mix(in srgb,var(--accent) 52%,#000);--edge:color-mix(in srgb,var(--accent) 65%,#fff)}}
+/* 작은 것은 옆면 1.5px */
+:root:not(#fp) :where(.compatibility-blocked-button,.quiet-button){--lift:1.5px}
+/* 동그란 것: 빛이 원판 전체에 둥글게 */
+:root:not(#fp) :where(.fab-top,.fb-x,.c-m-x){
+  background:
+    linear-gradient(to bottom,var(--k-top) 0,transparent 48%,transparent 56%,var(--k-bottom) 100%) padding-box,
+    linear-gradient(var(--k-body),var(--k-body)) padding-box,
+    linear-gradient(var(--face),var(--face)) border-box}
+
+/* 올림: 1px 뜨고 바닥은 그대로 */
+@media (hover:hover){
+  :root:not(#fp) :where(.btn,.gbtn,.button,.fab-top,.seg>button,.seg>a,.fb-x,.fb-gh,.c-m-x,.compatibility-blocked-button,.v2-lessons>button,.fp-feature-tabs>button,.fp-text-button,.guide-download,.guide-vr-showcase-actions>a,.sponsor-cta,.quiet-button,.supporter-invite>a,.update-feedback-button):hover{--k-y:-1px;--k-h:calc(var(--lift) + 1px);transform:none}
+}
+/* 누름: 바로 가라앉고 빛이 뒤집힘, 옆면은 거의 사라짐 (아주 짧게 눌러도 .is-pressed로 0.11초는 보임) */
+:root:not(#fp) :where(.btn,.gbtn,.button,.fab-top,.seg>button,.seg>a,.fb-x,.fb-gh,.c-m-x,.compatibility-blocked-button,.v2-lessons>button,.fp-feature-tabs>button,.fp-text-button,.guide-download,.guide-vr-showcase-actions>a,.sponsor-cta,.quiet-button,.supporter-invite>a,.update-feedback-button):is(:active,.is-pressed){
+  --k-y:calc(var(--lift) * .8); --k-h:calc(var(--lift) * .2); --k-s:.97;
+  background:
+    linear-gradient(to bottom,var(--k-inset) 0,transparent 28%) padding-box,
+    linear-gradient(var(--k-sunk),var(--k-sunk)) padding-box,
+    linear-gradient(var(--face),var(--face)) border-box;
+  box-shadow:inset 0 1px 0 var(--k-rim-pressed),inset 0 -1px 0 var(--k-rim-low),0 var(--k-h) 0 var(--side);
+  transform:none;transition-duration:.06s;transition-timing-function:ease-out}
+/* 선택(지금 페이지, 켜진 필터): 눌린 채로 강조색이 비침. 글자는 기본 글자색으로 대비 유지 */
+:root:not(#fp) :where(.btn,.gbtn,.button,.fab-top,.seg>button,.seg>a,.fb-x,.fb-gh,.c-m-x,.compatibility-blocked-button,.v2-lessons>button,.fp-feature-tabs>button,.fp-text-button,.guide-download,.guide-vr-showcase-actions>a,.sponsor-cta,.quiet-button,.supporter-invite>a,.update-feedback-button):is([aria-current="page"],[aria-pressed="true"],[aria-selected="true"]){
+  --k-y:calc(var(--lift) * .4); --k-h:0px;
+  background:
+    linear-gradient(to bottom,var(--k-inset) 0,transparent 28%) padding-box,
+    linear-gradient(color-mix(in srgb,var(--accent) var(--k-lit),transparent),color-mix(in srgb,var(--accent) var(--k-lit),transparent)) padding-box,
+    linear-gradient(var(--face),var(--face)) border-box;
+  box-shadow:inset 0 1px 0 var(--k-rim-pressed),inset 0 -1px 0 var(--k-rim-low);
+  color:var(--label)}
+/* 사용 안 됨: 평평하고 움직이지 않음 */
+:root:not(#fp) :where(.btn,.gbtn,.button,.fab-top,.seg>button,.seg>a,.fb-x,.fb-gh,.c-m-x,.compatibility-blocked-button,.v2-lessons>button,.fp-feature-tabs>button,.fp-text-button,.guide-download,.guide-vr-showcase-actions>a,.sponsor-cta,.quiet-button,.supporter-invite>a,.update-feedback-button):is(:disabled,[aria-disabled="true"],.disabled){
+  --k-y:0px; --k-s:1; background:none; box-shadow:none}
+
+/* 맨 위로 버튼은 나타나고 사라지는 움직임을 그대로 */
+:root:not(#fp) .fab-top{transform:translateY(12px) scale(.9);transition:translate .48s cubic-bezier(.3,1.6,.5,1),scale .48s cubic-bezier(.3,1.6,.5,1),box-shadow .2s ease-out,opacity .2s,transform .25s cubic-bezier(.2,.8,.2,1),visibility 0s .25s}
+:root:not(#fp) .fab-top[data-show="true"]{transform:none;transition:translate .48s cubic-bezier(.3,1.6,.5,1),scale .48s cubic-bezier(.3,1.6,.5,1),box-shadow .2s ease-out,opacity .2s,transform .25s cubic-bezier(.2,.8,.2,1)}
+:root:not(#fp) .fab-top[data-show="true"]:is(:active,.is-pressed){transition-duration:.06s,.06s,.06s,.2s,.25s}
+
+/* 움직임 줄이기: 빛만 바뀜 */
+@media (prefers-reduced-motion:reduce){
+  :root:not(#fp) :where(.btn,.gbtn,.button,.fab-top,.seg>button,.seg>a,.fb-x,.fb-gh,.c-m-x,.compatibility-blocked-button,.v2-lessons>button,.fp-feature-tabs>button,.fp-text-button,.guide-download,.guide-vr-showcase-actions>a,.sponsor-cta,.quiet-button,.supporter-invite>a,.update-feedback-button):is(*,:hover,:active,.is-pressed,[aria-current="page"],[aria-pressed="true"]){--k-y:0px;--k-s:1;transition-duration:.1s}
+}
+/* 투명도 줄이기: 맑은 버튼도 불투명한 면 */
+@media (prefers-reduced-transparency:reduce){
+  :root:not(#fp) :where(.gbtn,.button:not(.primary),.fab-top,.seg>button,.seg>a,.fb-x,.fb-gh,.c-m-x){--face:var(--control);-webkit-backdrop-filter:none;backdrop-filter:none}
+}
+/* 고대비 모드: 시스템 테두리만 */
+@media (forced-colors:active){
+  :root:not(#fp) :where(.btn,.gbtn,.button,.fab-top,.seg>button,.seg>a,.fb-x,.fb-gh,.c-m-x,.compatibility-blocked-button,.v2-lessons>button,.fp-feature-tabs>button,.fp-text-button,.guide-download,.guide-vr-showcase-actions>a,.sponsor-cta,.quiet-button,.supporter-invite>a,.update-feedback-button){background:none;box-shadow:none}
+}

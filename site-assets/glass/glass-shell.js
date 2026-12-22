@@ -25,6 +25,20 @@
   document.addEventListener('DOMContentLoaded', paintChrome);
   darkQ.addEventListener('change', () => setTimeout(paintChrome, 0));
 
+  /* ── Raised buttons: keep the pressed look for at least 110ms, so a very quick tap still shows the key going down ── */
+  document.addEventListener('pointerdown', (e) => {
+    if (e.button !== 0 || !e.target.closest) return;
+    const key = e.target.closest('button, a, [role="button"]');
+    if (!key) return;
+    const t0 = performance.now();
+    key.classList.add('is-pressed');
+    const up = () => {
+      removeEventListener('pointerup', up, true); removeEventListener('pointercancel', up, true);
+      setTimeout(() => key.classList.remove('is-pressed'), Math.max(0, 110 - (performance.now() - t0)));
+    };
+    addEventListener('pointerup', up, true); addEventListener('pointercancel', up, true);
+  }, true);
+
   /* ── Menu: one glass lens slides under whichever item the pointer or focus is on ── */
   const links = document.querySelector('.navlinks');
   let moveTo = () => {};
