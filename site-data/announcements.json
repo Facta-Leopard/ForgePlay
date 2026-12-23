@@ -1,13 +1,40 @@
 {
   "$schema": "./announcements.schema.json",
   "schemaVersion": 2,
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-23",
   "announcements": [
+    {
+      "id": "forgeplay-fopla-complete-300-20261223",
+      "type": "project",
+      "publishedAt": "2026-12-23",
+      "featured": true,
+      "titles": {
+        "ko": "포플라(Fopla) 완성, ForgePlay 3.0.0 마무리 중입니다.",
+        "en": "Fopla is complete, and ForgePlay 3.0.0 is in its finishing stage",
+        "de": "Fopla ist fertig, ForgePlay 3.0.0 bekommt den letzten Schliff",
+        "es": "Fopla está terminado y ForgePlay 3.0.0 recibe los últimos retoques",
+        "fr": "Fopla est terminé, ForgePlay 3.0.0 en cours de finition",
+        "ja": "Foplaが完成し、ForgePlay 3.0.0は仕上げの段階です。",
+        "zh-Hans": "Fopla 已完成，ForgePlay 3.0.0 正在收尾",
+        "zh-Hant": "Fopla 已完成，ForgePlay 3.0.0 正在收尾"
+      },
+      "summaries": {
+        "ko": "포플라 개발이 끝났습니다. 성능은 아직 D3DMetal에 조금 못 미치지만, Wine을 직접 개조하고 최적화를 새로 고안하면서 D3DMetal의 성능까지 최대치로 끌어냈습니다. 지금은 이 모두를 담은 ForgePlay 3.0.0을 마무리하고 있습니다.",
+        "en": "Development of Fopla is complete. Its performance is still a little short of D3DMetal, but by modifying Wine myself and devising new optimizations, I’ve also brought out the full performance of D3DMetal. I’m now finishing ForgePlay 3.0.0, which brings all of this together.",
+        "de": "Die Entwicklung von Fopla ist abgeschlossen. Die Leistung liegt noch etwas unter der von D3DMetal, aber durch eigene Umbauten an Wine und neu entwickelte Optimierungen konnte ich auch aus D3DMetal die volle Leistung herausholen. Jetzt stelle ich ForgePlay 3.0.0 fertig, das all das vereint.",
+        "es": "El desarrollo de Fopla ha terminado. Su rendimiento aún queda un poco por debajo del de D3DMetal, pero al modificar Wine yo mismo e idear nuevas optimizaciones también he sacado el máximo rendimiento de D3DMetal. Ahora estoy terminando ForgePlay 3.0.0, que reúne todo esto.",
+        "fr": "Le développement de Fopla est terminé. Ses performances restent un peu en dessous de celles de D3DMetal, mais en modifiant Wine moi-même et en concevant de nouvelles optimisations, j’ai aussi tiré le maximum de D3DMetal. Je termine maintenant ForgePlay 3.0.0, qui réunit tout cela.",
+        "ja": "Foplaの開発が完了しました。性能はまだD3DMetalにわずかに及びませんが、Wineを自ら改造し、最適化を新たに考案したことで、D3DMetalの性能も最大限まで引き出しました。現在は、そのすべてを収めたForgePlay 3.0.0の仕上げを進めています。",
+        "zh-Hans": "Fopla 的开发已经完成。性能目前仍略逊于 D3DMetal，但通过亲自改造 Wine 并构思新的优化，也把 D3DMetal 的性能发挥到了最大。现在正在为包含这一切的 ForgePlay 3.0.0 收尾。",
+        "zh-Hant": "Fopla 的開發已經完成。效能目前仍略遜於 D3DMetal，但透過親自改造 Wine 並構思新的最佳化，也把 D3DMetal 的效能發揮到了最大。現在正在為包含這一切的 ForgePlay 3.0.0 收尾。"
+      },
+      "href": "updates.html#update-forgeplay-fopla-complete-300-20261223"
+    },
     {
       "id": "forgeplay-fopla-final-stretch-20261215",
       "type": "project",
       "publishedAt": "2026-12-15",
-      "featured": true,
+      "featured": false,
       "titles": {
         "ko": "포플라(Fopla)가 막바지에 다다랐습니다.",
         "en": "Fopla has reached the final stretch",
