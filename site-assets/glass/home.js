@@ -111,13 +111,17 @@
   if (window.FPApps) window.FPApps.renderIcons($('apps-groups'), $('apps-dev'));
 
   /* ── Version posters ── */
-  const P = ['1.0', '1.1', '1.2', '1.3', '2.0.0', '2.1.0', '2.2.0', '2.3.0', '2.4.0', '2.5.0'];
-  $('strip').innerHTML = P.map((v, k) => '<button type="button" class="pt" data-k="' + k + '" aria-haspopup="dialog" aria-label="ForgePlay ' + v + '"><span class="pt-box"><img src="site-assets/glass/img/posters/' + v + '.webp" alt="" loading="lazy"></span><span class="pt-lab">' + v + '</span></button>').join('');
+  const RELEASED = ['1.0', '1.1', '1.2', '1.3', '2.0.0', '2.1.0', '2.2.0', '2.3.0', '2.4.0', 'VR', '2.5.0'];
+  const UPCOMING = ['3.0.0', 'VM'];
+  const drawPosters = (strip, posters) => {
+    strip.innerHTML = posters.map((v) => '<button type="button" class="pt" data-poster="' + v + '" aria-haspopup="dialog" aria-label="ForgePlay ' + v + '"><span class="pt-box"><img src="site-assets/glass/img/posters/' + v.toLowerCase() + '.webp" alt="" loading="lazy"></span><span class="pt-lab">' + v + '</span></button>').join('');
+  };
   const FULL = {
     '1.0': 'version-posters/forgeplay-1.0.png', '1.1': 'version-posters/forgeplay-1.1.png', '1.2': 'version-posters/forgeplay-1.2.png',
     '1.3': 'version-posters/forgeplay-1.3.jpg', '2.0.0': 'version-posters/forgeplay-2.0.0.png', '2.1.0': 'announcements/forgeplay-2-1-0-poster.png',
     '2.2.0': 'version-posters/forgeplay-2.2.0.jpg', '2.3.0': 'version-posters/forgeplay-2.3.0.png', '2.4.0': 'announcements/forgeplay-2-4-0-poster.jpg',
-    '2.5.0': 'version-posters/forgeplay-2.5.0.png'
+    'VR': 'version-posters/forgeplay-vr-preview.jpg', '2.5.0': 'version-posters/forgeplay-2.5.0.png',
+    '3.0.0': 'version-posters/forgeplay-3.0.0.png', 'VM': 'version-posters/forgeplay-vm-preview.jpg'
   };
   const box = document.createElement('dialog');
   box.className = 'pt-view';
@@ -127,17 +131,21 @@
   const boxX = box.querySelector('.pt-x');
   const openPoster = (v) => {
     boxImg.src = 'site-assets/' + FULL[v];
-    boxImg.alt = 'ForgePlay ' + v;
-    box.querySelector('.pt-cap').textContent = 'ForgePlay ' + v;
+    const caption = 'ForgePlay ' + v + (UPCOMING.includes(v) ? ' · ' + M('posters.upcoming', 'Coming soon') : '');
+    boxImg.alt = caption;
+    box.querySelector('.pt-cap').textContent = caption;
     boxX.setAttribute('aria-label', M('refresh.close', 'Close'));
     box.showModal();
   };
   boxX.addEventListener('click', () => box.close());
   box.addEventListener('click', (e) => { if (e.target === box) box.close(); });
   box.addEventListener('close', () => { boxImg.removeAttribute('src'); });
-  $('strip').addEventListener('click', (e) => {
-    const b = e.target.closest('.pt'); if (!b) return;
-    openPoster(P[+b.dataset.k]);
+  [['strip', RELEASED], ['strip-next', UPCOMING]].forEach(([id, posters]) => {
+    const strip = $(id); if (!strip) return;
+    drawPosters(strip, posters);
+    strip.addEventListener('click', (e) => {
+      const b = e.target.closest('.pt'); if (b) openPoster(b.dataset.poster);
+    });
   });
 
   document.addEventListener('forgeplay:localechange', () => { drawLauncher(); render(); drawGames(); });

@@ -135,6 +135,7 @@ PAGES=(
   site-assets/version-posters/forgeplay-1.2.png
   site-assets/version-posters/forgeplay-1.3.jpg
   site-assets/version-posters/forgeplay-2.0.0.png
+  site-assets/version-posters/forgeplay-3.0.0.png
   site-assets/version-posters/forgeplay-2.2.0.jpg
   site-assets/version-posters/forgeplay-memory-control-preview.jpg
   site-assets/announcements/forgeplay-2-3-0-preview-poster.png
@@ -2075,10 +2076,10 @@ require_snippet "$ROOT_DIR/index.html" 'data-latest-announcement'
 for name in home.css home.js apps.js; do
   require_snippet "$ROOT_DIR/index.html" "site-assets/glass/$name?v=20261212-glass1"
 done
-for id in island i-grid games apps-groups apps-dev strip game-mode; do
+for id in island i-grid games apps-groups apps-dev strip strip-next game-mode; do
   require_snippet "$ROOT_DIR/index.html" "id=\"$id\""
 done
-for poster in 1.0 1.1 1.2 1.3 2.0.0 2.1.0 2.2.0 2.3.0 2.4.0 2.5.0; do
+for poster in 1.0 1.1 1.2 1.3 2.0.0 2.1.0 2.2.0 2.3.0 2.4.0 vr 2.5.0 3.0.0 vm; do
   require_regular_file "$ROOT_DIR/site-assets/glass/img/posters/$poster.webp"
 done
 require_snippet "$ROOT_DIR/index.html" 'data-announcement-date'
