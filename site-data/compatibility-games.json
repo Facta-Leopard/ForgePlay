@@ -1,8 +1,8 @@
 {
   "$schema": "./compatibility.schema.json",
   "schemaVersion": 3,
-  "updatedAt": "2026-10-26",
-  "revision": 1,
+  "updatedAt": "2026-12-27",
+  "revision": 0,
   "testProfiles": [
     {
       "id": "apple-silicon-m2-max-32gb-golden-gate-27-0-27-2",
@@ -269,6 +269,13 @@
       "chip": "M5 Pro",
       "unifiedMemoryGB": 48,
       "macOSVersion": "27.0.1"
+    },
+    {
+      "id": "apple-silicon-m5-16gb-golden-gate-27-2",
+      "platform": "Apple Silicon Mac",
+      "chip": "M5",
+      "unifiedMemoryGB": 16,
+      "macOSVersion": "Golden Gate 27.2"
     }
   ],
   "games": [
@@ -907,6 +914,13 @@
       "titles": {
         "en": "Heroes' Vow: Three Kingdoms",
         "ko": "영웅입지전: 삼국지"
+      }
+    },
+    {
+      "id": "diablo-ii-resurrected",
+      "titles": {
+        "en": "Diablo II: Resurrected",
+        "ko": "디아블로 II: 레저렉션"
       }
     }
   ],
@@ -3676,6 +3690,29 @@
         "ja": "韓国語の表示問題は、Malgun Gothic（맑은 고딕）を追加インストールした後に正常表示されたとの報告です。Core Fontsだけでは解決しませんでした。\n\n開発者からの案内：次回のアップデートでは、フォントのインストール状態の確認とMicrosoftの公式案内へのアクセスを改善する予定です。Malgun Gothicの自動インストールは提供しません。\n\nインストールに関する情報と解決までの経緯： https://github.com/Facta-Leopard/ForgePlay/issues/71\n正常表示の確認コメント： https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406731133",
         "zh-Hans": "反馈称，额外安装 Malgun Gothic（맑은 고딕）后，韩文已正常显示。仅安装 Core Fonts 未能解决问题。\n\n开发者说明：计划在下一次更新中改进字体安装状态检查，并提供更清晰的 Microsoft 官方说明入口。不会提供 Malgun Gothic 的自动安装。\n\n安装相关信息和解决过程： https://github.com/Facta-Leopard/ForgePlay/issues/71\n正常显示的确认留言： https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406731133",
         "zh-Hant": "回報指出，額外安裝 Malgun Gothic（맑은 고딕）後，韓文已正常顯示。僅安裝 Core Fonts 未能解決問題。\n\n開發者說明：計畫在下次更新中改善字型安裝狀態檢查，並提供更清楚的 Microsoft 官方說明入口。不會提供 Malgun Gothic 的自動安裝。\n\n安裝相關資訊與解決過程： https://github.com/Facta-Leopard/ForgePlay/issues/71\n正常顯示的確認留言： https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406731133"
+      },
+      "blocker": null
+    },
+    {
+      "id": "diablo-ii-resurrected-github-76-20261227",
+      "gameId": "diablo-ii-resurrected",
+      "launchPlatform": "battlenet",
+      "testProfileId": "apple-silicon-m5-16gb-golden-gate-27-2",
+      "forgePlayVersion": "2.5.0",
+      "gameVersion": null,
+      "status": "playable",
+      "source": "github-issue",
+      "reporter": "Treeboy2762",
+      "testedAt": null,
+      "notes": {
+        "ko": "그래픽 백엔드를 D3DMetal로 선택하면 문제없이 실행되고 약 60FPS를 유지한다는 제보입니다. WineD3D로 실행했을 때는 “Failed to initialize graphics device” 오류가 나와 게임이 시작되지 않았습니다.\n\n마우스 왼쪽 버튼을 누른 채 커서를 움직이면 캐릭터가 약 0.2초 간격으로 끊어서 방향을 따라오는 느낌이 있다고 합니다.\n\n개발자 안내: Wine의 처리 방식 때문에 생기는 끊김으로 보고 있으며, 3.0.0에서 개선할 예정입니다.",
+        "en": "The game is reported to run without problems at around 60 FPS when D3DMetal is selected as the graphics backend. With WineD3D, it did not start and showed the error “Failed to initialize graphics device”.\n\nWhen the left mouse button is held while moving the cursor, the character reportedly follows the direction in steps of about 0.2 seconds instead of immediately.\n\nDeveloper update: This stutter is thought to come from the way Wine handles processing, and an improvement is planned for 3.0.0.",
+        "de": "Laut Bericht läuft das Spiel mit D3DMetal als Grafik-Backend problemlos und hält etwa 60 FPS. Mit WineD3D startete es nicht und zeigte den Fehler „Failed to initialize graphics device“.\n\nWird der Mauszeiger bei gedrückter linker Maustaste bewegt, folgt die Figur der Richtung offenbar nicht sofort, sondern in Schritten von etwa 0,2 Sekunden.\n\nEntwicklerhinweis: Die Ursache liegt vermutlich in der Verarbeitungsweise von Wine. Eine Verbesserung ist für 3.0.0 geplant.",
+        "es": "Según el reporte, el juego funciona sin problemas y se mantiene en torno a 60 FPS al elegir D3DMetal como backend gráfico. Con WineD3D no se iniciaba y mostraba el error «Failed to initialize graphics device».\n\nAl mover el cursor con el botón izquierdo del ratón pulsado, el personaje parece seguir la dirección a intervalos de unos 0,2 segundos en lugar de hacerlo al instante.\n\nAviso del desarrollador: Se cree que estos tirones se deben a la forma en que Wine procesa las tareas, y está prevista una mejora en la versión 3.0.0.",
+        "fr": "Selon le signalement, le jeu fonctionne sans problème et se maintient autour de 60 FPS lorsque D3DMetal est choisi comme backend graphique. Avec WineD3D, il ne démarrait pas et affichait l'erreur « Failed to initialize graphics device ».\n\nLorsque le curseur est déplacé avec le bouton gauche de la souris maintenu, le personnage semble suivre la direction par paliers d'environ 0,2 seconde au lieu de réagir immédiatement.\n\nInformation du développeur : ces saccades viendraient du mode de traitement de Wine, et une amélioration est prévue dans la version 3.0.0.",
+        "ja": "グラフィックバックエンドにD3DMetalを選ぶと問題なく動作し、約60FPSを維持できるとの報告です。WineD3Dでは「Failed to initialize graphics device」というエラーが表示され、ゲームを起動できませんでした。\n\nマウスの左ボタンを押したままカーソルを動かすと、キャラクターがすぐに向きを変えず、約0.2秒間隔で途切れながら追従するように感じるとのことです。\n\n開発者からの案内：Wineの処理方式による途切れと見ており、3.0.0で改善する予定です。",
+        "zh-Hans": "反馈称，将图形后端选为 D3DMetal 后，游戏可正常运行，并能保持约 60 FPS。使用 WineD3D 时会出现“Failed to initialize graphics device”错误，游戏无法启动。\n\n按住鼠标左键移动光标时，角色似乎不会立即跟随方向，而是以约 0.2 秒的间隔断续响应。\n\n开发者说明：初步认为这种卡顿与 Wine 的处理方式有关，计划在 3.0.0 中改进。",
+        "zh-Hant": "回報指出，將圖形後端選為 D3DMetal 後，遊戲可正常執行，並能維持約 60 FPS。使用 WineD3D 時會出現「Failed to initialize graphics device」錯誤，遊戲無法啟動。\n\n按住滑鼠左鍵移動游標時，角色似乎不會立即跟隨方向，而是以約 0.2 秒的間隔斷續反應。\n\n開發者說明：初步認為這種卡頓與 Wine 的處理方式有關，計畫在 3.0.0 中改善。"
       },
       "blocker": null
     }
