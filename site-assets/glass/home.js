@@ -82,6 +82,12 @@
   drawLauncher(); render();
   if (window.FPLens) window.FPLens($('i-nav'), 'button', { rest: '[aria-pressed="true"]', cls: 'lens-pill' });
 
+  /* ── Supporter names in the demo ticker ── */
+  fetch(new URL('site-data/supporters.json', document.baseURI)).then((r) => r.json()).then((d) => {
+    if (d.schemaVersion !== 1 || !Array.isArray(d.names) || !d.names.length) return;
+    document.querySelectorAll('[data-supporter-names]').forEach((el) => { el.textContent = d.names.join(' · '); });
+  }).catch(() => { /* The names written in the page stay. */ });
+
   /* ── Recently confirmed games ── */
   const PLATFORM = { steam: 'Steam', epic: 'Epic Games', battlenet: 'Battle.net', stove: 'STOVE', exe: 'EXE', vr: 'VR' };
   let games = null;
