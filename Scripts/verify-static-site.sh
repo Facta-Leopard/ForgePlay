@@ -2039,8 +2039,8 @@ require_snippet "$ROOT_DIR/site-assets/guide.html" 'data-demo-text="visionWarnin
 require_snippet "$ROOT_DIR/site-assets/dlss5.html" 'CPU + GPU'
 require_snippet "$ROOT_DIR/site-assets/dlss5.html" 'Bluetooth sampling rate'
 require_snippet "$ROOT_DIR/site-assets/dlss5.html" 'href="https://support.apple.com/105118"'
-require_snippet "$ROOT_DIR/site-assets/dlss5.html" 'Use ForgePlay-2.5.0-13-OpenSource.tar.gz attached to the 2.5.0 (Build 13) release.'
-require_snippet "$ROOT_DIR/site-assets/dlss5.html" 'data-i18n="home.sourceLink">Download 2.5.0 corresponding source ↗'
+require_snippet "$ROOT_DIR/site-assets/dlss5.html" 'Use ForgePlay-3.0.0-15-OpenSource.tar.gz attached to the 3.0.0 (Build 15) release.'
+require_snippet "$ROOT_DIR/site-assets/dlss5.html" 'data-i18n="home.sourceLink">Download 3.0.0 corresponding source ↗'
 require_snippet "$ROOT_DIR/index.html" 'href="why.html"'
 require_snippet "$ROOT_DIR/index.html" 'href="license.html"'
 require_snippet "$ROOT_DIR/index.html" 'data-current-release-download'
@@ -2297,7 +2297,7 @@ if grep -Eq 'innerHTML|outerHTML|insertAdjacentHTML|document\\.write' "$ROOT_DIR
   fail "why-story.js must render the statement without unsafe HTML insertion"
 fi
 
-require_snippet "$ROOT_DIR/license.html" 'ForgePlay 2.5.0 (Build 13) is a multi-license distribution.'
+require_snippet "$ROOT_DIR/license.html" 'ForgePlay 3.0.0 (Build 15) is a multi-license distribution.'
 require_snippet "$ROOT_DIR/license.html" 'GPL-3.0-only'
 require_snippet "$ROOT_DIR/license.html" 'Corresponding Source'
 require_snippet "$ROOT_DIR/license.html" 'Native/NeuralRendering/'
@@ -2311,14 +2311,14 @@ require_snippet "$ROOT_DIR/license.html" 'data-i18n="license.mastheadLabel"'
 require_snippet "$ROOT_DIR/license.html" 'data-i18n-aria-label="license.mastheadAria"'
 require_snippet "$ROOT_DIR/license.html" 'data-i18n="license.mastheadScope"'
 require_snippet "$ROOT_DIR/license.html" 'data-i18n="license.filesLabel"'
-require_snippet "$ROOT_DIR/license.html" 'ForgePlay 2.5.0의 라이선스와 공개 소스'
-require_snippet "$ROOT_DIR/license.html" 'Licenses and public source for ForgePlay 2.5.0'
-require_snippet "$ROOT_DIR/license.html" 'Lizenzen und öffentliche Quellen für ForgePlay 2.5.0'
-require_snippet "$ROOT_DIR/license.html" 'Licencias y código público de ForgePlay 2.5.0'
-require_snippet "$ROOT_DIR/license.html" 'Licences et sources publiques de ForgePlay 2.5.0'
-require_snippet "$ROOT_DIR/license.html" 'ForgePlay 2.5.0のライセンスと公開ソース'
-require_snippet "$ROOT_DIR/license.html" 'ForgePlay 2.5.0 的许可证与公开源码'
-require_snippet "$ROOT_DIR/license.html" 'ForgePlay 2.5.0 的授權與公開原始碼'
+require_snippet "$ROOT_DIR/license.html" 'ForgePlay 3.0.0의 라이선스와 공개 소스'
+require_snippet "$ROOT_DIR/license.html" 'Licenses and public source for ForgePlay 3.0.0'
+require_snippet "$ROOT_DIR/license.html" 'Lizenzen und öffentliche Quellen für ForgePlay 3.0.0'
+require_snippet "$ROOT_DIR/license.html" 'Licencias y código público de ForgePlay 3.0.0'
+require_snippet "$ROOT_DIR/license.html" 'Licences et sources publiques de ForgePlay 3.0.0'
+require_snippet "$ROOT_DIR/license.html" 'ForgePlay 3.0.0のライセンスと公開ソース'
+require_snippet "$ROOT_DIR/license.html" 'ForgePlay 3.0.0 的许可证与公开源码'
+require_snippet "$ROOT_DIR/license.html" 'ForgePlay 3.0.0 的授權與公開原始碼'
 require_snippet "$ROOT_DIR/license.html" 'href="LICENSE.md" download'
 require_snippet "$ROOT_DIR/license.html" 'href="LICENSES/GPL-3.0-only.txt" download'
 python3 - "$ROOT_DIR" <<'LICENSE220'
@@ -2373,14 +2373,27 @@ for item in snapshot250['files']:
     assert target.is_file() and not target.is_symlink()
     data = target.read_bytes()
     assert len(data) == item['byteSize'] and hashlib.sha256(data).hexdigest() == item['sha256']
+current300 = root / 'site-data/licenses/3.0.0'
+snapshot300 = json.loads((current300 / 'NOTICE-SNAPSHOT.json').read_text())
+assert (snapshot300['version'], snapshot300['build']) == ('3.0.0', 15)
+assert snapshot300['archiveSHA256'] == '31619d92728d894d06b13dfe157fb15838f22407231f5a4b1eeac817ccd4c653'
+assert snapshot300['sourceURL'].endswith('/v3.0.0/ForgePlay-3.0.0-15-OpenSource.tar.gz')
+assert len(snapshot300['files']) == 36
+for item in snapshot300['files']:
+    assert Path(item['path']).name == item['path']
+    target = current300 / item['path']
+    assert target.is_file() and not target.is_symlink()
+    data = target.read_bytes()
+    assert len(data) == item['byteSize'] and hashlib.sha256(data).hexdigest() == item['sha256']
 for lang in ('ko','en','de','es','fr','ja','zh-Hans','zh-Hant'):
     article = re.search(r'<article id="license-' + lang + r'".*?</article>', page, re.S).group()
     assert len(re.findall('class="license-scope-number"', article)) == 6
-    for term in ('2.5.0', 'BUILD 13', 'ForgePlay AI Coordinator', 'ForgePlayVP', 'Open RAIL-M', 'Apache-2.0', 'BSD-3-Clause', 'WRAPPER-PERMISSION.txt', 'SOURCE-BOUNDARIES.json', 'LUPAIN-SCOPE.json', 'SpoofDPI 1.5.5', 'license-optional-fonts'):
+    for term in ('3.0.0', 'BUILD 15', 'Fopla-LICENSE.ko.txt', 'Metal-Shader-Converter-LICENSE.txt', 'ForgePlay AI Coordinator', 'ForgePlayVP', 'Open RAIL-M', 'Apache-2.0', 'BSD-3-Clause', 'WRAPPER-PERMISSION.txt', 'SOURCE-BOUNDARIES.json', 'LUPAIN-SCOPE.json', 'SpoofDPI 1.5.5', 'license-optional-fonts'):
         assert term in article, (lang, term)
     assert '/v2.0.0/' not in article
+    assert 'DXMT' not in article and 'DXVK' not in article and '2.5.0' not in article
 assert 'THREE NATIVE IMPLEMENTATIONS' not in page
-print('Release 2.5.0 licensing scope and immutable 2.5.0/2.4.1/2.4.0/2.2.0 notice hashes passed.')
+print('Release 3.0.0 licensing scope and immutable 3.0.0/2.5.0/2.4.1/2.4.0/2.2.0 notice hashes passed.')
 LICENSE220
 
 require_snippet "$ROOT_DIR/site-data/announcements-full.json" '"de": "ForgePlay stellt den macOS-Spielmodus in den Mittelpunkt."'

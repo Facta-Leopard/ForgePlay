@@ -1,0 +1,74 @@
+Fopla License 1.0
+
+Identifier: LicenseRef-Fopla-1.0
+Date: December 29, 2026
+Copyright (C) 2026 Facta-Leopard. All rights reserved.
+Contact: the address given at https://github.com/Facta-Leopard/Fopla
+
+This is a translation. The Korean text (LICENSE.ko.txt) is the operative text.
+
+Fopla is not open source. Everyone is free to run it, to show it, and to pass on the official installer unchanged. To modify it or to put it into another program, you need the copyright holder's permission first.
+
+Article 1. Meaning of terms
+1. "Fopla" means the executables, source code, shaders and documentation of the graphics translation layer that Facta-Leopard (the copyright holder) created with substantial time and expense. The files are listed in the notice supplied with the app; a file that is missing from the notice is covered all the same if it is part of Fopla. Article 9(4) applies to other companies' material inside Fopla.
+2. "Official release" means the ForgePlay app and its installer as distributed by the copyright holder, including copies passed on under Article 2(2).
+3. "Distribute" includes selling, renting and handing out copies, and also uploading them or making them available for download.
+4. "Modify" means changing Fopla in whole or in part, taking a part of it for use in another program, or rewriting it in another language or form. Using source code or descriptions obtained by analyzing the executables is the same. It makes no difference whether a person or an AI tool does the work.
+5. The following is not modification:
+   a. changing the settings that the app offers;
+   b. including Fopla's files unchanged as permitted;
+   c. creating the same function from scratch without using Fopla's files, its source code or the results of analyzing them.
+6. "Written permission" means permission given by the copyright holder or an authorized representative in a form that remains available and can be reproduced unchanged, such as a paper document, an email, an electronic signature or an online agreement.
+
+Article 2. What everyone may do
+1. Everyone may run the Fopla contained in an official release, free of charge. This applies to individuals and companies alike, and the copyright holder need not be told. Publishing recordings of the running program and performance measurements is also free.
+2. Everyone may pass on the official installer to others, provided that it is unchanged, is not bundled with another program, and no money is taken for it.
+
+Article 3. What requires permission first
+1. The following is allowed only after contacting the copyright holder and receiving written permission:
+   a. putting Fopla into another program, service or device that is given to others or that others use;
+   b. taking Fopla's files out of an official release and distributing them separately;
+   c. making and distributing programs, patches or scripts that extract Fopla, change it, or make it usable in an app other than ForgePlay;
+   d. receiving Fopla's source code;
+   e. finding out Fopla's source code by reverse engineering, decompiling, disassembling or any other means.
+2. A request states your name or organization, where to reply, the name and address of the program, and how you intend to use Fopla.
+3. A permission is valid only for the persons, versions, purposes, ways of use and period stated in it, and cannot be transferred without the copyright holder's consent.
+4. An unanswered request, possession of Fopla's files, access to a repository, or the fact that the copyright holder has not yet objected to a violation is not permission.
+
+Article 4. Notices
+1. Whoever includes or distributes Fopla with permission states the following in an information or credits screen that users can easily find, and in the description at the place of download: "This program uses Fopla by Facta-Leopard." The address of the original is given with it, and this license is included.
+2. No one may remove, change or hide the copyright notices, license notices or origin information in Fopla, or present Fopla as their own work. If a notice cannot stay in its place because of a conversion or packaging, the same information is given in the accompanying documents.
+3. Whoever has permission to modify Fopla states that the result is based on Fopla, that it was modified, and by whom. Everyone is free to describe the parts that they really created and added as their own.
+4. Giving notice does not by itself amount to permission.
+
+Article 5. Modification
+1. Only the copyright holder modifies Fopla. Unless the copyright holder has given separate written permission, no one else may modify Fopla, distribute or publish a modified version, or put one into another program.
+2. Everyone may suggest improvements to the copyright holder. Whoever makes a suggestion agrees that the copyright holder may use it in Fopla and distribute it without payment.
+
+Article 6. Source code
+1. Fopla's source code is not published. The copyright holder keeps it secret.
+2. The copyright holder may give the source code to a person who asks for it, on separately agreed terms, but is not obliged to do so.
+3. Whoever receives the source code uses it only for the permitted purpose and does not show it to others, publish it, or upload it to an outside service, including AI services.
+
+Article 7. Names
+Everyone is free to use the names Fopla and ForgePlay to refer to these products. Using them as the name or logo of your own product, or in a way that makes something look like an official product, requires separate permission.
+
+Article 8. Acceptance and violation
+1. Fopla is provided only on these terms. Whoever obtains or extracts Fopla for anything other than running it accepts these terms. This promise must be kept regardless of how far copyright protection extends. Whoever only runs Fopla has no obligations.
+2. Copying, distributing or modifying beyond what this license allows is use without permission. The permissions of the person concerned end at that moment, and that person must stop distributing and must delete what was uploaded and the copies made without permission.
+3. The copyright holder may set a period for putting things right and may restore the permissions.
+4. Whoever has only run a copy of Fopla that was distributed without permission is not held liable. We recommend switching to the official release.
+
+Article 9. Other licenses and the law
+1. This license applies only to the parts of Fopla in which the copyright holder owns or controls the rights. The GPL, LGPL and other components supplied with it follow their own licenses, and this license neither reduces the rights that those licenses give nor changes the license of the ForgePlay app.
+2. To the extent guaranteed by the LGPL of the accompanying Wine, this license does not prevent anyone from modifying for their own use, from running Fopla on a modified Wine, or from analyzing it to find problems with such modifications. Articles 3 and 5 apply to giving the results to others.
+3. This license does not prevent any use that the law does not allow a contract to prevent.
+4. Other companies' material inside Fopla follows its own licenses. It is listed in the notice supplied with the app.
+5. This license replaces the earlier terms published on October 28, 2026 (Korean time). Permissions validly received before this license was published continue on their own terms. Where a separate written agreement with the copyright holder exists, that agreement takes precedence within its scope.
+6. For texts published on GitHub, the rights that the GitHub terms give to other users also apply, within the scope of those terms.
+
+Article 10. Warranty and liability
+Fopla is provided as is. To the extent permitted by law, the copyright holder gives no warranty and is not liable for damage arising from its use. Damage caused by the copyright holder's intent or gross negligence is excepted.
+
+Article 11. Law and language
+The law of the Republic of Korea applies. If the Korean text and a translation differ, the Korean text applies. If a new version of this license is published, the Fopla that you have already received stays under the license with which you received it.

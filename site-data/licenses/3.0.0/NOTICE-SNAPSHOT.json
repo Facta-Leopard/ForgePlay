@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "version": "3.0.0",
+  "build": 15,
+  "sourceURL": "https://github.com/Facta-Leopard/ForgePlay/releases/download/v3.0.0/ForgePlay-3.0.0-15-OpenSource.tar.gz",
+  "archiveSHA256": "31619d92728d894d06b13dfe157fb15838f22407231f5a4b1eeac817ccd4c653",
+  "archiveByteSize": 163441096,
+  "files": [
+    {
+      "path": "LICENSE.md",
+      "archivePath": "Notices/LICENSE.md",
+      "byteSize": 11167,
+      "sha256": "8eb8a0aa503d21e8935b3ceeddfe8837d1fcfc673fee205896b62ce275ea006d"
+    },
+    {
+      "path": "VR-NOTICE.txt",
+      "archivePath": "Notices/LICENSES/ForgePlayVR/NOTICE.txt",
+      "byteSize": 3383,
+      "sha256": "4e9b7af7f5a5fb01822212112c03b1efe066c42f29f94807f6dfba2160268a45"
+    },
+    {
+      "path": "VR-SCOPE.json",
+      "archivePath": "Notices/LICENSES/ForgePlayVR/SCOPE.json",
+      "byteSize": 1674,
+      "sha256": "46b9960042df318194573af23b7a2805137289de0676611966f4ecc2cb61ec11"
+    },
+    {
+      "path": "COORDINATOR-SCOPE.json",
+      "archivePath": "Notices/LICENSES/ForgePlayCoordinator/SCOPE.json",
+      "byteSize": 4860,
+      "sha256": "618dd63472c57c3ac4deeae06bf830f198c7267a551c45591b2ba7059f5f1bf8"
+    },
+    {
+      "path": "COORDINATOR-CONTRACTS-LICENSE.txt",
+      "archivePath": "Notices/LICENSES/ForgePlayCoordinator/CONTRACTS-LICENSE.txt",
+      "byteSize": 1217,
+      "sha256": "c1687ea273cab0e4cdda45202fefded49f94d343337a837b0c35da2bd4e07b6e"
+    },
+    {
+      "path": "WRAPPER-PERMISSION.txt",
+      "archivePath": "Notices/LICENSES/ForgePlayWrapper/PERMISSION.txt",
+      "byteSize": 3682,
+      "sha256": "54881f7336819548324873e175a26b9fa2018d7c940ff565db8f23ca6b6d0cbd"
+    },
+    {
+      "path": "WRAPPER-SCOPE.json",
+      "archivePath": "Notices/LICENSES/ForgePlayWrapper/SCOPE.json",
+      "byteSize": 1585,
+      "sha256": "18c1d8a3d2e91de9f6810243f70ccd5078f4da677d678c8bea191778eeffba9a"
+    },
+    {
+      "path": "Supertonic2-MODEL-LICENSE.txt",
+      "archivePath": "Notices/LICENSES/Supertonic2/LICENSE",
+      "byteSize": 15007,
+      "sha256": "0d944a9110fed9a9602d60e0423a272903e7bd21ab060490774efc77c2275e9f"
+    },
+    {
+      "path": "Supertonic2-CODE-LICENSE.txt",
+      "archivePath": "Notices/LICENSES/Supertonic2/CODE-LICENSE",
+      "byteSize": 1070,
+      "sha256": "0dfe0d0ba84416fe3879d9a34f4909d8d0137c78d1e95834177b0414ac096fa2"
+    },
+    {
+      "path": "OWLv2-LICENSE.txt",
+      "archivePath": "Notices/LICENSES/OWLv2/LICENSE",
+      "byteSize": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "HyPER-GAN-LICENSE.txt",
+      "archivePath": "Notices/LICENSES/HyPERGAN/LICENSE",
+      "byteSize": 1072,
+      "sha256": "a568d11a92af5cb9c0611a154e27fed30cec8feb3e6a8fcf2e28ba5b962db508"
+    },
+    {
+      "path": "ONNXRuntime-LICENSE.txt",
+      "archivePath": "Notices/LICENSES/ONNXRuntime/LICENSE",
+      "byteSize": 1073,
+      "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c"
+    },
+    {
+      "path": "ONNXRuntime-ThirdPartyNotices.txt",
+      "archivePath": "Notices/LICENSES/ONNXRuntime/ThirdPartyNotices.txt",
+      "byteSize": 338088,
+      "sha256": "143764b952fdb1a7c69ce653bfba74a7744d6a8a573bfb73e235fba356c83de3"
+    },
+    {
+      "path": "OpenVR-LICENSE.txt",
+      "archivePath": "ThirdParty/VR/ThirdParty/OpenVR/LICENSE",
+      "byteSize": 1488,
+      "sha256": "f56ff606104d4ef18e617921a75c73ad73b5a1a1d70c69590c29de16919e04ad"
+    },
+    {
+      "path": "RuntimeSBOM.json",
+      "archivePath": "ForgePlay/Mac/Resources/Runners/ForgePlayRuntime/RuntimeSBOM.json",
+      "byteSize": 142098,
+      "sha256": "65746eb9e187ff90a50e192847ab9c3712141ca98637d23e1906f661a4835276"
+    },
+    {
+      "path": "LUPAIN-README.md",
+      "archivePath": "Notices/LICENSES/Lupain/README.md",
+      "byteSize": 3855,
+      "sha256": "ec4cb27fed8f2734b63b095a1259a7cae4a85e0b70864d7d7f64067c3d3fa084"
+    },
+    {
+      "path": "LUPAIN-SCOPE.json",
+      "archivePath": "Notices/LICENSES/Lupain/SCOPE.json",
+      "byteSize": 2257,
+      "sha256": "cfae5d14bdbc12441aec2db1855a00b13a24220025e72e7d5e350910bd97ddbe"
+    },
+    {
+      "path": "LUPAIN-GPL-3.0-only.txt",
+      "archivePath": "Notices/LICENSES/Lupain/GPL-3.0-only.txt",
+      "byteSize": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "SpoofDPI-Apache-2.0.txt",
+      "archivePath": "Notices/LICENSES/Lupain/ThirdParty/SpoofDPI-Apache-2.0.txt",
+      "byteSize": 11347,
+      "sha256": "c834b41322e30282f9c917b73c0490389f4f6c52ae888547e37e6436e4c094e7"
+    },
+    {
+      "path": "LUPAIN-dependency-register.json",
+      "archivePath": "Notices/LICENSES/Lupain/ThirdParty/dependency-register.json",
+      "byteSize": 11653,
+      "sha256": "b0c8bfc2de111c8f227ab7355016d6e81047a3b4ba6049356c4a7cc2b13bb6ea"
+    },
+    {
+      "path": "LUPAIN-spoofdpi.sbom.json",
+      "archivePath": "Notices/LICENSES/Lupain/ThirdParty/spoofdpi.sbom.json",
+      "byteSize": 64030,
+      "sha256": "ce3e8072c90bd75f71679a93c74ee6092d552fc5b85255d406974f88b297bd3b"
+    },
+    {
+      "path": "ColorStyles-README.md",
+      "archivePath": "Notices/LICENSES/ColorStyles/README.md",
+      "byteSize": 1452,
+      "sha256": "de5cbd1a833d691711ab541e9ae9f3701ba41d51cb9c3865f92d394f876d22c6"
+    },
+    {
+      "path": "WebM-NOTICE.md",
+      "archivePath": "Notices/LICENSES/WebM/NOTICE.md",
+      "byteSize": 2756,
+      "sha256": "e4f72a84c1383742bb3c51966a1d2e63bc4006ab638595ffc896072c8b3fad98"
+    },
+    {
+      "path": "Fopla-LICENSE.ko.txt",
+      "archivePath": "Notices/LICENSES/Fopla/LICENSE.ko.txt",
+      "byteSize": 8566,
+      "sha256": "911046e1b41ac698f5027f6b933d653b2ac67e4be8e3ecc8bc6a18b115c368ff"
+    },
+    {
+      "path": "Fopla-LICENSE.txt",
+      "archivePath": "Notices/LICENSES/Fopla/LICENSE.txt",
+      "byteSize": 8163,
+      "sha256": "7ea46a854ce2a32ac97974ed07b5ffde803cde9ea5472ed1c26de6f5713a8fd2"
+    },
+    {
+      "path": "Fopla-README.md",
+      "archivePath": "Notices/LICENSES/Fopla/README.md",
+      "byteSize": 5283,
+      "sha256": "dcea72c95b14ab6fc19a566c41d3a1c4645b4203504076f6f2f6b7ac7db12965"
+    },
+    {
+      "path": "Fopla-DirectXShaderCompiler-LICENSE.txt",
+      "archivePath": "Notices/LICENSES/Fopla/ThirdParty/DirectXShaderCompiler-LICENSE.txt",
+      "byteSize": 29241,
+      "sha256": "27a49e35d1da96eba18fba54bc882667ff0ff8c0254f16f2b6e165d605ba7df8"
+    },
+    {
+      "path": "Fopla-DirectXShaderCompiler-ThirdPartyNotices.txt",
+      "archivePath": "Notices/LICENSES/Fopla/ThirdParty/DirectXShaderCompiler-ThirdPartyNotices.txt",
+      "byteSize": 11256,
+      "sha256": "19512a5d0a015ef16d167272c164da49a604614a786206212a80ad486ed0be6d"
+    },
+    {
+      "path": "Fopla-DirectX-Headers-LICENSE.txt",
+      "archivePath": "Notices/LICENSES/Fopla/ThirdParty/DirectX-Headers-LICENSE.txt",
+      "byteSize": 1093,
+      "sha256": "903df5512f7d02609fed0c780a9b704f5a3eeb6e4d84ebe42a29845c81899a3c"
+    },
+    {
+      "path": "Fopla-OpenGL-Registry-LICENSE.txt",
+      "archivePath": "Notices/LICENSES/Fopla/ThirdParty/OpenGL-Registry-LICENSE.txt",
+      "byteSize": 1247,
+      "sha256": "4e37be89cafa76fa39ea576c64a9e2434bbf2a9cdc6154b5270befbd29403a0e"
+    },
+    {
+      "path": "Fopla-MinGW-w64-runtime-LICENSE.txt",
+      "archivePath": "Notices/LICENSES/Fopla/ThirdParty/MinGW-w64-runtime-LICENSE.txt",
+      "byteSize": 12155,
+      "sha256": "1db8da07b436c68833c0673ffee3d9fcb2526047f3820b81661865dfedc79a1f"
+    },
+    {
+      "path": "Fopla-winpthreads-LICENSE.txt",
+      "archivePath": "Notices/LICENSES/Fopla/ThirdParty/winpthreads-LICENSE.txt",
+      "byteSize": 2883,
+      "sha256": "63263614cdd29f2f93cba85e992f041b31f9fc7b4033692f31269489a8a1b177"
+    },
+    {
+      "path": "Fopla-NVAPI-LICENSE.txt",
+      "archivePath": "Notices/LICENSES/Fopla/ThirdParty/NVAPI-LICENSE.txt",
+      "byteSize": 1326,
+      "sha256": "2a756f73cde5ab4e22459daf4ff362dfe71236589ed748f0db8f3c034a2bd2a6"
+    },
+    {
+      "path": "Fopla-AMD-AGS-LICENSE.txt",
+      "archivePath": "Notices/LICENSES/Fopla/ThirdParty/AMD-AGS-LICENSE.txt",
+      "byteSize": 1254,
+      "sha256": "b999d8524beee079c37a5da9a53efb86793762e6bf89a4e899ad7650fb977138"
+    },
+    {
+      "path": "Metal-Shader-Converter-LICENSE.txt",
+      "archivePath": "Notices/LICENSES/Fopla/ThirdParty/Metal-Shader-Converter-LICENSE.txt",
+      "byteSize": 16054,
+      "sha256": "42598b979a81d6f448594f015cfb5e5ae416b9614c005bc9d6aef565614a6c97"
+    },
+    {
+      "path": "Metal-Shader-Converter-ACKNOWLEDGEMENTS.txt",
+      "archivePath": "Notices/LICENSES/Fopla/ThirdParty/Metal-Shader-Converter-ACKNOWLEDGEMENTS.txt",
+      "byteSize": 10088,
+      "sha256": "794060c56c400daed4979f120a37bfac6e4e59dc582dbf1376490a46cefe9cd3"
+    }
+  ]
+}
