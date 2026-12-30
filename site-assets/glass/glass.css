@@ -510,6 +510,8 @@ html.locale-pending body{visibility:hidden}
 /* 색을 채운 버튼: 강조색 면, 옆면은 면보다 어둡게 */
 :root:not(#fp) :where(.btn,.button.primary,.guide-vr-primary){--face:var(--accent);--k-body:transparent;--side:color-mix(in srgb,var(--accent) 70%,#000);--edge:color-mix(in srgb,var(--accent) 82%,#000);color:var(--on-accent)}
 @media (prefers-color-scheme:dark){:root:not(#fp) :where(.btn,.button.primary,.guide-vr-primary){--side:color-mix(in srgb,var(--accent) 52%,#000);--edge:color-mix(in srgb,var(--accent) 65%,#fff)}}
+/* 예전 밝은 판에 맞춘 검은 글자색이 남은 버튼: 어두운 화면에서는 밝은 글자로 */
+@media (prefers-color-scheme:dark){:root:not(#fp) :is(.update-feedback-button,.guide-download,.sponsor-cta,.v2-lessons>button[data-v2-expand]),:root:not(#fp) :is(.update-feedback-button,.guide-download,.sponsor-cta,.v2-lessons>button[data-v2-expand]):hover{color:var(--label)}}
 /* 작은 것은 옆면 1.5px */
 :root:not(#fp) :where(.compatibility-blocked-button,.quiet-button){--lift:1.5px}
 /* 동그란 것: 빛이 원판 전체에 둥글게 */
