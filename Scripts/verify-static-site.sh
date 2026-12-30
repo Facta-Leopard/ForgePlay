@@ -1773,7 +1773,7 @@ if developer_apps_database.get("schemaVersion") != 2:
 if developer_apps_schema.get("$schema") != "https://json-schema.org/draft/2020-12/schema":
     raise SystemExit("developer app schema must use JSON Schema draft 2020-12")
 if developer_apps_database.get("sourceRevision") != (
-    "7b2734bbae93717d48aaaf509e234dc5d6a27131"
+    "583729581de963cb68ed1bb4ac6fee95d3d4132b"
 ):
     raise SystemExit("developer app catalog must identify the reviewed shared catalog blob")
 

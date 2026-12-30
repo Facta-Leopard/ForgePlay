@@ -431,14 +431,14 @@
       "按需要安裝元件"
     ],
     "newFeatures": [
-      "2.5.0 주요 기능",
-      "Explore 2.5.0 features",
-      "Funktionen in 2.5.0",
-      "Funciones de 2.5.0",
-      "Fonctions de 2.5.0",
-      "2.5.0の主な機能",
-      "2.5.0 主要功能",
-      "2.5.0 主要功能"
+      "주요 기능 살펴보기",
+      "Explore key features",
+      "Wichtige Funktionen",
+      "Funciones principales",
+      "Fonctions principales",
+      "主な機能を見る",
+      "查看主要功能",
+      "查看主要功能"
     ],
     "invalidPNG": [
       "표시 가능한 단일 PNG를 선택하세요(최대 2048×2048, 16MiB).",
@@ -1752,43 +1752,43 @@
     },
     "rotk14": {
       "ko": [
-        "Steam판 삼국지 14(App ID 872410)만을 위한 실험적 영상 프로필입니다. 별도 Windows 환경을 복제·재사용하며 그래픽 백엔드는 DXMT로 고정됩니다.",
-        "해당 게임과 DXMT 실행 조건이 맞을 때 기존 D3D9 영상 표면 연결 처리를 적용합니다. 코덱 설치, 게임 파일 교체, 모든 게임의 오버레이 해제 기능은 아니며 실제 영상 재생 개선은 아직 확인이 필요합니다.",
+        "Steam판 삼국지 14(App ID 872410)만을 위한 실험적 영상 프로필입니다. 별도 Windows 환경을 복제·재사용하며 그래픽 백엔드는 포플라(Fopla)로 고정됩니다.",
+        "이 게임에만 적용됩니다. 코덱을 설치하거나 게임 파일을 바꾸거나 모든 게임의 오버레이를 끄는 기능은 아니며, 실제 영상 재생이 나아지는지는 아직 확인이 필요합니다.",
         "일반 실행과 이 프로필을 전환하기 전 Steam을 종료하세요. 연결한 외부 게임·문서 폴더는 공유될 수 있습니다. 이 웹 가이드는 설명과 조작 예시만 제공하며 실제 환경이나 게임을 실행하지 않습니다."
       ],
       "en": [
-        "An experimental video profile only for the Steam edition of Romance of the Three Kingdoms XIV (App ID 872410). It clones and reuses a separate Windows environment with DXMT fixed as the graphics backend.",
-        "The existing D3D9 video-surface bridge applies only to the matching game and DXMT path. It does not install codecs, replace game files or disable overlays for all games. Actual video playback improvements still need confirmation.",
+        "An experimental video profile only for the Steam edition of Romance of the Three Kingdoms XIV (App ID 872410). It clones and reuses a separate Windows environment with Fopla fixed as the graphics backend.",
+        "It applies only to this game. It does not install codecs, replace game files or disable overlays for all games. Actual video playback improvements still need confirmation.",
         "Quit Steam before switching between standard launch and this profile. Linked external game/document folders may remain shared. This web guide only demonstrates the controls; it does not run real environments or games."
       ],
       "de": [
-        "Experimentelles Videoprofil nur für die Steam-Version von Romance of the Three Kingdoms XIV (App-ID 872410). Eine separate Windows-Umgebung wird kopiert und wiederverwendet; DXMT ist als Grafik-Backend festgelegt.",
-        "Die bestehende D3D9-Videoflächenbrücke gilt nur für das passende Spiel mit DXMT. Es werden keine Codecs installiert, Spieldateien ersetzt oder Overlays für alle Spiele abgeschaltet. Verbesserungen der Wiedergabe müssen noch bestätigt werden.",
+        "Experimentelles Videoprofil nur für die Steam-Version von Romance of the Three Kingdoms XIV (App-ID 872410). Eine separate Windows-Umgebung wird kopiert und wiederverwendet; Fopla ist als Grafik-Backend festgelegt.",
+        "Es gilt nur für dieses Spiel. Es werden keine Codecs installiert, Spieldateien ersetzt oder Overlays für alle Spiele abgeschaltet. Verbesserungen der Wiedergabe müssen noch bestätigt werden.",
         "Beende Steam vor dem Wechsel zwischen normalem Start und diesem Profil. Verknüpfte externe Spiel-/Dokumentordner können gemeinsam genutzt bleiben. Diese Webanleitung simuliert nur die Bedienung und startet keine echten Umgebungen oder Spiele."
       ],
       "es": [
-        "Perfil de vídeo experimental exclusivo para Romance of the Three Kingdoms XIV de Steam (App ID 872410). Clona y reutiliza un entorno Windows separado con DXMT como backend fijo.",
-        "El puente de superficies de vídeo D3D9 existente solo se aplica al juego correspondiente con DXMT. No instala códecs, sustituye archivos ni desactiva superposiciones para todos los juegos. La mejora real de reproducción aún requiere confirmación.",
+        "Perfil de vídeo experimental exclusivo para Romance of the Three Kingdoms XIV de Steam (App ID 872410). Clona y reutiliza un entorno Windows separado con Fopla como backend fijo.",
+        "Solo se aplica a este juego. No instala códecs, sustituye archivos ni desactiva superposiciones para todos los juegos. La mejora real de reproducción aún requiere confirmación.",
         "Cierra Steam antes de alternar entre el inicio normal y este perfil. Las carpetas externas vinculadas de juegos/documentos pueden seguir compartidas. Esta guía solo simula controles y no ejecuta entornos ni juegos reales."
       ],
       "fr": [
-        "Profil vidéo expérimental réservé à Romance of the Three Kingdoms XIV sur Steam (App ID 872410). Il copie et réutilise un environnement Windows séparé avec DXMT comme backend fixe.",
-        "Le pont de surfaces vidéo D3D9 existant ne s’applique qu’au jeu correspondant sous DXMT. Il n’installe pas de codecs, ne remplace pas de fichiers et ne désactive pas les surcouches pour tous les jeux. L’amélioration réelle reste à confirmer.",
+        "Profil vidéo expérimental réservé à Romance of the Three Kingdoms XIV sur Steam (App ID 872410). Il copie et réutilise un environnement Windows séparé avec Fopla comme backend fixe.",
+        "Il ne s’applique qu’à ce jeu. Il n’installe pas de codecs, ne remplace pas de fichiers et ne désactive pas les surcouches pour tous les jeux. L’amélioration réelle reste à confirmer.",
         "Quittez Steam avant de passer du lancement normal à ce profil. Les dossiers externes de jeux/documents liés peuvent rester partagés. Ce guide simule les commandes sans exécuter de véritables jeux ou environnements."
       ],
       "ja": [
-        "Steam版三國志14（App ID 872410）専用の実験的な動画プロファイルです。別のWindows環境を複製して再利用し、描画バックエンドはDXMTに固定します。",
-        "対応ゲームをDXMTで実行した場合のみ既存のD3D9動画サーフェスブリッジを適用します。コーデックの導入、ゲームファイルの交換、全ゲームのオーバーレイ解除は行いません。実際の動画改善は確認が必要です。",
+        "Steam版三國志14（App ID 872410）専用の実験的な動画プロファイルです。別のWindows環境を複製して再利用し、描画バックエンドはFoplaに固定します。",
+        "このゲームにのみ適用されます。コーデックの導入、ゲームファイルの交換、全ゲームのオーバーレイ解除は行いません。実際の動画改善は確認が必要です。",
         "通常起動とこのプロファイルを切り替える前にSteamを終了してください。接続済みの外部ゲーム／書類フォルダーは共有される場合があります。このWebガイドは操作例であり、実際の環境やゲームは起動しません。"
       ],
       "zh-Hans": [
-        "仅供 Steam 版三国志 14（App ID 872410）使用的实验性视频配置。复制并复用独立 Windows 环境，图形后端固定为 DXMT。",
-        "仅在对应游戏通过 DXMT 运行时应用既有 D3D9 视频表面桥接处理。不安装编解码器、不替换游戏文件，也不会关闭所有游戏的叠加层。实际视频改善仍需确认。",
+        "仅供 Steam 版三国志 14（App ID 872410）使用的实验性视频配置。复制并复用独立 Windows 环境，图形后端固定为 Fopla。",
+        "仅适用于此游戏。不安装编解码器、不替换游戏文件，也不会关闭所有游戏的叠加层。实际视频改善仍需确认。",
         "切换普通启动与此配置前请退出 Steam。已连接的外部游戏、文档文件夹可能继续共享。此网页仅演示操作，不运行实际环境或游戏。"
       ],
       "zh-Hant": [
-        "僅供 Steam 版三國志 14（App ID 872410）使用的實驗性影片設定檔。複製並重用獨立 Windows 環境，圖形後端固定為 DXMT。",
-        "僅在對應遊戲透過 DXMT 執行時套用既有 D3D9 影片表面橋接處理。不安裝編解碼器、不替換遊戲檔案，也不會關閉所有遊戲的覆蓋層。實際影片改善仍需確認。",
+        "僅供 Steam 版三國志 14（App ID 872410）使用的實驗性影片設定檔。複製並重用獨立 Windows 環境，圖形後端固定為 Fopla。",
+        "僅適用於此遊戲。不安裝編解碼器、不替換遊戲檔案，也不會關閉所有遊戲的覆蓋層。實際影片改善仍需確認。",
         "切換一般啟動與此設定檔前請結束 Steam。已連接的外部遊戲、文件資料夾可能仍共用。此網頁僅示範操作，不執行實際環境或遊戲。"
       ]
     },

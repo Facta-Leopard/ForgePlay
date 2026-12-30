@@ -13,7 +13,7 @@
         ["완료한 항목 확인하기","완료 표시를 확인하고 다음 단계로 이동합니다. Steam 로그인은 열리는 Windows용 Steam에서 직접 진행하세요."]
       ]},
       {"name":"Steam 실행", "title":"그래픽 백엔드를 선택하고 Steam을 실행하세요.", "points":[
-        ["게임에 맞는 그래픽 백엔드","64비트 DX11/12는 D3DMetal - NVIDIA, DX10/11은 DXMT 또는 DXVK, 32비트 D3D9는 WineD3D를 기준으로 선택합니다. 게임별 결과는 호환성 DB에서도 확인하세요."],
+        ["게임에 맞는 그래픽 백엔드","3.0.0부터는 포플라가 기본이며 DirectX 9·10·11·12와 OpenGL을 지원합니다. 64비트 DX11/12 게임에서 AI Coordinator나 DLSS5 Emulation을 쓰려면 D3DMetal - NVIDIA를, 32비트 D3D9 게임이 포플라에서 끊기면 WineD3D를 고르세요. 게임별 결과는 호환성 DB에서도 확인하세요."],
         ["Game Mode와 프레임 생성","새 구성의 Game Mode 기본값은 켬, Frame Generation(베타)은 꺼짐입니다. 기본 실행을 확인한 뒤 필요할 때 프레임 생성을 시험하고, 오히려 느려지면 꺼주세요."],
         ["설정을 저장하고 실행하기","‘설정 저장’으로 구성을 다음에도 재사용할 수 있습니다. ‘Steam 실행’을 누른 뒤, 열린 Windows용 Steam의 라이브러리에서 게임을 실행하세요."]
       ]},
@@ -44,7 +44,7 @@
         ["Erledigte Schritte prüfen","Prüfe die Abschlussmarkierungen und fahre fort. Melde dich direkt in der Windows-Version von Steam an, sobald sie geöffnet wird."]
       ]},
       {"name":"Steam starten", "title":"Wähle ein Grafik-Backend und starte Steam.", "points":[
-        ["Das passende Grafik-Backend","Orientiere dich an D3DMetal - NVIDIA für 64-Bit-DX11/12, DXMT oder DXVK für DX10/11 und WineD3D für 32-Bit-D3D9. Prüfe spielbezogene Ergebnisse in der Kompatibilitätsdatenbank."],
+        ["Das passende Grafik-Backend","Ab 3.0.0 ist Fopla die Voreinstellung und unterstützt DirectX 9, 10, 11, 12 und OpenGL. Wähle D3DMetal - NVIDIA für AI Coordinator oder DLSS5-Emulation in 64-Bit-Spielen mit DX11/12 und WineD3D, wenn ein 32-Bit-D3D9-Spiel mit Fopla ruckelt. Prüfe spielbezogene Ergebnisse in der Kompatibilitätsdatenbank."],
         ["Game Mode und Frame-Generierung","Bei neuen Konfigurationen ist Game Mode eingeschaltet und Frame Generation (Beta) ausgeschaltet. Prüfe zunächst den normalen Betrieb und teste die Frame-Generierung bei Bedarf. Schalte sie bei Verlangsamungen wieder aus."],
         ["Einstellungen speichern und starten","Speichere die Konfiguration zur späteren Wiederverwendung. Klicke auf Steam starten und starte das Spiel anschließend in der Bibliothek von Windows-Steam."]
       ]},
@@ -75,7 +75,7 @@
         ["Revisar los pasos completados","Comprueba las marcas de finalización y continúa. Inicia sesión directamente en la versión de Steam para Windows cuando se abra."]
       ]},
       {"name":"Iniciar Steam", "title":"Elige un backend gráfico e inicia Steam.", "points":[
-        ["El backend gráfico adecuado","Como punto de partida, usa D3DMetal - NVIDIA para DX11/12 de 64 bits, DXMT o DXVK para DX10/11 y WineD3D para D3D9 de 32 bits. Consulta los resultados de cada juego en la base de compatibilidad."],
+        ["El backend gráfico adecuado","Desde la 3.0.0, Fopla es la opción predeterminada y admite DirectX 9, 10, 11, 12 y OpenGL. Elige D3DMetal - NVIDIA para usar AI Coordinator o la emulación DLSS5 en juegos DX11/12 de 64 bits, y WineD3D si un juego D3D9 de 32 bits da tirones con Fopla. Consulta los resultados de cada juego en la base de compatibilidad."],
         ["Game Mode y generación de fotogramas","Las configuraciones nuevas tienen Game Mode activado y Frame Generation (beta) desactivado. Comprueba primero el funcionamiento normal y prueba la generación si la necesitas. Desactívala si empeora el rendimiento."],
         ["Guardar e iniciar","Guarda la configuración para volver a usarla. Pulsa Iniciar Steam y ejecuta el juego desde la biblioteca de la ventana de Steam para Windows."]
       ]},
@@ -106,7 +106,7 @@
         ["Vérifier les étapes terminées","Vérifiez les marques de validation et passez à la suite. Connectez-vous directement dans la version Windows de Steam lorsqu’elle s’ouvre."]
       ]},
       {"name":"Lancer Steam", "title":"Choisissez un moteur graphique et lancez Steam.", "points":[
-        ["Choisir le backend adapté au jeu","Partez de D3DMetal - NVIDIA pour DX11/12 64 bits, DXMT ou DXVK pour DX10/11 et WineD3D pour D3D9 32 bits. Consultez les résultats propres au jeu dans la base de compatibilité."],
+        ["Choisir le backend adapté au jeu","À partir de la 3.0.0, Fopla est le choix par défaut et prend en charge DirectX 9, 10, 11, 12 et OpenGL. Choisissez D3DMetal - NVIDIA pour AI Coordinator ou l’émulation DLSS5 dans les jeux DX11/12 64 bits, et WineD3D si un jeu D3D9 32 bits saccade avec Fopla. Consultez les résultats propres au jeu dans la base de compatibilité."],
         ["Game Mode et génération d’images","Les nouvelles configurations activent Game Mode et désactivent Frame Generation (bêta). Vérifiez d’abord le fonctionnement normal, puis essayez la génération si nécessaire. Désactivez-la si elle ralentit le jeu."],
         ["Enregistrer et lancer","Enregistrez la configuration pour la réutiliser. Cliquez sur Lancer Steam, puis lancez votre jeu depuis la bibliothèque de la fenêtre Steam pour Windows."]
       ]},
@@ -137,7 +137,7 @@
         ["完了した項目を確認する","完了マークを確認して次へ進みます。Steamへのログインは、開いたWindows版Steamで直接行ってください。"]
       ]},
       {"name":"Steamを起動", "title":"グラフィックスバックエンドを選んでSteamを起動します。", "points":[
-        ["ゲームに合うバックエンド","64ビットDX11/12はD3DMetal - NVIDIA、DX10/11はDXMTまたはDXVK、32ビットD3D9はWineD3Dを目安に選びます。ゲーム別の結果は互換性DBでも確認できます。"],
+        ["ゲームに合うバックエンド","3.0.0からはFoplaが初期設定で、DirectX 9・10・11・12とOpenGLに対応します。64ビットDX11/12のゲームでAI CoordinatorやDLSS5エミュレーションを使う場合はD3DMetal - NVIDIAを、32ビットD3D9ゲームがFoplaでスタッターを起こす場合はWineD3Dを選びます。ゲーム別の結果は互換性DBでも確認できます。"],
         ["Game Modeとフレーム生成","新しい構成ではGame Modeはオン、Frame Generation（ベータ）はオフが初期値です。通常動作を確認してから必要に応じてフレーム生成を試し、遅くなる場合はオフにしてください。"],
         ["設定を保存して起動","設定を保存すると次回も再利用できます。「Steamを起動」を押し、開いたWindows版Steamのライブラリからゲームを実行してください。"]
       ]},
@@ -168,7 +168,7 @@
         ["确认已完成的项目","确认完成标记后进入下一步。Steam打开后，请直接在Windows版Steam中登录。"]
       ]},
       {"name":"启动Steam", "title":"选择图形后端并启动 Steam。", "points":[
-        ["选择适合游戏的图形后端","可从这些对应关系入手：64位DX11/12使用D3DMetal - NVIDIA，DX10/11使用DXMT或DXVK，32位D3D9使用WineD3D。也请在兼容性数据库中查看具体游戏的结果。"],
+        ["选择适合游戏的图形后端","从 3.0.0 起默认使用 Fopla，支持 DirectX 9、10、11、12 和 OpenGL。要在 64 位 DX11/12 游戏中使用 AI Coordinator 或 DLSS5 模拟，请选择 D3DMetal - NVIDIA；如果 32 位 D3D9 游戏在 Fopla 上卡顿，请选择 WineD3D。也请在兼容性数据库中查看具体游戏的结果。"],
         ["Game Mode与帧生成","新配置默认开启Game Mode、关闭Frame Generation（测试版）。先确认游戏正常运行，再按需尝试帧生成；如果反而变慢，请关闭它。"],
         ["保存设置并启动","保存配置后，下次可以继续使用。点击启动Steam，再从打开的Windows版Steam游戏库中运行游戏。"]
       ]},
@@ -199,7 +199,7 @@
         ["確認已完成的項目","確認完成標記後前往下一步。Steam開啟後，請直接在Windows版Steam中登入。"]
       ]},
       {"name":"啟動Steam", "title":"選擇圖形後端並啟動 Steam。", "points":[
-        ["選擇適合遊戲的繪圖後端","可從這些對應關係開始：64位元DX11/12使用D3DMetal - NVIDIA，DX10/11使用DXMT或DXVK，32位元D3D9使用WineD3D。也請在相容性資料庫查看個別遊戲的結果。"],
+        ["選擇適合遊戲的繪圖後端","從 3.0.0 起預設使用 Fopla，支援 DirectX 9、10、11、12 和 OpenGL。要在 64 位元 DX11/12 遊戲中使用 AI Coordinator 或 DLSS5 模擬，請選擇 D3DMetal - NVIDIA；如果 32 位元 D3D9 遊戲在 Fopla 上卡頓，請選擇 WineD3D。也請在相容性資料庫查看個別遊戲的結果。"],
         ["Game Mode與影格生成","新設定預設開啟Game Mode、關閉Frame Generation（測試版）。先確認遊戲正常執行，再依需要嘗試影格生成；如果反而變慢，請將它關閉。"],
         ["儲存設定並啟動","儲存設定後，下次可以繼續使用。點選啟動Steam，再從開啟的Windows版Steam收藏庫執行遊戲。"]
       ]},
@@ -230,7 +230,7 @@
         ["Check the completed items","Check completion marks and move to the next step. Sign in directly in the Windows version of Steam when it opens."]
       ]},
       {"name":"Launch Steam", "title":"Choose a graphics backend and launch Steam.", "points":[
-        ["Match the graphics backend to the game","Use D3DMetal - NVIDIA for 64-bit DX11/12, DXMT or DXVK for DX10/11, and WineD3D for 32-bit D3D9 as a starting point. Check the compatibility DB for game-specific results."],
+        ["Match the graphics backend to the game","From 3.0.0, Fopla is the default and supports DirectX 9, 10, 11, 12 and OpenGL. Choose D3DMetal - NVIDIA for AI Coordinator or DLSS5 Emulation in 64-bit DX11/12 games, and WineD3D if a 32-bit D3D9 game stutters with Fopla. Check the compatibility DB for game-specific results."],
         ["Game Mode and frame generation","New configurations default to Game Mode on and Frame Generation (beta) off. Confirm normal operation first, then try frame generation when needed. Turn it off if it makes the game slower."],
         ["Save the settings and launch","Save the configuration to reuse it next time. Click Launch Steam, then launch your game from the library in the Windows Steam window."]
       ]},

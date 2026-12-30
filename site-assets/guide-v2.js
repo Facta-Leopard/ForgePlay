@@ -25,7 +25,8 @@
     if(expandedWindow){root.setAttribute('role','dialog');root.setAttribute('aria-modal','true');let branch=root;while(branch.parentElement){for(const sibling of branch.parentElement.children){if(sibling===branch||inertBackground.has(sibling))continue;inertBackground.set(sibling,sibling.inert);sibling.inert=true;}branch=branch.parentElement;if(branch===document.body)break;}}
     else{root.setAttribute('role','region');root.removeAttribute('aria-modal');for(const[element,previous]of inertBackground)element.inert=previous;inertBackground.clear();}
   };
-  const freshConfig = () => ({renderer:"D3DMetal - NVIDIA", neural:false, coordinator:false, highlights:true, assistantText:true, assistantVoice:true, voiceStyle:"F1", pitch:3.5, rate:1, method:"HyPER-GAN", resolution:"native", style:"Cityscapes", passes:1, strength:100, fg:false, interpolation:"Simple", frameCheck:true, gameMode:true, network:"standard", microphone:false, vram:"auto", heap:true, retina:false});
+  // 3.0.0 starts with Fopla; the game profiles start with D3DMetal, except the one that is fixed to Fopla.
+  const freshConfig = () => ({renderer:view==='profiles'&&state.profile!=='rotk14'?"D3DMetal - NVIDIA":"Fopla", neural:false, coordinator:false, highlights:true, assistantText:true, assistantVoice:true, voiceStyle:"F1", pitch:3.5, rate:1, method:"HyPER-GAN", resolution:"native", style:"Cityscapes", passes:1, strength:100, fg:false, interpolation:"Simple", frameCheck:true, gameMode:true, network:"standard", microphone:false, vram:"auto", heap:true, retina:false});
   const fresh = () => ({configs:{}, saved:{}, ready:true, setup:9, launched:{}, installed:{steam:true}, file:null, installer:false, library:null, profileRoot:false, profileSaved:false, theme:"system", pointer:false, keyboardMapping:window.ForgePlayKeyboardDemo.initial(), quitKeys:false, switchKeys:false, spaces:false, screenshots:false, awdl:true, retained:30, logLimit:30, autoCleanup:true, aiEnabled:false, appPlatform:'mac', chat:[], snapshots:[{id:"Recovery-example",protected:false},{id:"Manual-backup-example",protected:true}], snapshotLoaded:false, checkedController:false, expanded:{}, tickerPaused:false});
   const newState = () => Object.assign(fresh(),{retina:false,savedRetina:false,profile:"renpy",profilePlatform:'steam',poppleTips:true,advanced:true,coordinatorPrefs:{accepted:false,details:false,mode:"pushToTalk",shortcut:"Fn",position:"frame-check",bubbleColor:"navy",boxColor:"cyan",bubbleWidth:300,bubbleFont:13,maxBox:10,targets:"",instructions:""}});
   let state = newState();
@@ -100,12 +101,12 @@
   const setWorkspace = id => {workspace=id;render(true);};
   const renderers = parent => {
     const c=config(), group=node("div","sim-renderers");
-    for(const [name,api] of [["D3DMetal - NVIDIA","DirectX 11/12 · 64-bit"],["DXMT","0.80 · DirectX 10/11"],["DXVK","DirectX 10/11"],["WineD3D","Direct3D 9 · 32-bit · OpenGL"]]){
-      const b=btn("",()=>{c.renderer=name;if(name==='WineD3D')c.coordinator=false;render();},c.renderer===name?"sim-selected":"");b.id="v2-renderer-"+name.replaceAll(" ","");b.setAttribute("aria-pressed",String(c.renderer===name));const caption=node('span');caption.append(node("strong","",name),node("small","",api));b.append(symbol(c.renderer===name?'checkCircleFill':'circle',18),caption);
-      if(view==='profiles'&&state.profile==='rotk14')b.disabled=name!=='DXMT';
-      if(name==="DXVK")b.title=M('dxvk');group.append(b);
+    for(const [name,api] of [["Fopla","DirectX 9/10/11/12 · OpenGL · 64/32-bit"],["D3DMetal - NVIDIA","DirectX 11/12 · 64-bit"],["WineD3D","Direct3D 9 · 32-bit · OpenGL"]]){
+      const b=btn("",()=>{c.renderer=name;if(name!=='D3DMetal - NVIDIA')c.coordinator=false;if(name==='Fopla'){c.neural=false;if(c.interpolation!=='Motion Quality')c.interpolation='Simple';}render();},c.renderer===name?"sim-selected":"");b.id="v2-renderer-"+name.replaceAll(" ","");b.setAttribute("aria-pressed",String(c.renderer===name));const caption=node('span');caption.append(node("strong","",name),node("small","",api));b.append(symbol(c.renderer===name?'checkCircleFill':'circle',18),caption);
+      if(view==='profiles'&&state.profile==='rotk14')b.disabled=name!=='Fopla';
+      group.append(b);
     }
-    const heading=node('div','v2-form-heading');heading.append(node('strong','',U(view==='steam'?"다음 Steam 실행 설정":"렌더러")),info(U("렌더러"),C('backendIntro')+'\n\n'+M('dxvk')));parent.append(heading,group);
+    const heading=node('div','v2-form-heading');heading.append(node('strong','',U(view==='steam'?"다음 Steam 실행 설정":"렌더러")),info(U("렌더러"),C('backendIntro')+'\n\n'+M('fopla')));parent.append(heading,group);
   };
   const coordinatorSlider = (parent,label,obj,key,min,max,step,suffix='') => {
     const row=node('label','sim-field v2-coordinator-slider'),input=node('input'),value=node('output');input.type='range';input.id='v2-coordinator-'+key;input.min=min;input.max=max;input.step=step;input.value=obj[key];input.setAttribute('aria-label',label);value.htmlFor=input.id;
@@ -170,17 +171,24 @@
       if(c.coordinator){c.coordinator=false;render();return;}
       if(state.coordinatorPrefs.accepted){c.coordinator=true;state.coordinatorPrefs.details=true;render();}else coordinatorNoticeView(c,true);
     },'sim-switch');control.id='v2-coordinator-toggle';control.setAttribute('role','switch');control.setAttribute('aria-label',M('coordinator'));control.setAttribute('aria-checked',String(c.coordinator));control.append(node('span'));
-    control.disabled=!c.coordinator&&(c.neural||c.renderer==='WineD3D');row.append(label,control);parent.append(row);
+    control.disabled=!c.coordinator&&(c.neural||c.renderer!=='D3DMetal - NVIDIA');row.append(label,control);parent.append(row);
     if(c.neural)note(parent,U('DLSS5를 먼저 끄면 AI Coordinator를 켤 수 있습니다.'),true);
-    if(c.renderer==='WineD3D')note(parent,U('AI Coordinator는 D3DMetal, DXMT, DXVK에서 사용할 수 있습니다.'),true);
+    if(c.renderer!=='D3DMetal - NVIDIA')note(parent,U('AI Coordinator는 D3DMetal - NVIDIA에서만 사용할 수 있습니다.'),true);
     if(c.coordinator){toggle(parent,U('영역 박스와 은은한 강조'),c,'highlights',M('boxHelp'));toggle(parent,U('말풍선 안내'),c,'assistantText',M('appearanceHelp'));toggle(parent,U('음성 안내'),c,'assistantVoice',M('voiceHelp'));}
     parent.append(btn(U('AI Coordinator 사용 금지 목록'),()=>coordinatorNoticeView(c),'','list'));
     const details=node('details','v2-disclosure v2-coordinator-details');details.open=state.coordinatorPrefs.details;details.append(node('summary','',U('Coordinator 세부 설정')));details.addEventListener('toggle',()=>{state.coordinatorPrefs.details=details.open;});const body=node('div','v2-coordinator-settings');coordinatorDetails(body,c);details.append(body);parent.append(details);
   };
   const processing = parent => {
     const c=config(), block=node("div","v2-processing");
+    toggle(block,"Frame Check",c,"frameCheck",helpText("framecheck")+'\n\n'+R('frameRecovery250'));
+    toggle(block,U("Frame Generation (베타)"),c,"fg",helpText("fg")+'\n\n'+R('fgRecovery250'));
+    if(c.fg){select(block,U("프레임 생성 방식"),c,"interpolation",(c.renderer==='Fopla'?["Simple","Motion Quality"]:["Simple","Motion Lite","Motion Quality","Motion Repair"]).map(n=>[n,U(n)]),null,U({"Simple":"같은 위치의 두 화면을 섞습니다. 부담이 가장 적지만 움직이는 물체가 겹쳐 보일 수 있습니다.","Motion Lite":"작은 영역의 움직임을 찾아 중간 위치에 표시합니다. 복잡한 경계에서는 오차가 생길 수 있습니다.","Motion Quality":"더 촘촘하게 움직임을 추정합니다. 세밀한 움직임에 유리하지만 GPU 부담이 늘어납니다.","Motion Repair":"정밀 추정 후 작은 빈틈과 어긋난 경계를 원본 화면에서 다시 찾아 복원합니다. 두 원본에 없는 내용은 복원할 수 없습니다."}[c.interpolation]));
+      const fps=actions(btn("120 FPS",()=>show("120 FPS",C("target")),"sim-selected"));for(const n of [144,240]){const b=btn(`${n} FPS · ${U("준비 중")}`,()=>{});b.disabled=true;fps.append(b);}block.append(node("p","sim-note",U("목표 표시 FPS")),fps);
+    }
+    coordinatorControl(block,c);
     toggle(block,U("DLSS5 Emulation (베타)"),c,"neural",helpText("dlss5")+'\n\n'+M('resolutionHelp'),on=>{if(on)c.frameCheck=true;});
-    block.querySelector('[data-option="neural"] button[role="switch"]').disabled=c.coordinator;
+    block.querySelector('[data-option="neural"] button[role="switch"]').disabled=c.coordinator||c.renderer==='Fopla';
+    if(c.renderer==='Fopla')note(block,U('DLSS5 Emulation은 Fopla에서 사용할 수 없습니다.'),true);
     if(c.coordinator)note(block,U('AI Coordinator를 먼저 끄면 DLSS5를 켤 수 있습니다.'),true);
     if(c.neural){
       select(block,U("보정 방식"),c,"method",[["HyPER-GAN","HyPER-GAN"],["MLX-DLSS","MLX-DLSS Neural Rendering"]]);
@@ -193,12 +201,6 @@
         slider.addEventListener("input",()=>{c.strength=Number(slider.value);value.textContent=c.strength+"%";});slider.addEventListener("change",render);row.append(node("span","",U("보정 강도")),slider,value);block.append(row);
       }
     }
-    toggle(block,U("Frame Generation (베타)"),c,"fg",helpText("fg")+'\n\n'+R('fgRecovery250'));
-    if(c.fg){select(block,U("프레임 생성 방식"),c,"interpolation",["Simple","Motion Lite","Motion Quality","Motion Repair"].map(n=>[n,U(n)]),null,U({"Simple":"같은 위치의 두 화면을 섞습니다. 부담이 가장 적지만 움직이는 물체가 겹쳐 보일 수 있습니다.","Motion Lite":"작은 영역의 움직임을 찾아 중간 위치에 표시합니다. 복잡한 경계에서는 오차가 생길 수 있습니다.","Motion Quality":"더 촘촘하게 움직임을 추정합니다. 세밀한 움직임에 유리하지만 GPU 부담이 늘어납니다.","Motion Repair":"정밀 추정 후 작은 빈틈과 어긋난 경계를 원본 화면에서 다시 찾아 복원합니다. 두 원본에 없는 내용은 복원할 수 없습니다."}[c.interpolation]));
-      const fps=actions(btn("120 FPS",()=>show("120 FPS",C("target")),"sim-selected"));for(const n of [144,240]){const b=btn(`${n} FPS · ${U("준비 중")}`,()=>{});b.disabled=true;fps.append(b);}block.append(node("p","sim-note",U("목표 표시 FPS")),fps);
-    }
-    toggle(block,"Frame Check",c,"frameCheck",helpText("framecheck")+'\n\n'+R('frameRecovery250'));
-    coordinatorControl(block,c);
     parent.append(block);
   };
   const launchView = parent => {
@@ -252,7 +254,7 @@
     if(['modding','rdr2'].includes(state.profile)){const help=card(state.profile==='modding'?R('modding'):R('rdr2'));help.append(btn(state.profile==='modding'?R('modding'):R('rdr2'),()=>release240.open(state.profile),'sim-primary'));note(help,D('notice'));parent.append(help);launchView(parent);return;}
     if(state.profile==='renpy'){launchView(parent);return;}
     if(state.profile==='rotk14'){
-      config().renderer='DXMT';
+      config().renderer='Fopla';
       const help=card(R('rotk14'));
       for(const paragraph of release240Data.sections.rotk14[locale()]||release240Data.sections.rotk14.en)note(help,paragraph);
       note(help,D('notice'));parent.append(help);launchView(parent);return;
@@ -445,7 +447,7 @@
   };
   const renderTicker = () => {
     const ticker=node('div','v2-ticker'),track=node('div','v2-ticker-track'),belt=node('div','v2-ticker-belt');
-    const thanks=C('launcherThanks')+(supporters.length?'   '+L('supporters')+' '+supporters.join(' · '):'');
+    const thanks=supporters.length?L('supporters')+' '+supporters.join(' · '):C('launcherThanks');
     const message=node('span','',thanks),repeat=node('span','',thanks);repeat.setAttribute('aria-hidden','true');belt.append(message,repeat);track.append(belt);ticker.append(track);
     const pause=btn('',()=>{state.tickerPaused=!state.tickerPaused;render();},'v2-icon-button',state.tickerPaused?'play':'pause');pause.setAttribute('aria-label',C('tickerPause'));pause.setAttribute('aria-pressed',String(state.tickerPaused));ticker.dataset.paused=String(state.tickerPaused);ticker.append(pause);
     requestAnimationFrame(()=>{if(message.isConnected){const width=message.getBoundingClientRect().width;belt.style.setProperty('--ticker-distance',(-width)+'px');belt.style.setProperty('--ticker-duration',Math.max(1,width/40)+'s');}});return ticker;
@@ -546,7 +548,7 @@
   };
   Promise.all([fetchJSON('site-data/guide-v2-map.json'),fetchJSON('site-data/guide-v2-ui.json'),fetchJSON('site-data/guide-v2-copy.json'),fetchJSON('site-data/guide-demo.json'),fetchJSON('site-data/guide-vr-copy.json'),fetchJSON('site-data/guide-launcher-copy.json'),fetchJSON('site-data/guide-desktop-copy.json'),fetchJSON('site-data/guide-coordinator-notice.json'),fetchJSON('site-data/guide-coordinator-defaults.json'),fetchJSON('site-data/guide-island-copy.json'),fetchJSON('site-data/guide-keyboard.json'),fetchJSON('site-data/guide-release240.json')]).then(async([m,u,c,d,vrCopy,lc,dc,cn,cd,ic,kd,r240])=>{
     map=m;ui=u;copy=c;demos=d;launcherCopy=lc;desktopCopy=dc;coordinatorNotice=cn;coordinatorDefaults=cd;islandCopy=ic;keyboardData=kd;release240Data=r240;for(const key of ['alwaysOnTop','topDemo','quit','minimize','restartDemo'])islandCopy.strings[key]=kd.strings[key];root.replaceChildren();const intro=node('header','sim-intro');const title=node('h2');title.dataset.v2Title='';const lead=node('p');lead.dataset.v2Lead='';intro.append(title,lead);root.append(intro);
-    const lessons=node('div','v2-lessons');for(const id of ['lessonIsland','lessonFirst','lessonKeyboard','lessonCompatibility','lessonGraphics','lessonCoordinator','lessonStorage','lessonDiagnosis']){const b=btn('',()=>{lesson=id;if(id==='lessonIsland'){enterSurface('launcher');}else if(id==='lessonFirst'){state=newState();state.ready=false;state.setup=0;enterSurface('launcher');}else if(id==='lessonDiagnosis'){go('diagnostics');return;}else if(id==='lessonKeyboard'){enterSurface('mac');view='steam';render();openKeyboard();return;}else{enterSurface('mac',true);view=id==='lessonCompatibility'?'profiles':'steam';workspace=id==='lessonStorage'?'storage':'launch';if(id==='lessonCompatibility')state.profile='renpy';if(id==='lessonCoordinator')state.coordinatorPrefs.details=true;}render();if(id==='lessonIsland')island.speak('tipMenu');if(id==='lessonCoordinator')root.querySelector('#v2-coordinator-toggle')?.scrollIntoView({block:'center'});});b.dataset.v2Lesson=id;lessons.append(b);}const reset=btn('',()=>{if(dialog.open)dialog.close();state=newState();vrDemo.reset();island.reset();release240.reset();surface='launcher';workspace='launch';view='steam';lesson='free';render();});reset.dataset.v2Reset='';lessons.append(reset);root.append(lessons);
+    const lessons=node('div','v2-lessons');for(const id of ['lessonIsland','lessonFirst','lessonKeyboard','lessonCompatibility','lessonGraphics','lessonCoordinator','lessonStorage','lessonDiagnosis']){const b=btn('',()=>{lesson=id;if(id==='lessonIsland'){enterSurface('launcher');}else if(id==='lessonFirst'){state=newState();state.ready=false;state.setup=0;enterSurface('launcher');}else if(id==='lessonDiagnosis'){go('diagnostics');return;}else if(id==='lessonKeyboard'){enterSurface('mac');view='steam';render();openKeyboard();return;}else{enterSurface('mac',true);view=id==='lessonCompatibility'?'profiles':'steam';workspace=id==='lessonStorage'?'storage':'launch';if(id==='lessonCompatibility')state.profile='renpy';if(id==='lessonCoordinator'){state.coordinatorPrefs.details=true;config().renderer='D3DMetal - NVIDIA';}}render();if(id==='lessonIsland')island.speak('tipMenu');if(id==='lessonCoordinator')root.querySelector('#v2-coordinator-toggle')?.scrollIntoView({block:'center'});});b.dataset.v2Lesson=id;lessons.append(b);}const reset=btn('',()=>{if(dialog.open)dialog.close();state=newState();vrDemo.reset();island.reset();release240.reset();surface='launcher';workspace='launch';view='steam';lesson='free';render();});reset.dataset.v2Reset='';lessons.append(reset);root.append(lessons);
     const expand=btn('',()=>{expandedWindow=!expandedWindow;applyWindowSize();if(expandedWindow)root.scrollTop=0;},'','window');expand.dataset.v2Expand='';lessons.append(expand);document.addEventListener('keydown',event=>{if(!expandedWindow||root.querySelector('dialog[open],:popover-open'))return;if(event.key==='Escape'){expandedWindow=false;applyWindowSize();expand.focus({preventScroll:true});}if(event.key==='Tab'){const focusable=[...root.querySelectorAll('button,a[href],input,select,textarea,[tabindex]')].filter(n=>!n.disabled&&n.tabIndex>=0&&n.getClientRects().length);const first=focusable[0],last=focusable.at(-1);if(event.shiftKey&&document.activeElement===first){event.preventDefault();last?.focus();}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first?.focus();}}});
     document.addEventListener('visibilitychange',()=>{root.classList.toggle('v2-document-hidden',document.hidden);if(document.hidden)mascotAnimation?.cancel();});
     document.addEventListener('forgeplay:themechange',()=>{if(state.theme==='system')render();});

@@ -574,14 +574,14 @@
       "當 Epic Games、Battle.net 或 STOVE 的瀏覽器登入未返回應用程式時，檢查並重新註冊連結。網頁僅顯示範例，不修改瀏覽器設定或應用程式關聯。"
     ],
     "vrCaption": [
-      "VR 연결 · DXMT",
-      "VR connection · DXMT",
-      "VR-Verbindung · DXMT",
-      "Conexión VR · DXMT",
-      "Connexion VR · DXMT",
-      "VR接続・DXMT",
-      "VR 连接 · DXMT",
-      "VR 連線 · DXMT"
+      "VR 연결",
+      "VR connection",
+      "VR-Verbindung",
+      "Conexión VR",
+      "Connexion VR",
+      "VR接続",
+      "VR 连接",
+      "VR 連線"
     ],
     "vrAvailability": [
       "Mac의 VR 기능은 3.0.0에 포함되어 있습니다. 실제 연결에는 별도 Vision Pro 앱 ForgePlayVP가 필요하며, App Store에서 받을 수 있습니다. 아래에서는 연결 과정을 미리 체험할 수 있습니다.",
