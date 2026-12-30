@@ -1,7 +1,7 @@
 {
   "$schema": "./compatibility.schema.json",
   "schemaVersion": 3,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-30",
   "revision": 0,
   "testProfiles": [
     {
@@ -276,6 +276,13 @@
       "chip": "M5",
       "unifiedMemoryGB": 16,
       "macOSVersion": "Golden Gate 27.2"
+    },
+    {
+      "id": "macbook-pro-16-m5-pro-24gb",
+      "platform": "MacBook Pro (16-inch)",
+      "chip": "M5 Pro",
+      "unifiedMemoryGB": 24,
+      "macOSVersion": null
     }
   ],
   "games": [
@@ -921,6 +928,13 @@
       "titles": {
         "en": "Diablo II: Resurrected",
         "ko": "디아블로 II: 레저렉션"
+      }
+    },
+    {
+      "id": "stella-sora",
+      "titles": {
+        "en": "Stella Sora",
+        "ko": "스텔라 소라"
       }
     }
   ],
@@ -3659,14 +3673,14 @@
       "reporter": "E-Schmacher",
       "testedAt": null,
       "notes": {
-        "ko": "ForgePlay 2.4.1에서 Steam판을 DXVK로 실행했을 때 발생하던 일부 숫자·텍스트 누락이 Core Fonts 원본 EXE들을 설치한 뒤 정상 표시됐다는 제보입니다.\n\n개발자 안내: 다음 업데이트에서는 ‘포플과 대화’에서 Core Fonts를 선택해 설치하고 설치 상태를 확인할 수 있도록 개선할 예정입니다.\n\n현재 설치 방법과 해결 과정: https://github.com/Facta-Leopard/ForgePlay/issues/71\n정상 표시 확인 댓글: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231",
-        "en": "Missing numbers and text in the Steam version running with DXVK on ForgePlay 2.4.1 were reported to display correctly after installing the original Core Fonts EXEs.\n\nDeveloper update: A future update is planned to let users select and install Core Fonts and check their installation status through Chat with Fopl.\n\nCurrent installation steps and resolution history: https://github.com/Facta-Leopard/ForgePlay/issues/71\nConfirmation of correct display: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231",
-        "de": "Laut Bericht werden zuvor fehlende Zahlen und Texte in der Steam-Version mit DXVK unter ForgePlay 2.4.1 nach der Installation der ursprünglichen Core-Fonts-EXEs korrekt angezeigt.\n\nEntwicklerhinweis: Ein künftiges Update soll die Auswahl und Installation von Core Fonts sowie die Prüfung ihres Installationsstatus über den Chat mit Fopl ermöglichen.\n\nAktuelle Installationsschritte und Lösungsverlauf: https://github.com/Facta-Leopard/ForgePlay/issues/71\nBestätigung der korrekten Anzeige: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231",
-        "es": "Según el reporte, los números y textos que faltaban en la versión de Steam con DXVK en ForgePlay 2.4.1 se muestran correctamente tras instalar los EXE originales de Core Fonts.\n\nAviso del desarrollador: Se prevé que una próxima actualización permita seleccionar e instalar Core Fonts y comprobar su estado de instalación mediante la conversación con Fopl.\n\nPasos actuales de instalación y proceso de resolución: https://github.com/Facta-Leopard/ForgePlay/issues/71\nConfirmación de la visualización correcta: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231",
-        "fr": "Selon le signalement, les chiffres et textes manquants dans la version Steam utilisant DXVK sous ForgePlay 2.4.1 s'affichent correctement après l'installation des EXE d'origine de Core Fonts.\n\nInformation du développeur : une prochaine mise à jour devrait permettre de choisir et d'installer Core Fonts, ainsi que de vérifier leur état d'installation, depuis la conversation avec Fopl.\n\nMéthode d'installation actuelle et suivi de la résolution : https://github.com/Facta-Leopard/ForgePlay/issues/71\nConfirmation de l'affichage correct : https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231",
-        "ja": "ForgePlay 2.4.1でSteam版をDXVKで実行した際に欠けていた一部の数字やテキストが、Core Fontsの元のEXEをインストールした後に正常表示されたとの報告です。\n\n開発者からの案内：次回のアップデートでは、Foplとの会話からCore Fontsを選んでインストールし、インストール状態を確認できるよう改善する予定です。\n\n現在のインストール方法と解決までの経緯： https://github.com/Facta-Leopard/ForgePlay/issues/71\n正常表示の確認コメント： https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231",
-        "zh-Hans": "反馈称，在 ForgePlay 2.4.1 中使用 DXVK 运行 Steam 版时缺失的部分数字和文字，在安装 Core Fonts 原版 EXE 后已正常显示。\n\n开发者说明：计划在下一次更新中，让用户通过与 Fopl 对话来选择安装 Core Fonts 并检查其安装状态。\n\n当前安装方法和解决过程： https://github.com/Facta-Leopard/ForgePlay/issues/71\n正常显示的确认留言： https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231",
-        "zh-Hant": "回報指出，在 ForgePlay 2.4.1 中使用 DXVK 執行 Steam 版時缺少的部分數字與文字，在安裝 Core Fonts 原版 EXE 後已正常顯示。\n\n開發者說明：計畫在下次更新中，讓使用者透過與 Fopl 對話來選擇安裝 Core Fonts，並檢查其安裝狀態。\n\n目前安裝方法與解決過程： https://github.com/Facta-Leopard/ForgePlay/issues/71\n正常顯示的確認留言： https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231"
+        "ko": "ForgePlay 2.4.1에서 Steam판을 DXVK로 실행했을 때 발생하던 일부 숫자·텍스트 누락이 Core Fonts 원본 EXE들을 설치한 뒤 정상 표시됐다는 제보입니다.\n\n개발자 안내: 2.5.0부터는 ‘포플과 대화’의 문제진단 화면에 있는 ‘폰트 설치’에서 필요한 글꼴을 선택해 설치하고 설치 상태를 확인할 수 있습니다.\n\n현재 설치 방법과 해결 과정: https://github.com/Facta-Leopard/ForgePlay/issues/71\n정상 표시 확인 댓글: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231",
+        "en": "Missing numbers and text in the Steam version running with DXVK on ForgePlay 2.4.1 were reported to display correctly after installing the original Core Fonts EXEs.\n\nDeveloper update: Since 2.5.0, you can select and install the fonts you need and check their installation status with Install Fonts in the diagnostics view of Talk to Fopl.\n\nCurrent installation steps and resolution history: https://github.com/Facta-Leopard/ForgePlay/issues/71\nConfirmation of correct display: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231",
+        "de": "Laut Bericht werden zuvor fehlende Zahlen und Texte in der Steam-Version mit DXVK unter ForgePlay 2.4.1 nach der Installation der ursprünglichen Core-Fonts-EXEs korrekt angezeigt.\n\nEntwicklerhinweis: Seit 2.5.0 lassen sich benötigte Schriften über „Schriften installieren“ in der Diagnoseansicht von „Mit Fopl sprechen“ auswählen und installieren; dort ist auch der Installationsstatus zu sehen.\n\nAktuelle Installationsschritte und Lösungsverlauf: https://github.com/Facta-Leopard/ForgePlay/issues/71\nBestätigung der korrekten Anzeige: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231",
+        "es": "Según el reporte, los números y textos que faltaban en la versión de Steam con DXVK en ForgePlay 2.4.1 se muestran correctamente tras instalar los EXE originales de Core Fonts.\n\nAviso del desarrollador: Desde la versión 2.5.0, el botón «Instalar fuentes» del diagnóstico de «Hablar con Fopl» permite elegir e instalar las fuentes necesarias y comprobar su estado.\n\nPasos actuales de instalación y proceso de resolución: https://github.com/Facta-Leopard/ForgePlay/issues/71\nConfirmación de la visualización correcta: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231",
+        "fr": "Selon le signalement, les chiffres et textes manquants dans la version Steam utilisant DXVK sous ForgePlay 2.4.1 s'affichent correctement après l'installation des EXE d'origine de Core Fonts.\n\nInformation du développeur : depuis la version 2.5.0, le bouton « Installer des polices » du diagnostic de « Parler à Fopl » permet de choisir et d'installer les polices nécessaires et de vérifier leur état.\n\nMéthode d'installation actuelle et suivi de la résolution : https://github.com/Facta-Leopard/ForgePlay/issues/71\nConfirmation de l'affichage correct : https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231",
+        "ja": "ForgePlay 2.4.1でSteam版をDXVKで実行した際に欠けていた一部の数字やテキストが、Core Fontsの元のEXEをインストールした後に正常表示されたとの報告です。\n\n開発者からの案内：2.5.0以降は、「ポプルと会話」の問題診断画面にある「フォントをインストール」から、必要なフォントを選んでインストールし、状態を確認できます。\n\n現在のインストール方法と解決までの経緯： https://github.com/Facta-Leopard/ForgePlay/issues/71\n正常表示の確認コメント： https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231",
+        "zh-Hans": "反馈称，在 ForgePlay 2.4.1 中使用 DXVK 运行 Steam 版时缺失的部分数字和文字，在安装 Core Fonts 原版 EXE 后已正常显示。\n\n开发者说明：自 2.5.0 起，可在“与 Fopl 对话”的问题诊断界面通过“安装字体”选择并安装所需字体，并查看安装状态。\n\n当前安装方法和解决过程： https://github.com/Facta-Leopard/ForgePlay/issues/71\n正常显示的确认留言： https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231",
+        "zh-Hant": "回報指出，在 ForgePlay 2.4.1 中使用 DXVK 執行 Steam 版時缺少的部分數字與文字，在安裝 Core Fonts 原版 EXE 後已正常顯示。\n\n開發者說明：自 2.5.0 起，可在「與 Fopl 對話」的問題診斷畫面透過「安裝字型」選擇並安裝所需字型，並查看安裝狀態。\n\n目前安裝方法與解決過程： https://github.com/Facta-Leopard/ForgePlay/issues/71\n正常顯示的確認留言： https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231"
       },
       "blocker": null
     },
@@ -3682,14 +3696,14 @@
       "reporter": "E-Schmacher",
       "testedAt": null,
       "notes": {
-        "ko": "한글 표시 문제는 맑은 고딕을 추가 설치한 뒤 정상 표시됐다는 제보입니다. Core Fonts 설치만으로는 해결되지 않았습니다.\n\n개발자 안내: 다음 업데이트에서 글꼴 설치 상태 확인과 Microsoft 공식 안내를 개선할 예정입니다. 맑은 고딕의 자동 설치는 제공하지 않습니다.\n\n설치 관련 사항과 해결 과정: https://github.com/Facta-Leopard/ForgePlay/issues/71\n정상 표시 확인 댓글: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406731133",
-        "en": "Korean text is reported to display correctly after additionally installing Malgun Gothic. Installing Core Fonts alone did not resolve the problem.\n\nDeveloper update: A future update is planned to improve font installation-status checks and access to Microsoft's official guidance. Automatic installation of Malgun Gothic will not be provided.\n\nInstallation information and resolution history: https://github.com/Facta-Leopard/ForgePlay/issues/71\nConfirmation of correct display: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406731133",
-        "de": "Laut Bericht wird koreanischer Text nach der zusätzlichen Installation von Malgun Gothic korrekt angezeigt. Core Fonts allein behoben das Problem nicht.\n\nEntwicklerhinweis: Ein künftiges Update soll die Prüfung des Schriftinstallationsstatus und den Zugang zu Microsofts offiziellen Hinweisen verbessern. Eine automatische Installation von Malgun Gothic wird nicht angeboten.\n\nInstallationsinformationen und Lösungsverlauf: https://github.com/Facta-Leopard/ForgePlay/issues/71\nBestätigung der korrekten Anzeige: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406731133",
-        "es": "Según el reporte, el texto coreano se muestra correctamente tras instalar también Malgun Gothic. Instalar solo Core Fonts no resolvió el problema.\n\nAviso del desarrollador: Se prevé mejorar la comprobación del estado de instalación de las fuentes y el acceso a las indicaciones oficiales de Microsoft en una próxima actualización. No se ofrecerá la instalación automática de Malgun Gothic.\n\nInformación de instalación y proceso de resolución: https://github.com/Facta-Leopard/ForgePlay/issues/71\nConfirmación de la visualización correcta: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406731133",
-        "fr": "Selon le signalement, le texte coréen s'affiche correctement après l'installation supplémentaire de Malgun Gothic. Core Fonts seul n'avait pas résolu le problème.\n\nInformation du développeur : une prochaine mise à jour devrait améliorer la vérification de l'installation des polices et l'accès aux indications officielles de Microsoft. L'installation automatique de Malgun Gothic ne sera pas proposée.\n\nInformations d'installation et suivi de la résolution : https://github.com/Facta-Leopard/ForgePlay/issues/71\nConfirmation de l'affichage correct : https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406731133",
-        "ja": "韓国語の表示問題は、Malgun Gothic（맑은 고딕）を追加インストールした後に正常表示されたとの報告です。Core Fontsだけでは解決しませんでした。\n\n開発者からの案内：次回のアップデートでは、フォントのインストール状態の確認とMicrosoftの公式案内へのアクセスを改善する予定です。Malgun Gothicの自動インストールは提供しません。\n\nインストールに関する情報と解決までの経緯： https://github.com/Facta-Leopard/ForgePlay/issues/71\n正常表示の確認コメント： https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406731133",
-        "zh-Hans": "反馈称，额外安装 Malgun Gothic（맑은 고딕）后，韩文已正常显示。仅安装 Core Fonts 未能解决问题。\n\n开发者说明：计划在下一次更新中改进字体安装状态检查，并提供更清晰的 Microsoft 官方说明入口。不会提供 Malgun Gothic 的自动安装。\n\n安装相关信息和解决过程： https://github.com/Facta-Leopard/ForgePlay/issues/71\n正常显示的确认留言： https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406731133",
-        "zh-Hant": "回報指出，額外安裝 Malgun Gothic（맑은 고딕）後，韓文已正常顯示。僅安裝 Core Fonts 未能解決問題。\n\n開發者說明：計畫在下次更新中改善字型安裝狀態檢查，並提供更清楚的 Microsoft 官方說明入口。不會提供 Malgun Gothic 的自動安裝。\n\n安裝相關資訊與解決過程： https://github.com/Facta-Leopard/ForgePlay/issues/71\n正常顯示的確認留言： https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406731133"
+        "ko": "한글 표시 문제는 맑은 고딕을 추가 설치한 뒤 정상 표시됐다는 제보입니다. Core Fonts 설치만으로는 해결되지 않았습니다.\n\n개발자 안내: 2.5.0부터는 ‘포플과 대화’의 문제진단 화면에서 글꼴 설치 상태를 확인할 수 있습니다. 맑은 고딕의 자동 설치는 제공하지 않습니다.\n\n설치 관련 사항과 해결 과정: https://github.com/Facta-Leopard/ForgePlay/issues/71\n정상 표시 확인 댓글: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406731133",
+        "en": "Korean text is reported to display correctly after additionally installing Malgun Gothic. Installing Core Fonts alone did not resolve the problem.\n\nDeveloper update: Since 2.5.0, font installation status can be checked in the diagnostics view of Talk to Fopl. Automatic installation of Malgun Gothic is not provided.\n\nInstallation information and resolution history: https://github.com/Facta-Leopard/ForgePlay/issues/71\nConfirmation of correct display: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406731133",
+        "de": "Laut Bericht wird koreanischer Text nach der zusätzlichen Installation von Malgun Gothic korrekt angezeigt. Core Fonts allein behoben das Problem nicht.\n\nEntwicklerhinweis: Seit 2.5.0 lässt sich der Installationsstatus der Schriften in der Diagnoseansicht von „Mit Fopl sprechen“ prüfen. Eine automatische Installation von Malgun Gothic wird nicht angeboten.\n\nInstallationsinformationen und Lösungsverlauf: https://github.com/Facta-Leopard/ForgePlay/issues/71\nBestätigung der korrekten Anzeige: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406731133",
+        "es": "Según el reporte, el texto coreano se muestra correctamente tras instalar también Malgun Gothic. Instalar solo Core Fonts no resolvió el problema.\n\nAviso del desarrollador: Desde la versión 2.5.0, el estado de instalación de las fuentes se puede comprobar en el diagnóstico de «Hablar con Fopl». No se ofrece la instalación automática de Malgun Gothic.\n\nInformación de instalación y proceso de resolución: https://github.com/Facta-Leopard/ForgePlay/issues/71\nConfirmación de la visualización correcta: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406731133",
+        "fr": "Selon le signalement, le texte coréen s'affiche correctement après l'installation supplémentaire de Malgun Gothic. Core Fonts seul n'avait pas résolu le problème.\n\nInformation du développeur : depuis la version 2.5.0, l'état d'installation des polices peut être vérifié dans le diagnostic de « Parler à Fopl ». L'installation automatique de Malgun Gothic n'est pas proposée.\n\nInformations d'installation et suivi de la résolution : https://github.com/Facta-Leopard/ForgePlay/issues/71\nConfirmation de l'affichage correct : https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406731133",
+        "ja": "韓国語の表示問題は、Malgun Gothic（맑은 고딕）を追加インストールした後に正常表示されたとの報告です。Core Fontsだけでは解決しませんでした。\n\n開発者からの案内：2.5.0以降は、「ポプルと会話」の問題診断画面でフォントのインストール状態を確認できます。Malgun Gothicの自動インストールは提供していません。\n\nインストールに関する情報と解決までの経緯： https://github.com/Facta-Leopard/ForgePlay/issues/71\n正常表示の確認コメント： https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406731133",
+        "zh-Hans": "反馈称，额外安装 Malgun Gothic（맑은 고딕）后，韩文已正常显示。仅安装 Core Fonts 未能解决问题。\n\n开发者说明：自 2.5.0 起，可在“与 Fopl 对话”的问题诊断界面查看字体安装状态。不提供 Malgun Gothic 的自动安装。\n\n安装相关信息和解决过程： https://github.com/Facta-Leopard/ForgePlay/issues/71\n正常显示的确认留言： https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406731133",
+        "zh-Hant": "回報指出，額外安裝 Malgun Gothic（맑은 고딕）後，韓文已正常顯示。僅安裝 Core Fonts 未能解決問題。\n\n開發者說明：自 2.5.0 起，可在「與 Fopl 對話」的問題診斷畫面查看字型安裝狀態。不提供 Malgun Gothic 的自動安裝。\n\n安裝相關資訊與解決過程： https://github.com/Facta-Leopard/ForgePlay/issues/71\n正常顯示的確認留言： https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406731133"
       },
       "blocker": null
     },
@@ -3715,6 +3729,29 @@
         "zh-Hant": "回報指出，將圖形後端選為 D3DMetal 後，遊戲可正常執行，並能維持約 60 FPS。使用 WineD3D 時會出現「Failed to initialize graphics device」錯誤，遊戲無法啟動。\n\n按住滑鼠左鍵移動游標時，角色似乎不會立即跟隨方向，而是以約 0.2 秒的間隔斷續反應。\n\n開發者說明：初步認為這種卡頓與 Wine 的處理方式有關，計畫在 3.0.0 中改善。"
       },
       "blocker": null
+    },
+    {
+      "id": "stella-sora-github-73-20261230",
+      "gameId": "stella-sora",
+      "launchPlatform": "exe",
+      "testProfileId": "macbook-pro-16-m5-pro-24gb",
+      "forgePlayVersion": "2.5.0",
+      "gameVersion": null,
+      "status": "blocked",
+      "source": "github-issue",
+      "reporter": "DelDuck1",
+      "testedAt": null,
+      "notes": {
+        "ko": "한국 Windows 클라이언트의 게임 런처를 EXE로 실행하면 JavaScript 오류가 나와 게임을 시작하지 못했다는 제보입니다.\n\n개발자 안내: 이 게임은 커널 수준 안티치트(AntiCheatExpert)를 사용하는 것으로 파악되어, 런처 문제를 해결해도 Wine에서는 실행하기 어렵습니다. App Store의 iPad용 앱은 Apple Silicon Mac에서 이용할 수 있습니다.",
+        "en": "Launching the game launcher of the Korean Windows client as an EXE reportedly shows a JavaScript error, and the game cannot be started.\n\nDeveloper update: The game appears to use kernel-level anti-cheat (AntiCheatExpert), so it is unlikely to run in Wine even if the launcher problem is solved. The iPad app on the App Store can be used on Apple silicon Macs.",
+        "de": "Laut Bericht zeigt der Launcher des koreanischen Windows-Clients beim Start als EXE einen JavaScript-Fehler, und das Spiel lässt sich nicht starten.\n\nEntwicklerhinweis: Das Spiel verwendet offenbar ein Anti-Cheat auf Kernel-Ebene (AntiCheatExpert) und dürfte daher in Wine auch dann nicht laufen, wenn das Launcher-Problem gelöst ist. Die iPad-App aus dem App Store kann auf Macs mit Apple Chip genutzt werden.",
+        "es": "Según el reporte, al abrir como EXE el launcher del cliente coreano de Windows aparece un error de JavaScript y el juego no se puede iniciar.\n\nAviso del desarrollador: El juego parece usar un sistema antitrampas a nivel de kernel (AntiCheatExpert), por lo que es difícil que funcione en Wine aunque se resuelva el problema del launcher. La app para iPad del App Store se puede usar en los Mac con chip de Apple.",
+        "fr": "Selon le signalement, le lanceur du client Windows coréen affiche une erreur JavaScript lorsqu'il est ouvert en tant qu'EXE, et le jeu ne peut pas démarrer.\n\nInformation du développeur : le jeu semble utiliser un anti-triche au niveau du noyau (AntiCheatExpert) ; il a donc peu de chances de fonctionner dans Wine, même si le problème du lanceur est résolu. L'app iPad de l'App Store est utilisable sur les Mac avec puce Apple.",
+        "ja": "韓国版WindowsクライアントのゲームランチャーをEXEとして起動すると JavaScriptエラーが表示され、ゲームを開始できなかったとの報告です。\n\n開発者からの案内：このゲームはカーネルレベルのアンチチート（AntiCheatExpert）を使用しているとみられ、ランチャーの問題を解決してもWineでの実行は難しい見込みです。App StoreのiPad用アプリはAppleシリコン搭載Macで利用できます。",
+        "zh-Hans": "反馈称，以 EXE 方式运行韩国版 Windows 客户端的游戏启动器时会出现 JavaScript 错误，无法开始游戏。\n\n开发者说明：该游戏似乎使用内核级反作弊（AntiCheatExpert），即使解决启动器问题，也很难在 Wine 中运行。App Store 的 iPad 版应用可在搭载 Apple 芯片的 Mac 上使用。",
+        "zh-Hant": "回報指出，以 EXE 方式執行韓國版 Windows 用戶端的遊戲啟動器時會出現 JavaScript 錯誤，無法開始遊戲。\n\n開發者說明：該遊戲似乎使用核心層級反作弊（AntiCheatExpert），即使解決啟動器問題，也很難在 Wine 中執行。App Store 的 iPad 版 App 可在搭載 Apple 晶片的 Mac 上使用。"
+      },
+      "blocker": "launcher"
     }
   ]
 }
