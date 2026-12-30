@@ -2,7 +2,7 @@
   "$schema": "./compatibility.schema.json",
   "schemaVersion": 3,
   "updatedAt": "2026-12-30",
-  "revision": 0,
+  "revision": 1,
   "testProfiles": [
     {
       "id": "apple-silicon-m2-max-32gb-golden-gate-27-0-27-2",
@@ -935,6 +935,13 @@
       "titles": {
         "en": "Stella Sora",
         "ko": "스텔라 소라"
+      }
+    },
+    {
+      "id": "left-4-dead-2",
+      "titles": {
+        "en": "Left 4 Dead 2",
+        "ko": "레프트 4 데드 2"
       }
     }
   ],
@@ -3536,14 +3543,14 @@
       "reporter": "E-Schmacher",
       "testedAt": null,
       "notes": {
-        "ko": "ForgePlay 2.3.0에서 DXVK로 변경한 뒤 정상적으로 실행된다는 제보입니다. Unity 엔진 기반의 활협전을 실행할 때는 그래픽 백엔드를 DXVK로 선택해 주세요.",
-        "en": "The game is reported to run normally after switching to DXVK in ForgePlay 2.3.0. Select DXVK as the graphics backend when running this Unity-based game.",
-        "de": "Laut Bericht läuft das Spiel nach dem Wechsel zu DXVK mit ForgePlay 2.3.0 normal. Wählen Sie für dieses auf Unity basierende Spiel DXVK als Grafik-Backend.",
-        "es": "Según el reporte, el juego funciona con normalidad tras cambiar a DXVK en ForgePlay 2.3.0. Selecciona DXVK como backend gráfico para ejecutar este juego basado en Unity.",
-        "fr": "Selon le signalement, le jeu fonctionne normalement après le passage à DXVK dans ForgePlay 2.3.0. Sélectionnez DXVK comme backend graphique pour lancer ce jeu conçu avec Unity.",
-        "ja": "ForgePlay 2.3.0でDXVKに切り替えたところ、正常に動作したとの報告です。Unityエンジンを使用した本作を起動する際は、グラフィックバックエンドにDXVKを選択してください。",
-        "zh-Hans": "反馈称，在 ForgePlay 2.3.0 中切换为 DXVK 后，游戏可以正常运行。运行这款基于 Unity 引擎的游戏时，请将图形后端设为 DXVK。",
-        "zh-Hant": "回報指出，在 ForgePlay 2.3.0 中切換為 DXVK 後，遊戲可以正常運作。執行這款以 Unity 引擎製作的遊戲時，請將繪圖後端設為 DXVK。"
+        "ko": "ForgePlay 2.3.0에서 DXVK로 변경한 뒤 정상적으로 실행된다는 제보입니다. Unity 엔진 기반의 활협전을 실행할 때는 그래픽 백엔드를 DXVK로 선택해 주세요.\n\n개발자 안내: 3.0.0부터는 DXVK를 선택할 수 없습니다. 이 기록은 이전 버전의 결과이며, 3.0.0에서 선택할 수 있는 Fopla·D3DMetal·WineD3D로 실행되는지는 아직 확인되지 않았습니다.",
+        "en": "The game is reported to run normally after switching to DXVK in ForgePlay 2.3.0. Select DXVK as the graphics backend when running this Unity-based game.\n\nDeveloper update: DXVK can no longer be selected from 3.0.0. This record is from an earlier version, and it has not yet been confirmed whether the game runs with the backends available in 3.0.0 (Fopla, D3DMetal and WineD3D).",
+        "de": "Laut Bericht läuft das Spiel nach dem Wechsel zu DXVK mit ForgePlay 2.3.0 normal. Wählen Sie für dieses auf Unity basierende Spiel DXVK als Grafik-Backend.\n\nEntwicklerhinweis: DXVK kann ab 3.0.0 nicht mehr ausgewählt werden. Dieser Eintrag stammt aus einer früheren Version; ob das Spiel mit den in 3.0.0 verfügbaren Backends (Fopla, D3DMetal und WineD3D) läuft, ist noch nicht bestätigt.",
+        "es": "Según el reporte, el juego funciona con normalidad tras cambiar a DXVK en ForgePlay 2.3.0. Selecciona DXVK como backend gráfico para ejecutar este juego basado en Unity.\n\nAviso del desarrollador: DXVK ya no se puede elegir a partir de la versión 3.0.0. Este registro corresponde a una versión anterior y aún no se ha confirmado si el juego funciona con los backends disponibles en 3.0.0 (Fopla, D3DMetal y WineD3D).",
+        "fr": "Selon le signalement, le jeu fonctionne normalement après le passage à DXVK dans ForgePlay 2.3.0. Sélectionnez DXVK comme backend graphique pour lancer ce jeu conçu avec Unity.\n\nInformation du développeur : DXVK ne peut plus être sélectionné à partir de la version 3.0.0. Ce résultat provient d'une version antérieure ; le fonctionnement avec les backends disponibles dans la 3.0.0 (Fopla, D3DMetal et WineD3D) n'est pas encore confirmé.",
+        "ja": "ForgePlay 2.3.0でDXVKに切り替えたところ、正常に動作したとの報告です。Unityエンジンを使用した本作を起動する際は、グラフィックバックエンドにDXVKを選択してください。\n\n開発者からの案内：3.0.0以降はDXVKを選択できません。この記録は以前のバージョンの結果で、3.0.0で選べるFopla・D3DMetal・WineD3Dで動作するかはまだ確認されていません。",
+        "zh-Hans": "反馈称，在 ForgePlay 2.3.0 中切换为 DXVK 后，游戏可以正常运行。运行这款基于 Unity 引擎的游戏时，请将图形后端设为 DXVK。\n\n开发者说明：自 3.0.0 起不再提供 DXVK。此记录为旧版本的结果，尚未确认能否使用 3.0.0 可选的 Fopla、D3DMetal 和 WineD3D 运行。",
+        "zh-Hant": "回報指出，在 ForgePlay 2.3.0 中切換為 DXVK 後，遊戲可以正常運作。執行這款以 Unity 引擎製作的遊戲時，請將繪圖後端設為 DXVK。\n\n開發者說明：自 3.0.0 起不再提供 DXVK。此記錄為舊版本的結果，尚未確認能否使用 3.0.0 可選的 Fopla、D3DMetal 和 WineD3D 執行。"
       },
       "blocker": null
     },
@@ -3559,14 +3566,14 @@
       "reporter": "Moneyya",
       "testedAt": null,
       "notes": {
-        "ko": "ForgePlay 2.3.0에서 DXMT 프리셋으로 Steam판을 원활하게 플레이할 수 있다는 제보입니다.",
-        "en": "The Steam version is reported to play smoothly with the DXMT preset in ForgePlay 2.3.0.",
-        "de": "Laut Bericht lässt sich die Steam-Version mit der DXMT-Voreinstellung in ForgePlay 2.3.0 flüssig spielen.",
-        "es": "Según el reporte, la versión de Steam se puede jugar con fluidez usando el ajuste preestablecido DXMT en ForgePlay 2.3.0.",
-        "fr": "Selon le signalement, la version Steam est jouable de manière fluide avec le préréglage DXMT dans ForgePlay 2.3.0.",
-        "ja": "ForgePlay 2.3.0のDXMTプリセットで、Steam版を快適にプレイできるとの報告です。",
-        "zh-Hans": "反馈称，Steam 版在 ForgePlay 2.3.0 中使用 DXMT 预设可以流畅游玩。",
-        "zh-Hant": "回報指出，Steam 版在 ForgePlay 2.3.0 中使用 DXMT 預設可以流暢遊玩。"
+        "ko": "ForgePlay 2.3.0에서 DXMT 프리셋으로 Steam판을 원활하게 플레이할 수 있다는 제보입니다.\n\n개발자 안내: 3.0.0부터는 DXMT를 선택할 수 없습니다. 이 기록은 이전 버전의 결과이며, 3.0.0에서 선택할 수 있는 Fopla·D3DMetal·WineD3D로 실행되는지는 아직 확인되지 않았습니다.",
+        "en": "The Steam version is reported to play smoothly with the DXMT preset in ForgePlay 2.3.0.\n\nDeveloper update: DXMT can no longer be selected from 3.0.0. This record is from an earlier version, and it has not yet been confirmed whether the game runs with the backends available in 3.0.0 (Fopla, D3DMetal and WineD3D).",
+        "de": "Laut Bericht lässt sich die Steam-Version mit der DXMT-Voreinstellung in ForgePlay 2.3.0 flüssig spielen.\n\nEntwicklerhinweis: DXMT kann ab 3.0.0 nicht mehr ausgewählt werden. Dieser Eintrag stammt aus einer früheren Version; ob das Spiel mit den in 3.0.0 verfügbaren Backends (Fopla, D3DMetal und WineD3D) läuft, ist noch nicht bestätigt.",
+        "es": "Según el reporte, la versión de Steam se puede jugar con fluidez usando el ajuste preestablecido DXMT en ForgePlay 2.3.0.\n\nAviso del desarrollador: DXMT ya no se puede elegir a partir de la versión 3.0.0. Este registro corresponde a una versión anterior y aún no se ha confirmado si el juego funciona con los backends disponibles en 3.0.0 (Fopla, D3DMetal y WineD3D).",
+        "fr": "Selon le signalement, la version Steam est jouable de manière fluide avec le préréglage DXMT dans ForgePlay 2.3.0.\n\nInformation du développeur : DXMT ne peut plus être sélectionné à partir de la version 3.0.0. Ce résultat provient d'une version antérieure ; le fonctionnement avec les backends disponibles dans la 3.0.0 (Fopla, D3DMetal et WineD3D) n'est pas encore confirmé.",
+        "ja": "ForgePlay 2.3.0のDXMTプリセットで、Steam版を快適にプレイできるとの報告です。\n\n開発者からの案内：3.0.0以降はDXMTを選択できません。この記録は以前のバージョンの結果で、3.0.0で選べるFopla・D3DMetal・WineD3Dで動作するかはまだ確認されていません。",
+        "zh-Hans": "反馈称，Steam 版在 ForgePlay 2.3.0 中使用 DXMT 预设可以流畅游玩。\n\n开发者说明：自 3.0.0 起不再提供 DXMT。此记录为旧版本的结果，尚未确认能否使用 3.0.0 可选的 Fopla、D3DMetal 和 WineD3D 运行。",
+        "zh-Hant": "回報指出，Steam 版在 ForgePlay 2.3.0 中使用 DXMT 預設可以流暢遊玩。\n\n開發者說明：自 3.0.0 起不再提供 DXMT。此記錄為舊版本的結果，尚未確認能否使用 3.0.0 可選的 Fopla、D3DMetal 和 WineD3D 執行。"
       },
       "blocker": null
     },
@@ -3604,14 +3611,14 @@
       "reporter": "KFCBucketCat",
       "testedAt": "2026-10-24",
       "notes": {
-        "ko": "이전 버전에서는 진행하지 못했지만, ForgePlay 2.4.0(빌드 11)에서 DXMT로 플레이할 수 있다는 제보입니다. 코에이·시부사와 코우 로고와 오프닝 영상이 표시되지 않으며, 시작 시 약 2~3분간 검은 화면이 나온 뒤 메인 화면으로 진입합니다. 동영상을 제외한 게임 플레이는 정상적으로 진행된다고 합니다. 런처에서 ‘영상 없음’을 선택해도 같은 시작 지연이 남습니다.\n\n제보자는 시험 전에 Microsoft DirectX End-User Runtimes (June 2010)를 수동 설치했습니다. 이 설치가 필요한 조건인지, 실행 개선에 영향을 주었는지는 확인되지 않았습니다.",
-        "en": "The reporter could not progress in earlier versions, but can now play with DXMT in ForgePlay 2.4.0 (build 11). The Koei and Kou Shibusawa logos and opening video do not appear. Startup shows a black screen for about 2–3 minutes before reaching the main menu. Gameplay is reported to work normally apart from videos. Selecting the launcher's no-video option does not remove the startup delay.\n\nThe reporter manually installed Microsoft DirectX End-User Runtimes (June 2010) before testing. It has not been confirmed whether this installation is required or contributed to the improvement.",
-        "de": "Während das Spiel in früheren Versionen nicht weiterlief, ist es laut Bericht mit DXMT in ForgePlay 2.4.0 (Build 11) spielbar. Die Logos von Koei und Kou Shibusawa sowie das Eröffnungsvideo werden nicht angezeigt. Beim Start bleibt der Bildschirm etwa 2–3 Minuten schwarz, bevor das Hauptmenü erscheint. Abgesehen von Videos funktioniert das Spiel laut Bericht normal. Auch die Option zum Deaktivieren der Videos im Launcher beseitigt diese Startverzögerung nicht.\n\nVor dem Test wurden Microsoft DirectX End-User Runtimes (June 2010) manuell installiert. Ob diese Installation erforderlich ist oder zur Verbesserung beigetragen hat, wurde nicht bestätigt.",
-        "es": "Según el reporte, antes no se podía avanzar, pero ahora el juego es jugable con DXMT en ForgePlay 2.4.0 (compilación 11). No aparecen los logotipos de Koei y Kou Shibusawa ni el vídeo de apertura. Al iniciar, la pantalla permanece negra durante unos 2–3 minutos antes de llegar al menú principal. El juego funciona con normalidad salvo los vídeos. Seleccionar la opción de desactivar vídeos en el lanzador no elimina la demora inicial.\n\nLa persona que realizó la prueba instaló manualmente Microsoft DirectX End-User Runtimes (June 2010) antes de probar el juego. No se ha confirmado si esta instalación es necesaria o si contribuyó a la mejora.",
-        "fr": "Selon le signalement, le jeu ne permettait pas de progresser dans les versions précédentes, mais il est désormais jouable avec DXMT sous ForgePlay 2.4.0 (build 11). Les logos Koei et Kou Shibusawa ainsi que la vidéo d'ouverture ne s'affichent pas. Au démarrage, l'écran reste noir pendant environ 2 à 3 minutes avant d'atteindre le menu principal. Le jeu fonctionne normalement en dehors des vidéos. Désactiver les vidéos dans le lanceur ne supprime pas ce délai de démarrage.\n\nLa personne ayant effectué le test a installé manuellement Microsoft DirectX End-User Runtimes (June 2010) au préalable. Il n'est pas confirmé que cette installation soit nécessaire ou qu'elle ait contribué à l'amélioration.",
-        "ja": "以前のバージョンでは先に進めませんでしたが、ForgePlay 2.4.0（ビルド11）ではDXMTでプレイできるとの報告です。コーエー・シブサワコウのロゴとオープニング映像は表示されず、起動時に約2～3分間の黒い画面を経てメイン画面に進みます。動画以外のゲームプレイは正常に動作するとのことです。ランチャーで動画を表示しない設定にしても、同じ起動待ち時間が残ります。\n\n報告者はテスト前にMicrosoft DirectX End-User Runtimes (June 2010)を手動でインストールしました。このインストールが必須条件か、動作の改善に影響したかは確認されていません。",
-        "zh-Hans": "反馈者此前在旧版本中无法继续运行，但现在使用 ForgePlay 2.4.0（构建 11）的 DXMT 可以游玩。光荣和涩泽光的标志及开场视频不会显示，启动时会黑屏约 2～3 分钟，然后进入主菜单。据反馈，除视频外，游戏可以正常游玩。在启动器中选择不播放视频，仍会出现同样的启动等待。\n\n反馈者在测试前手动安装了 Microsoft DirectX End-User Runtimes (June 2010)。尚未确认该安装是否为必要条件，或是否促成了运行情况的改善。",
-        "zh-Hant": "回報者此前在舊版本中無法繼續執行，但現在使用 ForgePlay 2.4.0（組建 11）的 DXMT 可以遊玩。光榮和澀澤光的標誌及開場影片不會顯示，啟動時會黑畫面約 2～3 分鐘，然後進入主選單。據回報，除影片外，遊戲可以正常遊玩。在啟動器中選擇不播放影片，仍會出現相同的啟動等待。\n\n回報者在測試前手動安裝了 Microsoft DirectX End-User Runtimes (June 2010)。尚未確認此安裝是否為必要條件，或是否促成了執行情況的改善。"
+        "ko": "이전 버전에서는 진행하지 못했지만, ForgePlay 2.4.0(빌드 11)에서 DXMT로 플레이할 수 있다는 제보입니다. 코에이·시부사와 코우 로고와 오프닝 영상이 표시되지 않으며, 시작 시 약 2~3분간 검은 화면이 나온 뒤 메인 화면으로 진입합니다. 동영상을 제외한 게임 플레이는 정상적으로 진행된다고 합니다. 런처에서 ‘영상 없음’을 선택해도 같은 시작 지연이 남습니다.\n\n제보자는 시험 전에 Microsoft DirectX End-User Runtimes (June 2010)를 수동 설치했습니다. 이 설치가 필요한 조건인지, 실행 개선에 영향을 주었는지는 확인되지 않았습니다.\n\n개발자 안내: 3.0.0부터는 DXMT를 선택할 수 없습니다. 이 기록은 이전 버전의 결과이며, 3.0.0에서 선택할 수 있는 Fopla·D3DMetal·WineD3D로 실행되는지는 아직 확인되지 않았습니다.",
+        "en": "The reporter could not progress in earlier versions, but can now play with DXMT in ForgePlay 2.4.0 (build 11). The Koei and Kou Shibusawa logos and opening video do not appear. Startup shows a black screen for about 2–3 minutes before reaching the main menu. Gameplay is reported to work normally apart from videos. Selecting the launcher's no-video option does not remove the startup delay.\n\nThe reporter manually installed Microsoft DirectX End-User Runtimes (June 2010) before testing. It has not been confirmed whether this installation is required or contributed to the improvement.\n\nDeveloper update: DXMT can no longer be selected from 3.0.0. This record is from an earlier version, and it has not yet been confirmed whether the game runs with the backends available in 3.0.0 (Fopla, D3DMetal and WineD3D).",
+        "de": "Während das Spiel in früheren Versionen nicht weiterlief, ist es laut Bericht mit DXMT in ForgePlay 2.4.0 (Build 11) spielbar. Die Logos von Koei und Kou Shibusawa sowie das Eröffnungsvideo werden nicht angezeigt. Beim Start bleibt der Bildschirm etwa 2–3 Minuten schwarz, bevor das Hauptmenü erscheint. Abgesehen von Videos funktioniert das Spiel laut Bericht normal. Auch die Option zum Deaktivieren der Videos im Launcher beseitigt diese Startverzögerung nicht.\n\nVor dem Test wurden Microsoft DirectX End-User Runtimes (June 2010) manuell installiert. Ob diese Installation erforderlich ist oder zur Verbesserung beigetragen hat, wurde nicht bestätigt.\n\nEntwicklerhinweis: DXMT kann ab 3.0.0 nicht mehr ausgewählt werden. Dieser Eintrag stammt aus einer früheren Version; ob das Spiel mit den in 3.0.0 verfügbaren Backends (Fopla, D3DMetal und WineD3D) läuft, ist noch nicht bestätigt.",
+        "es": "Según el reporte, antes no se podía avanzar, pero ahora el juego es jugable con DXMT en ForgePlay 2.4.0 (compilación 11). No aparecen los logotipos de Koei y Kou Shibusawa ni el vídeo de apertura. Al iniciar, la pantalla permanece negra durante unos 2–3 minutos antes de llegar al menú principal. El juego funciona con normalidad salvo los vídeos. Seleccionar la opción de desactivar vídeos en el lanzador no elimina la demora inicial.\n\nLa persona que realizó la prueba instaló manualmente Microsoft DirectX End-User Runtimes (June 2010) antes de probar el juego. No se ha confirmado si esta instalación es necesaria o si contribuyó a la mejora.\n\nAviso del desarrollador: DXMT ya no se puede elegir a partir de la versión 3.0.0. Este registro corresponde a una versión anterior y aún no se ha confirmado si el juego funciona con los backends disponibles en 3.0.0 (Fopla, D3DMetal y WineD3D).",
+        "fr": "Selon le signalement, le jeu ne permettait pas de progresser dans les versions précédentes, mais il est désormais jouable avec DXMT sous ForgePlay 2.4.0 (build 11). Les logos Koei et Kou Shibusawa ainsi que la vidéo d'ouverture ne s'affichent pas. Au démarrage, l'écran reste noir pendant environ 2 à 3 minutes avant d'atteindre le menu principal. Le jeu fonctionne normalement en dehors des vidéos. Désactiver les vidéos dans le lanceur ne supprime pas ce délai de démarrage.\n\nLa personne ayant effectué le test a installé manuellement Microsoft DirectX End-User Runtimes (June 2010) au préalable. Il n'est pas confirmé que cette installation soit nécessaire ou qu'elle ait contribué à l'amélioration.\n\nInformation du développeur : DXMT ne peut plus être sélectionné à partir de la version 3.0.0. Ce résultat provient d'une version antérieure ; le fonctionnement avec les backends disponibles dans la 3.0.0 (Fopla, D3DMetal et WineD3D) n'est pas encore confirmé.",
+        "ja": "以前のバージョンでは先に進めませんでしたが、ForgePlay 2.4.0（ビルド11）ではDXMTでプレイできるとの報告です。コーエー・シブサワコウのロゴとオープニング映像は表示されず、起動時に約2～3分間の黒い画面を経てメイン画面に進みます。動画以外のゲームプレイは正常に動作するとのことです。ランチャーで動画を表示しない設定にしても、同じ起動待ち時間が残ります。\n\n報告者はテスト前にMicrosoft DirectX End-User Runtimes (June 2010)を手動でインストールしました。このインストールが必須条件か、動作の改善に影響したかは確認されていません。\n\n開発者からの案内：3.0.0以降はDXMTを選択できません。この記録は以前のバージョンの結果で、3.0.0で選べるFopla・D3DMetal・WineD3Dで動作するかはまだ確認されていません。",
+        "zh-Hans": "反馈者此前在旧版本中无法继续运行，但现在使用 ForgePlay 2.4.0（构建 11）的 DXMT 可以游玩。光荣和涩泽光的标志及开场视频不会显示，启动时会黑屏约 2～3 分钟，然后进入主菜单。据反馈，除视频外，游戏可以正常游玩。在启动器中选择不播放视频，仍会出现同样的启动等待。\n\n反馈者在测试前手动安装了 Microsoft DirectX End-User Runtimes (June 2010)。尚未确认该安装是否为必要条件，或是否促成了运行情况的改善。\n\n开发者说明：自 3.0.0 起不再提供 DXMT。此记录为旧版本的结果，尚未确认能否使用 3.0.0 可选的 Fopla、D3DMetal 和 WineD3D 运行。",
+        "zh-Hant": "回報者此前在舊版本中無法繼續執行，但現在使用 ForgePlay 2.4.0（組建 11）的 DXMT 可以遊玩。光榮和澀澤光的標誌及開場影片不會顯示，啟動時會黑畫面約 2～3 分鐘，然後進入主選單。據回報，除影片外，遊戲可以正常遊玩。在啟動器中選擇不播放影片，仍會出現相同的啟動等待。\n\n回報者在測試前手動安裝了 Microsoft DirectX End-User Runtimes (June 2010)。尚未確認此安裝是否為必要條件，或是否促成了執行情況的改善。\n\n開發者說明：自 3.0.0 起不再提供 DXMT。此記錄為舊版本的結果，尚未確認能否使用 3.0.0 可選的 Fopla、D3DMetal 和 WineD3D 執行。"
       },
       "blocker": null
     },
@@ -3673,14 +3680,14 @@
       "reporter": "E-Schmacher",
       "testedAt": null,
       "notes": {
-        "ko": "ForgePlay 2.4.1에서 Steam판을 DXVK로 실행했을 때 발생하던 일부 숫자·텍스트 누락이 Core Fonts 원본 EXE들을 설치한 뒤 정상 표시됐다는 제보입니다.\n\n개발자 안내: 2.5.0부터는 ‘포플과 대화’의 문제진단 화면에 있는 ‘폰트 설치’에서 필요한 글꼴을 선택해 설치하고 설치 상태를 확인할 수 있습니다.\n\n현재 설치 방법과 해결 과정: https://github.com/Facta-Leopard/ForgePlay/issues/71\n정상 표시 확인 댓글: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231",
-        "en": "Missing numbers and text in the Steam version running with DXVK on ForgePlay 2.4.1 were reported to display correctly after installing the original Core Fonts EXEs.\n\nDeveloper update: Since 2.5.0, you can select and install the fonts you need and check their installation status with Install Fonts in the diagnostics view of Talk to Fopl.\n\nCurrent installation steps and resolution history: https://github.com/Facta-Leopard/ForgePlay/issues/71\nConfirmation of correct display: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231",
-        "de": "Laut Bericht werden zuvor fehlende Zahlen und Texte in der Steam-Version mit DXVK unter ForgePlay 2.4.1 nach der Installation der ursprünglichen Core-Fonts-EXEs korrekt angezeigt.\n\nEntwicklerhinweis: Seit 2.5.0 lassen sich benötigte Schriften über „Schriften installieren“ in der Diagnoseansicht von „Mit Fopl sprechen“ auswählen und installieren; dort ist auch der Installationsstatus zu sehen.\n\nAktuelle Installationsschritte und Lösungsverlauf: https://github.com/Facta-Leopard/ForgePlay/issues/71\nBestätigung der korrekten Anzeige: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231",
-        "es": "Según el reporte, los números y textos que faltaban en la versión de Steam con DXVK en ForgePlay 2.4.1 se muestran correctamente tras instalar los EXE originales de Core Fonts.\n\nAviso del desarrollador: Desde la versión 2.5.0, el botón «Instalar fuentes» del diagnóstico de «Hablar con Fopl» permite elegir e instalar las fuentes necesarias y comprobar su estado.\n\nPasos actuales de instalación y proceso de resolución: https://github.com/Facta-Leopard/ForgePlay/issues/71\nConfirmación de la visualización correcta: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231",
-        "fr": "Selon le signalement, les chiffres et textes manquants dans la version Steam utilisant DXVK sous ForgePlay 2.4.1 s'affichent correctement après l'installation des EXE d'origine de Core Fonts.\n\nInformation du développeur : depuis la version 2.5.0, le bouton « Installer des polices » du diagnostic de « Parler à Fopl » permet de choisir et d'installer les polices nécessaires et de vérifier leur état.\n\nMéthode d'installation actuelle et suivi de la résolution : https://github.com/Facta-Leopard/ForgePlay/issues/71\nConfirmation de l'affichage correct : https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231",
-        "ja": "ForgePlay 2.4.1でSteam版をDXVKで実行した際に欠けていた一部の数字やテキストが、Core Fontsの元のEXEをインストールした後に正常表示されたとの報告です。\n\n開発者からの案内：2.5.0以降は、「ポプルと会話」の問題診断画面にある「フォントをインストール」から、必要なフォントを選んでインストールし、状態を確認できます。\n\n現在のインストール方法と解決までの経緯： https://github.com/Facta-Leopard/ForgePlay/issues/71\n正常表示の確認コメント： https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231",
-        "zh-Hans": "反馈称，在 ForgePlay 2.4.1 中使用 DXVK 运行 Steam 版时缺失的部分数字和文字，在安装 Core Fonts 原版 EXE 后已正常显示。\n\n开发者说明：自 2.5.0 起，可在“与 Fopl 对话”的问题诊断界面通过“安装字体”选择并安装所需字体，并查看安装状态。\n\n当前安装方法和解决过程： https://github.com/Facta-Leopard/ForgePlay/issues/71\n正常显示的确认留言： https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231",
-        "zh-Hant": "回報指出，在 ForgePlay 2.4.1 中使用 DXVK 執行 Steam 版時缺少的部分數字與文字，在安裝 Core Fonts 原版 EXE 後已正常顯示。\n\n開發者說明：自 2.5.0 起，可在「與 Fopl 對話」的問題診斷畫面透過「安裝字型」選擇並安裝所需字型，並查看安裝狀態。\n\n目前安裝方法與解決過程： https://github.com/Facta-Leopard/ForgePlay/issues/71\n正常顯示的確認留言： https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231"
+        "ko": "ForgePlay 2.4.1에서 Steam판을 DXVK로 실행했을 때 발생하던 일부 숫자·텍스트 누락이 Core Fonts 원본 EXE들을 설치한 뒤 정상 표시됐다는 제보입니다.\n\n개발자 안내: 2.5.0부터는 ‘포플과 대화’의 문제진단 화면에 있는 ‘폰트 설치’에서 필요한 글꼴을 선택해 설치하고 설치 상태를 확인할 수 있습니다.\n\n현재 설치 방법과 해결 과정: https://github.com/Facta-Leopard/ForgePlay/issues/71\n정상 표시 확인 댓글: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231\n\n개발자 안내: 3.0.0부터는 DXVK를 선택할 수 없습니다. 이 기록은 이전 버전의 결과이며, 3.0.0에서 선택할 수 있는 Fopla·D3DMetal·WineD3D로 실행되는지는 아직 확인되지 않았습니다.",
+        "en": "Missing numbers and text in the Steam version running with DXVK on ForgePlay 2.4.1 were reported to display correctly after installing the original Core Fonts EXEs.\n\nDeveloper update: Since 2.5.0, you can select and install the fonts you need and check their installation status with Install Fonts in the diagnostics view of Talk to Fopl.\n\nCurrent installation steps and resolution history: https://github.com/Facta-Leopard/ForgePlay/issues/71\nConfirmation of correct display: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231\n\nDeveloper update: DXVK can no longer be selected from 3.0.0. This record is from an earlier version, and it has not yet been confirmed whether the game runs with the backends available in 3.0.0 (Fopla, D3DMetal and WineD3D).",
+        "de": "Laut Bericht werden zuvor fehlende Zahlen und Texte in der Steam-Version mit DXVK unter ForgePlay 2.4.1 nach der Installation der ursprünglichen Core-Fonts-EXEs korrekt angezeigt.\n\nEntwicklerhinweis: Seit 2.5.0 lassen sich benötigte Schriften über „Schriften installieren“ in der Diagnoseansicht von „Mit Fopl sprechen“ auswählen und installieren; dort ist auch der Installationsstatus zu sehen.\n\nAktuelle Installationsschritte und Lösungsverlauf: https://github.com/Facta-Leopard/ForgePlay/issues/71\nBestätigung der korrekten Anzeige: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231\n\nEntwicklerhinweis: DXVK kann ab 3.0.0 nicht mehr ausgewählt werden. Dieser Eintrag stammt aus einer früheren Version; ob das Spiel mit den in 3.0.0 verfügbaren Backends (Fopla, D3DMetal und WineD3D) läuft, ist noch nicht bestätigt.",
+        "es": "Según el reporte, los números y textos que faltaban en la versión de Steam con DXVK en ForgePlay 2.4.1 se muestran correctamente tras instalar los EXE originales de Core Fonts.\n\nAviso del desarrollador: Desde la versión 2.5.0, el botón «Instalar fuentes» del diagnóstico de «Hablar con Fopl» permite elegir e instalar las fuentes necesarias y comprobar su estado.\n\nPasos actuales de instalación y proceso de resolución: https://github.com/Facta-Leopard/ForgePlay/issues/71\nConfirmación de la visualización correcta: https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231\n\nAviso del desarrollador: DXVK ya no se puede elegir a partir de la versión 3.0.0. Este registro corresponde a una versión anterior y aún no se ha confirmado si el juego funciona con los backends disponibles en 3.0.0 (Fopla, D3DMetal y WineD3D).",
+        "fr": "Selon le signalement, les chiffres et textes manquants dans la version Steam utilisant DXVK sous ForgePlay 2.4.1 s'affichent correctement après l'installation des EXE d'origine de Core Fonts.\n\nInformation du développeur : depuis la version 2.5.0, le bouton « Installer des polices » du diagnostic de « Parler à Fopl » permet de choisir et d'installer les polices nécessaires et de vérifier leur état.\n\nMéthode d'installation actuelle et suivi de la résolution : https://github.com/Facta-Leopard/ForgePlay/issues/71\nConfirmation de l'affichage correct : https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231\n\nInformation du développeur : DXVK ne peut plus être sélectionné à partir de la version 3.0.0. Ce résultat provient d'une version antérieure ; le fonctionnement avec les backends disponibles dans la 3.0.0 (Fopla, D3DMetal et WineD3D) n'est pas encore confirmé.",
+        "ja": "ForgePlay 2.4.1でSteam版をDXVKで実行した際に欠けていた一部の数字やテキストが、Core Fontsの元のEXEをインストールした後に正常表示されたとの報告です。\n\n開発者からの案内：2.5.0以降は、「ポプルと会話」の問題診断画面にある「フォントをインストール」から、必要なフォントを選んでインストールし、状態を確認できます。\n\n現在のインストール方法と解決までの経緯： https://github.com/Facta-Leopard/ForgePlay/issues/71\n正常表示の確認コメント： https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231\n\n開発者からの案内：3.0.0以降はDXVKを選択できません。この記録は以前のバージョンの結果で、3.0.0で選べるFopla・D3DMetal・WineD3Dで動作するかはまだ確認されていません。",
+        "zh-Hans": "反馈称，在 ForgePlay 2.4.1 中使用 DXVK 运行 Steam 版时缺失的部分数字和文字，在安装 Core Fonts 原版 EXE 后已正常显示。\n\n开发者说明：自 2.5.0 起，可在“与 Fopl 对话”的问题诊断界面通过“安装字体”选择并安装所需字体，并查看安装状态。\n\n当前安装方法和解决过程： https://github.com/Facta-Leopard/ForgePlay/issues/71\n正常显示的确认留言： https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231\n\n开发者说明：自 3.0.0 起不再提供 DXVK。此记录为旧版本的结果，尚未确认能否使用 3.0.0 可选的 Fopla、D3DMetal 和 WineD3D 运行。",
+        "zh-Hant": "回報指出，在 ForgePlay 2.4.1 中使用 DXVK 執行 Steam 版時缺少的部分數字與文字，在安裝 Core Fonts 原版 EXE 後已正常顯示。\n\n開發者說明：自 2.5.0 起，可在「與 Fopl 對話」的問題診斷畫面透過「安裝字型」選擇並安裝所需字型，並查看安裝狀態。\n\n目前安裝方法與解決過程： https://github.com/Facta-Leopard/ForgePlay/issues/71\n正常顯示的確認留言： https://github.com/Facta-Leopard/ForgePlay/issues/71#issuecomment-6406568231\n\n開發者說明：自 3.0.0 起不再提供 DXVK。此記錄為舊版本的結果，尚未確認能否使用 3.0.0 可選的 Fopla、D3DMetal 和 WineD3D 執行。"
       },
       "blocker": null
     },
@@ -3719,14 +3726,14 @@
       "reporter": "Treeboy2762",
       "testedAt": null,
       "notes": {
-        "ko": "그래픽 백엔드를 D3DMetal로 선택하면 문제없이 실행되고 약 60FPS를 유지한다는 제보입니다. WineD3D로 실행했을 때는 “Failed to initialize graphics device” 오류가 나와 게임이 시작되지 않았습니다.\n\n마우스 왼쪽 버튼을 누른 채 커서를 움직이면 캐릭터가 약 0.2초 간격으로 끊어서 방향을 따라오는 느낌이 있다고 합니다.\n\n개발자 안내: Wine의 처리 방식 때문에 생기는 끊김으로 보고 있으며, 3.0.0에서 개선할 예정입니다.",
-        "en": "The game is reported to run without problems at around 60 FPS when D3DMetal is selected as the graphics backend. With WineD3D, it did not start and showed the error “Failed to initialize graphics device”.\n\nWhen the left mouse button is held while moving the cursor, the character reportedly follows the direction in steps of about 0.2 seconds instead of immediately.\n\nDeveloper update: This stutter is thought to come from the way Wine handles processing, and an improvement is planned for 3.0.0.",
-        "de": "Laut Bericht läuft das Spiel mit D3DMetal als Grafik-Backend problemlos und hält etwa 60 FPS. Mit WineD3D startete es nicht und zeigte den Fehler „Failed to initialize graphics device“.\n\nWird der Mauszeiger bei gedrückter linker Maustaste bewegt, folgt die Figur der Richtung offenbar nicht sofort, sondern in Schritten von etwa 0,2 Sekunden.\n\nEntwicklerhinweis: Die Ursache liegt vermutlich in der Verarbeitungsweise von Wine. Eine Verbesserung ist für 3.0.0 geplant.",
-        "es": "Según el reporte, el juego funciona sin problemas y se mantiene en torno a 60 FPS al elegir D3DMetal como backend gráfico. Con WineD3D no se iniciaba y mostraba el error «Failed to initialize graphics device».\n\nAl mover el cursor con el botón izquierdo del ratón pulsado, el personaje parece seguir la dirección a intervalos de unos 0,2 segundos en lugar de hacerlo al instante.\n\nAviso del desarrollador: Se cree que estos tirones se deben a la forma en que Wine procesa las tareas, y está prevista una mejora en la versión 3.0.0.",
-        "fr": "Selon le signalement, le jeu fonctionne sans problème et se maintient autour de 60 FPS lorsque D3DMetal est choisi comme backend graphique. Avec WineD3D, il ne démarrait pas et affichait l'erreur « Failed to initialize graphics device ».\n\nLorsque le curseur est déplacé avec le bouton gauche de la souris maintenu, le personnage semble suivre la direction par paliers d'environ 0,2 seconde au lieu de réagir immédiatement.\n\nInformation du développeur : ces saccades viendraient du mode de traitement de Wine, et une amélioration est prévue dans la version 3.0.0.",
-        "ja": "グラフィックバックエンドにD3DMetalを選ぶと問題なく動作し、約60FPSを維持できるとの報告です。WineD3Dでは「Failed to initialize graphics device」というエラーが表示され、ゲームを起動できませんでした。\n\nマウスの左ボタンを押したままカーソルを動かすと、キャラクターがすぐに向きを変えず、約0.2秒間隔で途切れながら追従するように感じるとのことです。\n\n開発者からの案内：Wineの処理方式による途切れと見ており、3.0.0で改善する予定です。",
-        "zh-Hans": "反馈称，将图形后端选为 D3DMetal 后，游戏可正常运行，并能保持约 60 FPS。使用 WineD3D 时会出现“Failed to initialize graphics device”错误，游戏无法启动。\n\n按住鼠标左键移动光标时，角色似乎不会立即跟随方向，而是以约 0.2 秒的间隔断续响应。\n\n开发者说明：初步认为这种卡顿与 Wine 的处理方式有关，计划在 3.0.0 中改进。",
-        "zh-Hant": "回報指出，將圖形後端選為 D3DMetal 後，遊戲可正常執行，並能維持約 60 FPS。使用 WineD3D 時會出現「Failed to initialize graphics device」錯誤，遊戲無法啟動。\n\n按住滑鼠左鍵移動游標時，角色似乎不會立即跟隨方向，而是以約 0.2 秒的間隔斷續反應。\n\n開發者說明：初步認為這種卡頓與 Wine 的處理方式有關，計畫在 3.0.0 中改善。"
+        "ko": "그래픽 백엔드를 D3DMetal로 선택하면 문제없이 실행되고 약 60FPS를 유지한다는 제보입니다. WineD3D로 실행했을 때는 “Failed to initialize graphics device” 오류가 나와 게임이 시작되지 않았습니다.\n\n마우스 왼쪽 버튼을 누른 채 커서를 움직이면 캐릭터가 약 0.2초 간격으로 끊어서 방향을 따라오는 느낌이 있다고 합니다.\n\n개발자 안내: Wine의 처리 방식 때문에 생기는 끊김으로 보고 3.0.0에서 마우스 입력 처리를 개선했습니다. 이 게임에서 해결됐는지는 재확인이 필요합니다.",
+        "en": "The game is reported to run without problems at around 60 FPS when D3DMetal is selected as the graphics backend. With WineD3D, it did not start and showed the error “Failed to initialize graphics device”.\n\nWhen the left mouse button is held while moving the cursor, the character reportedly follows the direction in steps of about 0.2 seconds instead of immediately.\n\nDeveloper update: This stutter is thought to come from the way Wine handles processing, and mouse input handling was improved in 3.0.0. Whether this solves it in this game still needs to be confirmed.",
+        "de": "Laut Bericht läuft das Spiel mit D3DMetal als Grafik-Backend problemlos und hält etwa 60 FPS. Mit WineD3D startete es nicht und zeigte den Fehler „Failed to initialize graphics device“.\n\nWird der Mauszeiger bei gedrückter linker Maustaste bewegt, folgt die Figur der Richtung offenbar nicht sofort, sondern in Schritten von etwa 0,2 Sekunden.\n\nEntwicklerhinweis: Die Ursache liegt vermutlich in der Verarbeitungsweise von Wine; die Verarbeitung der Mauseingaben wurde in 3.0.0 verbessert. Ob das Problem in diesem Spiel damit behoben ist, muss noch bestätigt werden.",
+        "es": "Según el reporte, el juego funciona sin problemas y se mantiene en torno a 60 FPS al elegir D3DMetal como backend gráfico. Con WineD3D no se iniciaba y mostraba el error «Failed to initialize graphics device».\n\nAl mover el cursor con el botón izquierdo del ratón pulsado, el personaje parece seguir la dirección a intervalos de unos 0,2 segundos en lugar de hacerlo al instante.\n\nAviso del desarrollador: Se cree que estos tirones se deben a la forma en que Wine procesa las tareas, y en la versión 3.0.0 se ha mejorado el tratamiento de la entrada del ratón. Falta confirmar si esto lo resuelve en este juego.",
+        "fr": "Selon le signalement, le jeu fonctionne sans problème et se maintient autour de 60 FPS lorsque D3DMetal est choisi comme backend graphique. Avec WineD3D, il ne démarrait pas et affichait l'erreur « Failed to initialize graphics device ».\n\nLorsque le curseur est déplacé avec le bouton gauche de la souris maintenu, le personnage semble suivre la direction par paliers d'environ 0,2 seconde au lieu de réagir immédiatement.\n\nInformation du développeur : ces saccades viendraient du mode de traitement de Wine, et la gestion de la souris a été améliorée dans la version 3.0.0. Il reste à confirmer que cela résout le problème dans ce jeu.",
+        "ja": "グラフィックバックエンドにD3DMetalを選ぶと問題なく動作し、約60FPSを維持できるとの報告です。WineD3Dでは「Failed to initialize graphics device」というエラーが表示され、ゲームを起動できませんでした。\n\nマウスの左ボタンを押したままカーソルを動かすと、キャラクターがすぐに向きを変えず、約0.2秒間隔で途切れながら追従するように感じるとのことです。\n\n開発者からの案内：Wineの処理方式による途切れと見て、3.0.0でマウス入力の処理を改善しました。このゲームで解決したかは再確認が必要です。",
+        "zh-Hans": "反馈称，将图形后端选为 D3DMetal 后，游戏可正常运行，并能保持约 60 FPS。使用 WineD3D 时会出现“Failed to initialize graphics device”错误，游戏无法启动。\n\n按住鼠标左键移动光标时，角色似乎不会立即跟随方向，而是以约 0.2 秒的间隔断续响应。\n\n开发者说明：初步认为这种卡顿与 Wine 的处理方式有关，已在 3.0.0 中改进鼠标输入处理。此游戏中是否已解决仍需重新确认。",
+        "zh-Hant": "回報指出，將圖形後端選為 D3DMetal 後，遊戲可正常執行，並能維持約 60 FPS。使用 WineD3D 時會出現「Failed to initialize graphics device」錯誤，遊戲無法啟動。\n\n按住滑鼠左鍵移動游標時，角色似乎不會立即跟隨方向，而是以約 0.2 秒的間隔斷續反應。\n\n開發者說明：初步認為這種卡頓與 Wine 的處理方式有關，已在 3.0.0 中改善滑鼠輸入處理。此遊戲中是否已解決仍需重新確認。"
       },
       "blocker": null
     },
@@ -3752,6 +3759,94 @@
         "zh-Hant": "回報指出，以 EXE 方式執行韓國版 Windows 用戶端的遊戲啟動器時會出現 JavaScript 錯誤，無法開始遊戲。\n\n開發者說明：該遊戲似乎使用核心層級反作弊（AntiCheatExpert），即使解決啟動器問題，也很難在 Wine 中執行。App Store 的 iPad 版 App 可在搭載 Apple 晶片的 Mac 上使用。"
       },
       "blocker": "launcher"
+    },
+    {
+      "id": "left-4-dead-2-forgeplay-3-0-0-project-test-20261230",
+      "gameId": "left-4-dead-2",
+      "launchPlatform": "steam",
+      "testProfileId": "apple-silicon-m4-pro-24gb",
+      "forgePlayVersion": "3.0.0",
+      "gameVersion": null,
+      "status": "testing",
+      "source": "project-test",
+      "testedAt": null,
+      "notes": {
+        "ko": "Fopla로 실행하면 플레이 중 끊김이 있습니다. DirectX 9 지원은 아직 안정화하는 중이며, 다음 업데이트에서 개선할 예정입니다.\n\n개발자 안내: 끊김이 불편하면 그래픽 백엔드를 WineD3D로 바꿔 실행해 주세요.",
+        "en": "With Fopla, there is stuttering during play. DirectX 9 support is still being stabilized, and an improvement is planned for a coming update.\n\nDeveloper update: If the stuttering bothers you, switch the graphics backend to WineD3D.",
+        "de": "Mit Fopla ruckelt das Spiel. Die DirectX-9-Unterstützung wird noch stabilisiert; eine Verbesserung ist für ein kommendes Update geplant.\n\nEntwicklerhinweis: Wenn das Ruckeln stört, wechsle das Grafik-Backend zu WineD3D.",
+        "es": "Con Fopla hay tirones durante la partida. La compatibilidad con DirectX 9 aún se está estabilizando y está prevista una mejora en una próxima actualización.\n\nAviso del desarrollador: Si los tirones molestan, cambia el backend gráfico a WineD3D.",
+        "fr": "Avec Fopla, le jeu présente des saccades. La prise en charge de DirectX 9 est encore en cours de stabilisation et une amélioration est prévue dans une prochaine mise à jour.\n\nInformation du développeur : si les saccades vous gênent, passez le backend graphique sur WineD3D.",
+        "ja": "Foplaではプレイ中に途切れが発生します。DirectX 9対応はまだ安定化の途中で、今後のアップデートで改善する予定です。\n\n開発者からの案内：途切れが気になる場合は、グラフィックバックエンドをWineD3Dに切り替えてください。",
+        "zh-Hans": "使用 Fopla 时游戏过程中会出现卡顿。DirectX 9 支持仍在完善中，计划在后续更新中改进。\n\n开发者说明：如果卡顿影响游玩，请将图形后端切换为 WineD3D。",
+        "zh-Hant": "使用 Fopla 時遊戲過程中會出現卡頓。DirectX 9 支援仍在完善中，計畫在後續更新中改善。\n\n開發者說明：如果卡頓影響遊玩，請將圖形後端切換為 WineD3D。"
+      },
+      "blocker": null
+    },
+    {
+      "id": "kingdom-come-deliverance-forgeplay-3-0-0-project-test-20261230",
+      "gameId": "kingdom-come-deliverance",
+      "launchPlatform": "steam",
+      "testProfileId": "apple-silicon-m4-pro-24gb",
+      "forgePlayVersion": "3.0.0",
+      "gameVersion": null,
+      "status": "playable",
+      "source": "project-test",
+      "testedAt": null,
+      "notes": {
+        "ko": "Fopla로 원활하게 플레이할 수 있습니다. 다른 창으로 전환할 때 게임이 멈추던 문제도 해결됐습니다.",
+        "en": "Runs smoothly with Fopla. The freeze that occurred when switching to another window has also been fixed.",
+        "de": "Läuft mit Fopla flüssig. Auch das Einfrieren beim Wechsel in ein anderes Fenster ist behoben.",
+        "es": "Funciona con fluidez con Fopla. También se ha corregido el bloqueo que se producía al cambiar a otra ventana.",
+        "fr": "Fonctionne de manière fluide avec Fopla. Le blocage qui survenait lors du passage à une autre fenêtre est également corrigé.",
+        "ja": "Foplaで快適にプレイできます。別のウインドウに切り替えたときにゲームが止まる問題も解決しました。",
+        "zh-Hans": "使用 Fopla 可流畅游玩。切换到其他窗口时游戏卡住的问题也已解决。",
+        "zh-Hant": "使用 Fopla 可流暢遊玩。切換到其他視窗時遊戲卡住的問題也已解決。"
+      },
+      "blocker": null
+    },
+    {
+      "id": "pragmata-forgeplay-3-0-0-project-test-20261230",
+      "gameId": "pragmata",
+      "launchPlatform": "steam",
+      "testProfileId": "apple-silicon-m4-pro-24gb",
+      "forgePlayVersion": "3.0.0",
+      "gameVersion": null,
+      "status": "playable",
+      "source": "project-test",
+      "testedAt": null,
+      "notes": {
+        "ko": "Fopla로 원활하게 플레이할 수 있습니다. 장면에 따라 100FPS를 넘기도 합니다.",
+        "en": "Runs smoothly with Fopla, exceeding 100 FPS in some scenes.",
+        "de": "Läuft mit Fopla flüssig und erreicht in manchen Szenen über 100 FPS.",
+        "es": "Funciona con fluidez con Fopla y supera los 100 FPS en algunas escenas.",
+        "fr": "Fonctionne de manière fluide avec Fopla et dépasse 100 FPS dans certaines scènes.",
+        "ja": "Foplaで快適にプレイできます。場面によっては100FPSを超えます。",
+        "zh-Hans": "使用 Fopla 可流畅游玩，部分场景超过 100 FPS。",
+        "zh-Hant": "使用 Fopla 可流暢遊玩，部分場景超過 100 FPS。"
+      },
+      "blocker": null
+    },
+    {
+      "id": "stellar-blade-forgeplay-3-0-0-project-test-20261230",
+      "gameId": "stellar-blade",
+      "launchPlatform": "steam",
+      "testProfileId": "apple-silicon-m4-pro-24gb",
+      "forgePlayVersion": "3.0.0",
+      "gameVersion": null,
+      "status": "playable",
+      "source": "project-test",
+      "testedAt": null,
+      "notes": {
+        "ko": "Fopla로 원활하게 플레이할 수 있습니다. 장면에 따라 140FPS를 넘기도 합니다.",
+        "en": "Runs smoothly with Fopla, exceeding 140 FPS in some scenes.",
+        "de": "Läuft mit Fopla flüssig und erreicht in manchen Szenen über 140 FPS.",
+        "es": "Funciona con fluidez con Fopla y supera los 140 FPS en algunas escenas.",
+        "fr": "Fonctionne de manière fluide avec Fopla et dépasse 140 FPS dans certaines scènes.",
+        "ja": "Foplaで快適にプレイできます。場面によっては140FPSを超えます。",
+        "zh-Hans": "使用 Fopla 可流畅游玩，部分场景超过 140 FPS。",
+        "zh-Hant": "使用 Fopla 可流暢遊玩，部分場景超過 140 FPS。"
+      },
+      "blocker": null
     }
   ]
 }
