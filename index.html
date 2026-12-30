@@ -26,11 +26,13 @@
   <script src="locale-bootstrap.js?v=20260729-14"></script>
   <link rel="stylesheet" href="site-assets/glass/glass.css?v=20261212-glass1">
   <link rel="stylesheet" href="site-assets/glass/home.css?v=20261212-glass1">
+  <link rel="stylesheet" href="site-assets/glass/app-demo.css?v=20261231-300">
   <script src="site.js?v=20261101-release250" defer></script>
   <script src="site-assets/glass/glass-shell.js?v=20261212-glass1" defer></script>
   <script src="site-assets/current-release.js?v=20260905-7" defer></script>
   <script src="announcements.js?v=20261101-release250" defer></script>
   <script src="site-assets/glass/apps.js?v=20261212-glass1" defer></script>
+  <script src="site-assets/glass/app-demo.js?v=20261231-300" defer></script>
   <script src="site-assets/glass/home.js?v=20261212-glass1" defer></script>
 </head>
 <body class="fp-home" data-page="home">
@@ -83,36 +85,19 @@
     </div>
     <p class="hero-meta"><span data-i18n="glass.versionLabel">Version</span> <span data-current-release-version>2.5.0</span> · <span data-i18n="glass.heroMeta">macOS 27 or later · DMG notarized by Apple</span> · <a class="lnk" href="https://github.com/Facta-Leopard/ForgePlay/releases/tag/v2.5.0" target="_blank" rel="noopener noreferrer" data-current-release-link data-i18n="glass.releaseNotes">Release notes</a></p>
 
-    <div class="island" id="island" role="group" data-i18n-aria-label="glass.islandLabel" aria-label="Try the ForgePlay app">
-      <span class="i-grab" aria-hidden="true"></span>
-      <div class="i-head">
-        <span class="i-lights" aria-hidden="true"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i></span>
-        <strong class="i-title" id="i-title">ForgePlay</strong>
-        <span class="i-tools">
-          <button type="button" class="i-tool" id="i-fold" aria-label="Fold" aria-expanded="true"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 7l4-4 4 4M3 11.5l4-4 4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-          <a class="i-tool" href="site-assets/guide.html#app" data-guide="app" data-i18n-aria-label="glass.expandFull" aria-label="Open the full window"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 5.5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          <a class="i-tool" href="site-assets/guide.html#app" data-guide="app" data-i18n-aria-label="glass.keyringOptions" aria-label="Fopl keyring options">···</a>
-          <button type="button" class="i-tool" id="i-home" data-i18n-aria-label="glass.backToLauncher" aria-label="Back to the launcher"><img class="i-icon logo-l" src="site-assets/glass/img/logo-light.webp" alt=""><img class="i-icon logo-d" src="site-assets/glass/img/logo-dark.webp" alt=""></button>
-        </span>
-      </div>
-      <div class="i-body" id="i-body" data-on="true">
-        <div class="i-ticker" id="i-ticker" data-paused="false">
-          <div class="i-track"><span class="i-belt"><span><span data-i18n="glass.tickerThanks">Thanks to everyone who keeps cheering us on! Sponsors:</span> <span data-supporter-names>Treeboy2762 · 츄르따개 · spelllechuck-commits · 9lapislazuli · 아기황제펭귄 · donda-craft · WCD</span></span><span aria-hidden="true"><span data-i18n="glass.tickerThanks">Thanks to everyone who keeps cheering us on! Sponsors:</span> <span data-supporter-names>Treeboy2762 · 츄르따개 · spelllechuck-commits · 9lapislazuli · 아기황제펭귄 · donda-craft · WCD</span></span></span></div>
-          <button type="button" class="i-tool" id="i-pause" data-i18n-aria-label="glass.pauseTicker" aria-label="Pause the moving sponsor note" aria-pressed="false"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path id="i-pause-ic" d="M2.5 1.5h2.5v9H2.5zM7 1.5h2.5v9H7z" fill="currentColor"/></svg></button>
+    <div class="mac" id="mac" data-open="false" data-fold="false" data-key="false">
+      <div class="m-bar" aria-hidden="true"><picture><source srcset="site-assets/glass/img/logo-dark.webp" media="(prefers-color-scheme: dark)"><img src="site-assets/glass/img/logo-light.webp" alt=""></picture><b>ForgePlay</b><span class="m-menus"></span><span class="m-sp"></span><svg class="m-wifi" width="17" height="13" viewBox="0 0 17 13"><path d="M1 4.4a11 11 0 0 1 15 0M3.6 7.2a7.2 7.2 0 0 1 9.8 0M6.2 9.9a3.4 3.4 0 0 1 4.6 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="8.5" cy="11.7" r="1.1" fill="currentColor"/></svg><svg width="25" height="12" viewBox="0 0 25 12"><rect x=".6" y=".6" width="21" height="10.8" rx="3" fill="none" stroke="currentColor" stroke-opacity=".7"/><rect x="2.2" y="2.2" width="15" height="7.6" rx="1.7" fill="currentColor"/><path d="M23 4v4a2.2 2.2 0 0 0 0-4z" fill="currentColor" fill-opacity=".7"/></svg><span class="m-date"></span><span class="m-clock"></span></div>
+      <span class="m-notch" aria-hidden="true"></span>
+      <div class="a-stage">
+        <div class="island" id="island" role="group" data-i18n-aria-label="glass.islandLabel" aria-label="Try the ForgePlay app" data-paused="false">
+          <div class="a-key" aria-hidden="true"><img src="site-assets/glass/img/keyring.webp" width="144" height="162" alt=""><span></span></div>
+          <div class="a-band"><div class="a-led" data-names="Treeboy2762 · 츄르따개 · spelllechuck-commits · 9lapislazuli · 아기황제펭귄 · donda-craft · WCD"><span class="a-belt"></span></div><button type="button" class="a-dot" data-act="pause" data-i18n-aria-label="glass.pauseTicker" aria-label="Pause the moving sponsor note" aria-pressed="false"></button><button type="button" class="a-dot" data-act="fold"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3.4 6.6L7 3.2l3.6 3.4M3.4 10.8L7 7.4l3.6 3.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="a-open" data-act="unfold"></button></div>
+          <div class="a-door"><div class="a-clip"><div class="a-panel"><div class="a-in">
+            <div class="a-head"><div class="i-grid" id="i-grid"></div></div>
+            <div class="a-sheet"><div class="a-clip"><div class="a-body"></div><div class="a-foot"><span>Play Beyond Boundaries.</span><span>v<span data-current-release-version>2.5.0</span></span></div></div></div>
+            <div class="i-sheet" id="i-sheet" role="dialog" hidden><div class="i-sheet-card"><strong></strong><p data-i18n="glass.inDevelopment">This is still in development.</p><button type="button" class="k fill" data-act="ok" data-i18n="glass.ok">OK</button></div></div>
+          </div></div></div></div>
         </div>
-        <div class="i-grid" id="i-grid" data-on="true"></div>
-        <div id="i-mac" data-on="false">
-          <nav class="i-nav" id="i-nav" data-i18n-aria-label="glass.macScreens" aria-label="Mac app screens"></nav>
-          <div class="i-row">
-            <div class="i-row-text"><strong id="p-title">Launch Steam</strong><p id="p-desc"></p></div>
-            <a class="i-act" id="p-launch" data-on="true" aria-disabled="false" href="site-assets/guide.html#app"><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z" fill="currentColor"/></svg><span id="p-launch-t">Launch Steam</span></a>
-            <a class="i-act" href="site-assets/guide.html#app" data-guide="app" data-i18n="glass.viewSettings">View settings</a>
-            <a class="i-act" href="site-assets/guide.html#app" data-guide="app" data-i18n="glass.forceQuitWine">Force quit Wine</a>
-          </div>
-        </div>
-      </div>
-      <div class="i-sheet" id="i-sheet" data-on="false" role="dialog" aria-label="">
-        <div class="i-sheet-card"><strong id="i-sheet-t"></strong><p data-i18n="glass.inDevelopment">This is still in development.</p><button type="button" class="i-act primary" id="i-sheet-ok" data-i18n="glass.ok">OK</button></div>
       </div>
     </div>
     <p class="note" style="margin:12px 0 0" data-i18n="glass.colorNote">You can change the app’s colors however you like.</p>

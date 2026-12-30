@@ -1,0 +1,259 @@
+/* ForgePlay home page: the app demo on a Mac screen (site-assets/glass/app-demo.css).
+   A drawn Mac screen with a menu bar and a notch; the app comes out of the notch like ForgePlay 3.0.0 does.
+   Colours are the app's default styles (light 1, dark 59). Raised = can be pressed, as in the app. */
+main .mac{
+  --a-ink:#384959; --a-ink-2:#606e7c; --a-edge:#697786; --a-line:rgb(105 119 134/.4);
+  --a-fill:#5a7896; --a-on:#fff; --a-card:#f4f9fe; --a-card-edge:#7e8b99; --a-switch:#50708f; --a-ok:#28513d;
+  --a-pick-edge:#4a6580; --a-glass-1:#9fcaf5; --a-glass-2:#a4bad0; --a-glass-3:#c7e2fd; --a-glass-0:#e5f1fe;
+  --a-glass-rim:rgb(255 255 255/.55); --a-shade:rgb(20 32 48/.34);
+  --k-face:transparent; --k-side:#8e9aa6; --k-edge:#556574; --k-lift:2.5px;
+  --k-top:rgb(255 255 255/.6); --k-bottom:rgb(0 0 0/.13); --k-body:rgb(255 255 255/.36);
+  --k-rim-top:rgb(255 255 255/.95); --k-rim-bottom:rgb(0 0 0/.16);
+  --k-inset:rgb(0 0 0/.3); --k-rim-pressed:rgb(0 0 0/.3); --k-rim-low:rgb(255 255 255/.52);
+  --k-lit:18%; --k-sunk:rgb(0 0 0/.05); --k-shadow:rgb(0 0 0/.2);
+  --led:#d98157; --notch:176px;
+  container-type:inline-size;position:relative;width:min(980px,100%);margin:48px auto 0;box-sizing:border-box;
+  border:9px solid #0b0c0e;border-radius:26px;overflow:hidden;text-align:left;font-size:13px;color:var(--a-ink);
+  box-shadow:0 0 0 1px rgb(255 255 255/.14) inset,0 0 0 1px #3a3d42,0 30px 60px var(--g-shadow);
+  background:
+    radial-gradient(58% 80% at 14% 100%,#f08a4b 0,transparent 70%),
+    radial-gradient(60% 90% at 88% 96%,#2f6fb4 0,transparent 72%),
+    radial-gradient(70% 70% at 60% 0,#a9cdea 0,transparent 75%),
+    linear-gradient(170deg,#7fa9cf,#d9b08f 62%,#5d6f93)}
+@media (prefers-color-scheme:dark){main .mac{
+  --a-ink:#f2f0ef; --a-ink-2:#afaeae; --a-edge:#687478; --a-line:rgb(104 116 120/.6);
+  --a-fill:#a55934; --a-on:#f2f0ef; --a-card:#050c0f; --a-card-edge:#556368; --a-switch:#bc653b; --a-ok:#a0c5ab;
+  --a-pick-edge:#d9af9a; --a-glass-1:#57301d; --a-glass-2:#1c4958; --a-glass-3:#616363; --a-glass-0:#020607; --k-edge:#b3b8b9;
+  --a-glass:radial-gradient(60% 90% at 4% 24%,#482919 0,transparent 72%),radial-gradient(46% 90% at 100% 92%,#1b404b 0,transparent 78%),radial-gradient(40% 40% at 56% 0,#4b4a48 0,transparent 80%),#0a0d0e;
+  --a-glass-rim:rgb(255 255 255/.22); --a-shade:rgb(0 0 0/.6);
+  --k-side:#4a4f52;
+  --k-top:rgb(255 255 255/.26); --k-bottom:rgb(0 0 0/.3); --k-body:rgb(255 255 255/.12);
+  --k-rim-top:rgb(255 255 255/.6); --k-rim-bottom:rgb(0 0 0/.35);
+  --k-inset:rgb(0 0 0/.55); --k-rim-pressed:rgb(0 0 0/.6); --k-rim-low:rgb(255 255 255/.33);
+  --k-lit:42%; --k-sunk:rgb(0 0 0/.12); --k-shadow:rgb(0 0 0/.55);
+  background:
+    radial-gradient(58% 80% at 12% 100%,#7a3a1c 0,transparent 70%),
+    radial-gradient(60% 90% at 90% 96%,#143c58 0,transparent 72%),
+    linear-gradient(170deg,#1c2a3c,#3b2a28 62%,#141b2c)}}
+
+/* ── Menu bar and notch ── */
+main .m-bar{position:absolute;inset:0 0 auto;height:32px;display:flex;align-items:center;gap:9px;padding:0 12px;box-sizing:border-box;color:#fff;font-size:12.5px;font-weight:500;white-space:nowrap;text-shadow:0 1px 2px rgb(0 0 0/.35);background:linear-gradient(rgb(0 0 0/.2),transparent)}
+main .m-bar img{width:15px;height:15px;border-radius:4px;display:block}
+main .m-bar b{font-weight:700}
+main .m-bar .m-sp{flex:1}
+main .m-menus{display:flex;gap:16px;margin-left:8px;transition:opacity .25s ease .15s}
+main .m-date{transition:opacity .25s ease .15s}
+main .mac:not([data-fold="true"]) :is(.m-menus,.m-date,.m-wifi){opacity:0;transition-delay:0s}
+main .m-bar svg{display:block}
+main .m-notch{position:absolute;top:0;left:50%;width:var(--notch);height:32px;margin-left:calc(var(--notch) / -2);background:#000;border-radius:0 0 11px 11px}
+main .m-notch::before,main .m-notch::after{content:"";position:absolute;top:0;width:7px;height:7px;background:radial-gradient(circle at 0 100%,transparent 6.5px,#000 7px)}
+main .m-notch::before{left:-7px}
+main .m-notch::after{right:-7px;transform:scaleX(-1)}
+
+/* ── The app: a black band that grows out of the notch, and the glass panel below it ── */
+main .mac .island{position:relative;z-index:1;width:calc(100% - 200px);max-width:none;margin:0 auto 46px;padding:0;border:0;border-radius:0 0 28px 28px;background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;overflow:visible;font-size:13px;color:inherit;container-type:normal;
+  transition:width .42s cubic-bezier(.3,1.25,.5,1),margin-bottom .42s ease}
+main .a-stage{min-height:var(--stage,300px);transition:min-height .42s ease}
+main .a-band{position:relative;z-index:2;display:flex;align-items:center;gap:12px;height:38px;padding:0 12px 0 16px;background:#020405 radial-gradient(circle at 1px 1px,#191b1d .7px,transparent .9px) 0 0/3px 3px;border-radius:0 0 0 0;color:#dfe6ea;overflow:hidden;transition:height .3s ease,border-radius .3s ease}
+main .a-led{flex:1;min-width:0;overflow:hidden;white-space:nowrap;font:700 13px/1 ui-monospace,SFMono-Regular,Menlo,"Apple SD Gothic Neo",monospace;letter-spacing:.06em;color:var(--led);text-shadow:0 0 7px color-mix(in srgb,var(--led) 60%,transparent)}
+main .a-belt{display:inline-flex;gap:64px;animation:a-tick 42s linear infinite}
+main .a-belt>span{padding:4px 0}
+main .island[data-paused="true"] .a-belt{animation-play-state:paused}
+@keyframes a-tick{to{transform:translateX(calc(-50% - 32px))}}
+main .a-dot{flex:none;width:24px;height:24px;display:grid;place-items:center;padding:0;border:1.25px solid #7d898f;border-radius:50%;background:linear-gradient(#4c5558,#1d2224);color:#dfe6ea;cursor:pointer;box-shadow:0 1.5px 0 #0008,inset 0 1px 0 rgb(255 255 255/.3)}
+main .a-dot:active{transform:translateY(1px);box-shadow:inset 0 2px 3px #000a}
+main .a-open{position:absolute;inset:0;border:0;background:transparent;cursor:pointer;display:none}
+
+main .a-door{display:grid;grid-template-rows:1fr;transition:grid-template-rows .42s cubic-bezier(.3,1,.4,1),visibility 0s}
+main .a-door>.a-clip{min-height:0;overflow:hidden;border-radius:0 0 28px 28px}
+main .a-panel{position:relative;background:radial-gradient(circle at 14% 200px,var(--a-glass-1) 0,transparent min(46cqw,360px)),radial-gradient(circle at 86% 440px,var(--a-glass-2) 0,transparent min(42cqw,330px)),radial-gradient(circle at 60% 24px,var(--a-glass-3) 0,transparent min(34cqw,270px)),var(--a-glass-0);border-radius:0 0 28px 28px;padding:10px}
+main .a-in{border:1px solid var(--a-glass-rim);border-radius:18px;padding:12px 14px 14px}
+main .island>.a-door{filter:drop-shadow(0 16px 22px var(--a-shade))}
+
+/* full collapse: only the notch stays */
+main .mac[data-fold="true"] .island{width:calc(var(--notch) + 8px);margin-bottom:0}
+main .mac[data-fold="true"] .a-door{grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .3s cubic-bezier(.4,0,.3,1),visibility 0s .3s}
+main .mac[data-fold="true"] .a-band{height:33px;background-image:none;border-radius:0 0 12px 12px}
+main .mac[data-fold="true"] .a-band .a-dot,main .mac[data-fold="true"] .a-led{visibility:hidden}
+main .mac[data-fold="true"] .a-open{display:block}
+main .mac[data-fold="true"] .a-open:hover{background:rgb(255 255 255/.1)}
+
+/* ── Raised keys (raised-key.css of the app design) ── */
+main .mac :is(.k){
+  --k-y:0px;--k-s:1;--k-h:var(--k-lift);
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:0;min-height:30px;padding:3px 13px;box-sizing:border-box;
+  border:1.25px solid var(--k-edge);border-radius:999px;color:var(--a-ink);font:inherit;font-size:12.5px;font-weight:600;text-decoration:none;white-space:nowrap;cursor:pointer;
+  background:linear-gradient(to bottom,var(--k-top) 0,transparent 28%,transparent 72%,var(--k-bottom) 100%) padding-box,linear-gradient(var(--k-body),var(--k-body)) padding-box,linear-gradient(var(--k-face),var(--k-face)) border-box;
+  box-shadow:inset 0 1px 0 var(--k-rim-top),inset 0 -1px 0 var(--k-rim-bottom),0 var(--k-h) 0 var(--k-side),0 calc(var(--k-h) + 1.5px) 4px 1px var(--k-shadow);
+  translate:0 var(--k-y);scale:var(--k-s);
+  transition:translate .48s cubic-bezier(.3,1.6,.5,1),scale .48s cubic-bezier(.3,1.6,.5,1),box-shadow .2s ease-out;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+@supports (transition-timing-function:linear(0,1)){main .mac .k{transition-timing-function:linear(0,.14,.437,.745,.981,1.117,1.162,1.146,1.1,1.049,1.008,.983,.974,.975,.982,.991,1),linear(0,.14,.437,.745,.981,1.117,1.162,1.146,1.1,1.049,1.008,.983,.974,.975,.982,.991,1),ease-out}}
+main .mac .k.fill{--k-face:var(--a-fill);--k-body:transparent;--k-side:color-mix(in srgb,var(--a-fill) 70%,#000);--k-edge:color-mix(in srgb,var(--a-fill) 82%,#000);color:var(--a-on)}
+@media (prefers-color-scheme:dark){main .mac .k.fill{--k-side:color-mix(in srgb,var(--a-fill) 48%,#000);--k-edge:color-mix(in srgb,var(--a-fill) 55%,#fff)}}
+main .mac .k.disc{width:28px;height:28px;min-height:0;padding:0;border-radius:50%;flex:none;
+  background:linear-gradient(to bottom,var(--k-top) 0,transparent 48%,transparent 56%,var(--k-bottom) 100%) padding-box,linear-gradient(var(--k-body),var(--k-body)) padding-box,linear-gradient(var(--k-face),var(--k-face)) border-box}
+main .mac .k.info{width:21px;height:21px;--k-lift:1.5px;font:700 12px/1 ui-monospace,Menlo,monospace}
+main .mac .k.red{--k-face:#ff5f57;--k-side:#b8403b;--k-edge:#9c5254;--k-body:transparent}
+main .mac .k.yel{--k-face:#febc2e;--k-side:#b58318;--k-edge:#7d6a3c;--k-body:transparent}
+@media (hover:hover){main .mac .k:not([aria-disabled="true"],:disabled):hover{--k-y:-1px;--k-h:calc(var(--k-lift) + 1px)}}
+main .mac .k:not([aria-disabled="true"],:disabled):is(:active,.is-pressed){--k-y:calc(var(--k-lift) * .8);--k-h:calc(var(--k-lift) * .2);--k-s:.97;
+  background:linear-gradient(to bottom,var(--k-inset) 0,transparent 28%) padding-box,linear-gradient(var(--k-sunk),var(--k-sunk)) padding-box,linear-gradient(var(--k-face),var(--k-face)) border-box;
+  box-shadow:inset 0 1px 0 var(--k-rim-pressed),inset 0 -1px 0 var(--k-rim-low),0 var(--k-h) 0 var(--k-side);transition-duration:.06s;transition-timing-function:ease-out}
+main .mac .k[aria-pressed="true"]{--k-edge:var(--a-pick-edge);--k-y:calc(var(--k-lift) * .4);--k-h:0px;
+  background:linear-gradient(to bottom,var(--k-inset) 0,transparent 28%) padding-box,linear-gradient(color-mix(in srgb,var(--a-fill) var(--k-lit),transparent),color-mix(in srgb,var(--a-fill) var(--k-lit),transparent)) padding-box,linear-gradient(var(--k-face),var(--k-face)) border-box;
+  box-shadow:inset 0 1px 0 var(--k-rim-pressed),inset 0 -1px 0 var(--k-rim-low)}
+main .mac .k:is([aria-disabled="true"],:disabled){background:none;box-shadow:none;opacity:.5;cursor:default}
+main .mac :is(button,a,select):focus-visible{outline:2px solid var(--a-ink);outline-offset:3px}
+
+/* ── Header: lights, mark, and the 12 buttons or the Mac page's row ── */
+main .a-head{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:18px;align-items:start}
+main .a-left{display:grid;grid-template-columns:repeat(3,28px);gap:12px;justify-items:center}
+main .mac .k.mark{grid-column:1/-1;width:74px;height:74px;min-height:0;padding:0;border-radius:21px;overflow:hidden;background:none;box-shadow:0 var(--k-h) 0 var(--k-side),0 calc(var(--k-h) + 1.5px) 4px 1px var(--k-shadow)}
+main .mac .k.mark img{width:100%;height:100%;display:block;object-fit:cover}
+main .mac .k.mark .logo-d{display:none}
+@media (prefers-color-scheme:dark){main .mac .k.mark .logo-l{display:none}main .mac .k.mark .logo-d{display:block}}
+main .mac .i-grid{margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+main .mac .i-grid .k{min-height:30px;overflow:hidden}
+main .mac .i-grid .k span{overflow:hidden;text-overflow:ellipsis}
+main .a-title{margin:2px 0 8px;font-size:16px;font-weight:700;letter-spacing:-.01em;line-height:24px}
+main .mac .i-nav{margin:0 -14px 0 -3px;padding:2px 14px 7px 3px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent)}
+main .mac .i-nav::-webkit-scrollbar{display:none}
+main .mac .i-nav .k{flex:none;border-radius:999px;font-size:12px;padding:3px 9.5px}
+main .a-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:9px;margin-top:5px}
+main .a-row-t{flex:1 1 96px;min-width:96px}
+main .mac .a-row .k{padding:3px 11px}
+main .a-row-t strong{display:block;font-size:12.5px;white-space:nowrap}
+main .a-row-t p{margin:3px 0 0;font-size:11.5px;color:var(--a-ink-2);display:flex;align-items:center;gap:6px;min-width:0}
+main .a-row-t p::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--a-ok)}
+main .a-row-t p span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* ── The sheet: slides down like a door ── */
+main .a-sheet{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .5s cubic-bezier(.25,1,.35,1),visibility 0s .5s}
+main .mac[data-open="true"] .a-sheet{grid-template-rows:1fr;visibility:visible;transition:grid-template-rows .5s cubic-bezier(.25,1,.35,1),visibility 0s}
+main .a-sheet>.a-clip{min-height:0;overflow:hidden;margin:0 -4px;padding:0 4px}
+main .a-body{border-top:1px solid var(--a-line);margin-top:14px;padding-top:14px}
+main .a-foot{display:flex;justify-content:space-between;margin-top:12px;padding:0 4px;font-size:11px}
+main .a-card{background:var(--a-card);border:1px solid var(--a-card-edge);border-radius:11px;padding:0 13px;box-sizing:border-box}
+
+main .a-home{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:14px}
+main .a-bbs{display:flex;flex-direction:column;min-height:330px;padding:8px;box-sizing:border-box;border:1px solid var(--a-card-edge);border-radius:11px;background:#0000aa;color:#c9ccf5;text-align:left;text-decoration:none;font:13px/1.5 "D2Coding","NanumGothicCoding","Nanum Gothic Coding",Menlo,Consolas,monospace;cursor:pointer}
+main .a-bbs-bar{display:flex;justify-content:space-between;background:#00aaaa;color:#000;padding:2px 8px;font-weight:700}
+main .a-bbs-t{flex:1;padding:4px 8px}
+main .a-bbs-r{display:grid;grid-template-columns:3.6em minmax(0,1fr) 4.6em 4.4em;gap:6px;padding:4px 0;color:#55ffff;border-bottom:1px dashed #8f96e8}
+main .a-bbs-r b{color:#ffff55;font-weight:700;grid-column:2/-1}
+main .a-bbs-r i{color:#ff8fb0;font-style:normal}
+main .a-bbs-in{border-top:1px solid #c9ccf5;padding:6px 6px 2px;color:#55ffff}
+main .a-bbs-in::after{content:"";display:inline-block;width:.6em;height:1em;margin-left:6px;vertical-align:-.15em;background:#ffff55;animation:a-blink 1s steps(1) infinite}
+@keyframes a-blink{50%{opacity:0}}
+main .a-news h3{margin:2px 4px 10px;font-size:14px;letter-spacing:-.01em}
+main .a-news a{display:block;margin-top:9px;padding:9px 13px 10px;color:inherit;text-decoration:none}
+main .a-news a:hover{border-color:var(--a-ink)}
+main .a-news time{font-size:11px;color:var(--a-ink-2)}
+main .a-news strong{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:3px;font-size:12.5px;line-height:1.35}
+
+main .a-tabs{display:flex;align-items:center;gap:9px;margin-bottom:12px;flex-wrap:wrap}
+main .a-tabs .m-sp{flex:1}
+main .a-tabs>a.k{margin-left:auto}
+main .a-retina{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:600}
+main .a-retina small{font-size:11.5px;font-weight:400}
+main .sw{position:relative;flex:none;width:34px;height:20px;padding:0;border:1.25px solid var(--a-edge);border-radius:999px;background:color-mix(in srgb,var(--a-edge) 14%,transparent);box-shadow:inset 0 2px 3px rgb(0 0 0/.18);cursor:pointer;transition:background .2s}
+main .sw::before{content:"";position:absolute;top:1.5px;left:1.5px;width:14.5px;height:14.5px;border-radius:50%;background:linear-gradient(color-mix(in srgb,var(--a-edge) 78%,#fff),var(--a-edge));box-shadow:0 1.5px 0 rgb(0 0 0/.28);transition:transform .42s cubic-bezier(.3,1.5,.5,1),background .2s}
+main .sw[aria-checked="true"]{background:var(--a-switch);border-color:color-mix(in srgb,var(--a-switch) 82%,#000)}
+main .sw[aria-checked="true"]::before{transform:translateX(14px);background:linear-gradient(#fff,#dfe5ea)}
+main .sw:disabled{opacity:.42;cursor:default}
+main .a-line{display:flex;align-items:center;gap:10px;min-height:46px;font-size:12.5px;font-weight:600}
+main .a-line+.a-line,main .a-note+.a-line{border-top:1px solid var(--a-line)}
+main .a-line .m-sp{flex:1 1 0;margin-left:-10px}
+main .a-line>:not(span:first-child){flex-shrink:0}
+main .a-line>small{flex-shrink:1;min-width:0;text-align:right;line-height:1.3}
+main .a-line small{font-size:11px;font-weight:400;color:var(--a-ink-2)}
+main .a-line[data-off="true"]>span:first-child{opacity:.55}
+main .a-line>span:first-child{min-width:0;word-break:keep-all;overflow-wrap:normal;hyphens:auto;line-height:1.3}
+main .mac :is(:lang(ja),:lang(zh)) .a-line>span:first-child{word-break:normal}
+main .mac select.k{appearance:none;-webkit-appearance:none;padding-right:26px;max-width:128px;text-overflow:ellipsis}
+main .mac select.k option{color:#1b1e23;background:#fff}
+main .a-sel{position:relative;display:inline-flex}
+main .a-sel svg{position:absolute;right:10px;top:50%;margin-top:-6px;pointer-events:none}
+main .a-set{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start;margin-top:12px}
+main .a-col{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+main .a-note{margin:-5px 0 10px;font-size:11px;line-height:1.4;color:var(--a-ink-2)}
+main .a-more{display:flex;align-items:center;justify-content:flex-start;margin:0 0 9px;color:inherit;text-decoration:none;font:inherit;font-size:12.5px;font-weight:600}
+main .a-fold{justify-content:space-between;width:100%;padding:3px 0 5px;border:0;background:none;cursor:pointer}
+main .a-link{border-top:1px solid var(--a-line);padding-top:12px}
+main .a-more+.a-line{border-top:1px solid var(--a-line)}
+main .a-saved{display:flex;align-items:center;margin:0;min-height:42px;font-size:12.5px;font-weight:600}
+main .a-text{padding:14px;line-height:1.55}
+main .a-text p{margin:0 0 12px}
+main .a-ready{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+main .a-ready .a-card{padding:14px 13px;font-weight:600}
+main .a-ready small{display:flex;align-items:center;gap:6px;margin-top:6px;font-weight:400;color:var(--a-ink-2)}
+main .a-ready small::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--a-ok)}
+
+/* ── Graphics backend: one track, drag or press ── */
+main .a-track-card{padding:12px 13px 14px}
+main .a-track-h{display:flex;align-items:center;gap:10px;font-size:12.5px;font-weight:600}
+main .a-track{position:relative;height:30px;margin:14px calc(100% / 6 - 22px) 0;touch-action:pan-y;cursor:pointer}
+main .a-track::before{content:"";position:absolute;inset:9px 0;border:1.25px solid var(--a-edge);border-radius:999px;box-shadow:inset 0 2px 3px rgb(0 0 0/.12)}
+main .a-stop{position:absolute;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--a-edge);transition:transform .25s cubic-bezier(.3,1.5,.5,1)}
+main .a-track:hover .a-stop:hover{transform:scale(2.4)}
+main .a-thumb{position:absolute;top:1px;left:0;width:44px;height:27px;margin-left:-22px;box-sizing:border-box;border-radius:999px;border:1.25px solid color-mix(in srgb,var(--a-fill) 80%,#000);background:linear-gradient(to bottom,var(--k-top) 0,transparent 32%,transparent 70%,var(--k-bottom) 100%) padding-box,linear-gradient(var(--a-fill),var(--a-fill));box-shadow:inset 0 1px 0 var(--k-rim-top),0 2.5px 0 color-mix(in srgb,var(--a-fill) 60%,#000),0 4px 5px 1px var(--k-shadow);cursor:grab;transition:left .42s cubic-bezier(.3,1.35,.5,1);display:grid;place-items:center}
+main .a-thumb::after{content:"";width:11px;height:9px;background:repeating-linear-gradient(90deg,var(--a-on) 0 1.5px,transparent 1.5px 4.7px);opacity:.85}
+main .a-track.drag .a-thumb{transition:none;cursor:grabbing}
+main .a-names{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:6px}
+main .a-names button{border:0;background:none;padding:4px 6px;font:inherit;font-size:12.5px;color:var(--a-ink-2);cursor:pointer;border-radius:9px;white-space:normal;text-align:center;align-self:start}
+main .a-names button[aria-checked="true"]{color:var(--a-ink);font-weight:700}
+main .a-names small{display:block;text-wrap:balance;margin-top:3px;font-size:11px;font-weight:400;color:var(--a-ink-2);opacity:0;transition:opacity .2s}
+main .a-names button:is(:hover,:focus-visible,[aria-checked="true"]) small{opacity:1}
+
+/* ── Fopl's keyring while something starts, and the small message window ── */
+main .a-key{position:absolute;z-index:0;top:30px;left:50%;width:84px;margin-left:-42px;transform-origin:50% 0;visibility:hidden;translate:0 -130px;transition:translate .5s cubic-bezier(.3,1.4,.5,1),visibility 0s .5s;pointer-events:none}
+main .a-key img{display:block;width:100%;height:auto}
+main .a-key span{position:absolute;left:calc(100% + 10px);top:38px;padding:9px 14px;border-radius:14px;background:var(--a-card);border:1px solid var(--a-card-edge);color:var(--a-ink);font-size:12.5px;font-weight:600;white-space:nowrap}
+main .mac[data-key="true"] .a-key{visibility:visible;translate:0 0;transition:translate .6s cubic-bezier(.3,1.5,.5,1) .3s,visibility 0s .3s;animation:a-swing 2.8s ease-in-out .3s}
+@keyframes a-swing{0%,100%{rotate:0deg}18%{rotate:9deg}38%{rotate:-7deg}58%{rotate:5deg}78%{rotate:-2.6deg}}
+main .mac .i-sheet{position:absolute;z-index:3;inset:0;border-radius:0 0 28px 28px;display:flex;align-items:center;justify-content:center;background:color-mix(in srgb,var(--a-card) 45%,transparent);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+main .mac .i-sheet-card{width:auto;min-width:min(260px,80%);background:var(--a-card);border:1px solid var(--a-card-edge);border-radius:16px;padding:14px 20px;text-align:center;box-shadow:0 18px 40px var(--a-shade);color:var(--a-ink)}
+main .mac .i-sheet-card strong{font-size:14px}
+main .mac .i-sheet-card p{margin:4px 0 10px;color:var(--a-ink-2)}
+
+/* ── Three columns: tighter rows ── */
+@container (min-width:861px){
+  main .a-names small{font-size:10.5px;white-space:nowrap}
+  main .a-card:has(.a-line){padding:0 11px}
+  main .a-line{gap:7px;font-size:12px}
+  main .a-line>small{display:none}
+  main .mac .a-line .k:not(.info){font-size:12px;padding-left:10px;padding-right:10px}
+  main .mac .a-line .a-sel select.k{max-width:96px;padding-right:23px}
+  main .mac .i-grid .k{padding:3px 8px}
+  main .mac .a-line a.k:not(.info){max-width:104px;padding-left:9px;padding-right:9px}
+  main .mac .a-line a.k span{overflow:hidden;text-overflow:ellipsis}
+}
+/* ── Narrower screens ── */
+@container (max-width:860px){
+  main .mac .island{width:calc(100% - 60px)}
+  main .a-set{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@container (max-width:640px){
+  main .mac .island{width:calc(100% - 12px);margin-bottom:26px}
+  main .m-bar{gap:8px;padding:0 9px;font-size:11.5px}
+  main .m-bar :is(.m-menus,.m-date,.m-wifi){display:none}
+  main .a-panel{padding:7px}
+  main .a-in{padding:11px 10px 13px}
+  main .a-head{grid-template-columns:minmax(0,1fr);row-gap:13px}
+  main .a-left{grid-template-columns:repeat(3,28px) 1fr;justify-items:start;align-items:center}
+  main .mac .k.mark{grid-column:auto;justify-self:end;width:46px;height:46px;border-radius:13px}
+  main .mac .i-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px 10px}
+  main .a-row{justify-content:flex-start}
+  main .a-row-t{flex-basis:100%;margin-bottom:3px}
+  main .a-home,main .a-set{grid-template-columns:minmax(0,1fr)}
+  main .a-bbs{min-height:210px}
+  main .a-ready{grid-template-columns:repeat(2,minmax(0,1fr))}
+  main .a-key span{left:50%;translate:-50% 0;top:calc(100% + 8px)}
+}
+@media (max-width:700px){main .mac{margin-top:32px;border-width:6px;border-radius:20px;--notch:120px}}
+@media (prefers-reduced-motion:reduce){
+  main .a-belt,main .mac[data-key="true"] .a-key,main .a-bbs-in::after{animation:none}
+  main .mac .island,main .a-door,main .a-sheet,main .a-thumb,main .a-stage,main .a-key,main .sw::before{transition-duration:.01s!important;transition-delay:0s!important}
+  main .mac .k{--k-y:0px!important;--k-s:1!important}
+}
+@media (forced-colors:active){main .mac .k{background:none;box-shadow:none}}
