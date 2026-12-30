@@ -3,16 +3,16 @@
   "schemaVersion": 1,
   "product": "ForgePlay",
   "channel": "stable",
-  "marketingVersion": "2.5.0",
-  "buildNumber": 13,
-  "releaseTag": "v2.5.0",
-  "publishedAt": "2026-11-01T10:44:15Z",
+  "marketingVersion": "3.0.0",
+  "buildNumber": 15,
+  "releaseTag": "v3.0.0",
+  "publishedAt": "2026-12-30T15:21:41Z",
   "minimumMacOSVersion": "27.0",
-  "releaseURL": "https://github.com/Facta-Leopard/ForgePlay/releases/tag/v2.5.0",
+  "releaseURL": "https://github.com/Facta-Leopard/ForgePlay/releases/tag/v3.0.0",
   "download": {
-    "assetName": "ForgePlay-2.5.0-13.dmg",
-    "url": "https://github.com/Facta-Leopard/ForgePlay/releases/download/v2.5.0/ForgePlay-2.5.0-13.dmg",
-    "sha256": "409bca609888f9f30dc0c19a8c4398ddf00ec70e284a075d818b851b89733fa8",
-    "byteSize": 1260120178
+    "assetName": "ForgePlay-3.0.0-15.dmg",
+    "url": "https://github.com/Facta-Leopard/ForgePlay/releases/download/v3.0.0/ForgePlay-3.0.0-15.dmg",
+    "sha256": "c821173aced42ac5193490649f4104c0a95d4e885b916e0100329ab75a4b1dbc",
+    "byteSize": 996863777
   }
 }

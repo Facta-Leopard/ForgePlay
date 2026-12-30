@@ -1,13 +1,40 @@
 {
   "$schema": "./announcements.schema.json",
   "schemaVersion": 2,
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-31",
   "announcements": [
+    {
+      "id": "forgeplay-3-0-0-update",
+      "type": "release",
+      "publishedAt": "2026-12-31",
+      "featured": true,
+      "titles": {
+        "ko": "ForgePlay 3.0.0 업데이트",
+        "en": "ForgePlay 3.0.0 update",
+        "de": "ForgePlay 3.0.0 Update",
+        "es": "Actualización ForgePlay 3.0.0",
+        "fr": "Mise à jour ForgePlay 3.0.0",
+        "ja": "ForgePlay 3.0.0 アップデート",
+        "zh-Hans": "ForgePlay 3.0.0 更新",
+        "zh-Hant": "ForgePlay 3.0.0 更新"
+      },
+      "summaries": {
+        "ko": "직접 만든 그래픽 백엔드 포플라를 처음으로 담았습니다. 같은 설정으로 비교한 세 게임에서 포플라가 드디어 D3DMetal을 꺾었고, 2.5.0과 비교하면 전체적인 프레임이 30%에서 90%가량 올랐습니다. 스터터링도 거의 사라졌습니다. Wine을 직접 개조하고, 앱의 모습도 새로 만들었습니다.",
+        "en": "The first version to include Fopla, a graphics backend I built myself. In three games compared at the same settings, Fopla has finally beaten D3DMetal, and overall frame rates are about 30% to 90% higher than in 2.5.0. Stuttering is almost gone. I also modified Wine myself and gave the app a new look.",
+        "de": "Zum ersten Mal ist Fopla dabei, ein Grafik-Backend, das ich selbst entwickelt habe. In drei Spielen, die ich mit gleichen Einstellungen verglichen habe, hat Fopla D3DMetal endlich geschlagen, und im Vergleich zu 2.5.0 sind die Bildraten insgesamt um etwa 30 % bis 90 % gestiegen. Auch die Ruckler sind fast verschwunden. Ich habe Wine selbst umgebaut und der App ein neues Aussehen gegeben.",
+        "es": "Incluye por primera vez Fopla, un backend gráfico que he creado yo mismo. En los tres juegos comparados con los mismos ajustes, Fopla por fin ha vencido a D3DMetal y, respecto a la 2.5.0, los FPS en general han subido entre un 30 % y un 90 % aproximadamente. Los tirones casi han desaparecido. También he modificado Wine yo mismo y he renovado el aspecto de la app.",
+        "fr": "La première version à intégrer Fopla, un backend graphique que j’ai créé moi-même. Dans les trois jeux comparés avec les mêmes réglages, Fopla a enfin battu D3DMetal et, par rapport à la 2.5.0, la fréquence d’images a augmenté d’environ 30 % à 90 % dans l’ensemble. Les saccades ont elles aussi presque disparu. J’ai également modifié Wine moi-même et refait l’apparence de l’app.",
+        "ja": "自分で作ったグラフィックバックエンド Fopla を初めて搭載しました。同じ設定で比較した3本のゲームで、FoplaがついにD3DMetalを打ち破り、2.5.0と比べると全体的なフレームレートが30%から90%ほど上がりました。スタッターもほとんどなくなりました。Wineを自ら改造し、アプリの見た目も新しく作りました。",
+        "zh-Hans": "首次加入了我亲手打造的图形后端 Fopla。在相同设置下对比的三款游戏中，Fopla 终于胜过了 D3DMetal，与 2.5.0 相比，整体帧率提升了 30% 到 90% 左右。卡顿也几乎消失了。我还亲自改造了 Wine，App 的外观也焕然一新。",
+        "zh-Hant": "首次收錄我親手打造的圖形後端 Fopla。在以相同設定比較的三款遊戲中，Fopla 終於打敗了 D3DMetal，與 2.5.0 相比，整體影格率提升了約 30% 到 90%。卡頓也幾乎消失了。我還親自改造了 Wine，App 的外觀也重新做過了。"
+      },
+      "href": "updates.html#update-forgeplay-3-0-0-update"
+    },
     {
       "id": "forgeplay-fopla-complete-300-20261223",
       "type": "project",
       "publishedAt": "2026-12-23",
-      "featured": true,
+      "featured": false,
       "titles": {
         "ko": "포플라(Fopla) 완성, ForgePlay 3.0.0 마무리 중입니다.",
         "en": "Fopla is complete, and ForgePlay 3.0.0 is in its finishing stage",
